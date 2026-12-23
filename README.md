@@ -2,14 +2,15 @@
 
 Deploy: `tomaspero.vercel.app` (Vercel, from the `main` branch of this repository).
 
-## Current version: r54 (2026-11-24) — New GitHub account name
+## Current version: r56 (2026-12-23) — Security updates and lighter images
 
-The GitHub account moved from `tpportfolio` to `tomasportfolio`. No change to the site's looks or copy.
+No change to the site's content or looks.
 
-- **Maps Lead Extractor.** The "Open source on GitHub" link (AI experiments) and `agents.md` / `llms.txt` point to `github.com/tomasportfolio/maps-lead-extractor`.
-- **CLAUDE.md.** Production repository: `tomasportfolio/tpportfolio`.
+- **Next.js 15.5.31.** Security release of the same 15.5 line, plus the safe updates `npm audit` offered for other packages.
+- **Clippy.** The assistant's image goes from 1.4 MB to 20 KB on every page that shows it.
+- **About.** The portrait goes from 573 KB to 23 KB.
 
-Previous version: r53 (2026-11-24) — Project documentation.
+Previous version: r54 (2026-11-24) — New GitHub account name. (r55 was used for a local design draft and was not released.)
 
 Full detail in [`CHANGELOG.md`](CHANGELOG.md).
 

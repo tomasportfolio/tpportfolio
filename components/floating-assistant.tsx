@@ -306,7 +306,7 @@ export function FloatingAssistant() {
                     if (event.target === event.currentTarget) dispatch("celebrated")
                   }}
                 >
-                  <Image src="/clippy-character.png" alt="CLIPPY.EXE" fill sizes="44px" className="object-contain" style={clippyImageStyle} priority={false} />
+                  <Image src="/clippy-character-320.webp" alt="CLIPPY.EXE" fill sizes="44px" className="object-contain" style={clippyImageStyle} priority={false} />
                 </div>
                 {loading ? <span aria-hidden className={styles.thinkRing} /> : null}
                 {loading ? (
@@ -490,7 +490,7 @@ export function FloatingAssistant() {
               <div className={`${styles.gesture} ${open ? "" : styles.gestureIdle}`}>
                 <div className={styles.char}>
                   <Image
-                    src="/clippy-character.png"
+                    src="/clippy-character-320.webp"
                     alt="Open CLIPPY.EXE"
                     fill
                     sizes="(min-width: 768px) 106px, 84px"

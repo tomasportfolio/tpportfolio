@@ -299,7 +299,7 @@ export default function About() {
                 <div className="mx-auto w-full max-w-[220px] lg:mx-0 lg:max-w-[240px]">
                   <div className="relative aspect-square overflow-hidden border border-neon-green/35 bg-black/25">
                     <Image
-                      src="/images/cuadrada.jpg"
+                      src="/images/cuadrada-720.webp"
                       alt="Tomás Peró"
                       fill
                       sizes="(max-width: 1024px) 220px, 240px"

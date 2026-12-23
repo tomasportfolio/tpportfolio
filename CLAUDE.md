@@ -28,7 +28,7 @@ Local state and tasks (outside the repo, never committed):
    Remove junctions only with a non-recursive delete.
 
 ## Stack
-Next 15.5.12 (App Router) · React 18 · TypeScript · Tailwind 3 · GSAP + Lenis · Vercel Analytics ·
+Next 15.5.31 (App Router) · React 18 · TypeScript · Tailwind 3 · GSAP + Lenis · Vercel Analytics ·
 Groq (Clippy) · visit counter in Vercel KV (`app/api/visits`, counts only in production).
 Pages revalidate weekly (`revalidate = 604800`).
 

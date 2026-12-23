@@ -1,5 +1,13 @@
 # Changelog
 
+## r56 (2026-12-23) — Security updates and lighter images
+Branch `release/r56-security-images`. Builds on r54 (r55 was a local design draft, not released). No change to content, copy or looks, so nothing changes in ES/EN, `agents.md` or Clippy's knowledge base.
+
+- Next.js 15.5.12 → 15.5.31 (and `eslint-config-next` to match), with the security fixes published for the 15.5 line. Other packages updated with `npm audit fix`, without breaking changes.
+- `npm audit` goes from 13 affected production packages (1 critical) to 3 (none critical). What is left: `zod` 3 (installed but not used by the site), and the `postcss` bundled inside Next, which also flags `next` itself and is only fixed in Next 16.
+- Clippy's image: `clippy-character-320.webp` (20 KB) instead of the 1.4 MB PNG. The PNG stays in the repository.
+- About portrait: `images/cuadrada-720.webp` (23 KB) instead of the 573 KB JPG, which `/acento` still uses.
+
 ## r54 (2026-11-24) — New GitHub account name
 Branch `release/r54-repo-owner`. Builds on r53. The GitHub account `tpportfolio` is now `tomasportfolio`; the old name is free, so links that relied on the redirect are updated.
 
