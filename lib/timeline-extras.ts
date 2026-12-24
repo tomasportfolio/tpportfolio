@@ -26,7 +26,7 @@ export const timelineExtras: Record<string, TimelineExtra> = {
   "cada-una": {
     href: "/work/independent-consultant#cada-una",
     brandGroups: [
-      { label: { es: "PLATAFORMAS", en: "PLATFORMS" }, brands: same(["GoHighLevel", "Instagram"]) },
+      { label: { es: "PLATAFORMAS", en: "PLATFORMS" }, brands: same(["GoHighLevel", "Instagram", "Manychat", "Mailchimp", "Wix"]) },
     ],
   },
   "productora-boutique": {
