@@ -829,6 +829,12 @@
   opacity: 1;
 }
 
+/* Website satellite: the crop leans to the right, where the site's "b" is. */
+.satSite img {
+  object-position: 100% 50%;
+  opacity: 1;
+}
+
 /* Play glyph */
 .play {
   position: absolute;
@@ -885,6 +891,20 @@
 .sat:focus-within .label {
   opacity: 1;
   transform: translate(calc(-50% + var(--lx, 0px)), 0);
+}
+
+/* Website label: the whole still, larger, over the address. */
+.labelSite {
+  width: 256px;
+  max-width: 70vw;
+  padding: 6px;
+}
+
+.labelSite img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 5px;
 }
 
 /* Touch layouts have no hover: the title labels are not shown there, and hiding them keeps them

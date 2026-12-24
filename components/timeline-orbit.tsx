@@ -11,6 +11,14 @@ import styles from "./timeline-orbit.module.css"
 
 type Lang = "es" | "en"
 
+/** A website orbiting the planet: a still of its home that opens the site in a new tab. */
+export interface OrbitSite {
+  href: string
+  /** Address as shown in the label, without the protocol. */
+  name: string
+  image: string
+}
+
 interface TimelineOrbitProps {
   /** Small cyan label at the top of the planet (dates). */
   year: string
@@ -22,6 +30,8 @@ interface TimelineOrbitProps {
   href: string
   /** Videos orbiting the planet. Empty: the planet is drawn alone, with no ring. */
   videos: VideoItem[]
+  /** Website orbiting next to the videos. */
+  site?: OrbitSite
   /** Fraction (0-1) that sets the start angle, so neighbouring planets are not in phase. */
   phase?: number
   /** Revolve counter-clockwise instead of clockwise. */
@@ -68,6 +78,7 @@ export function TimelineOrbit({
   tag,
   href,
   videos,
+  site,
   phase = 0,
   reverse = false,
   duration = 34,
@@ -76,7 +87,8 @@ export function TimelineOrbit({
   const { language } = useLanguage()
   const { mode } = useVisualMode()
   const lang = (language === "en" ? "en" : "es") as Lang
-  const hasVideos = videos.length > 0
+  const satCount = videos.length + (site ? 1 : 0)
+  const hasSats = satCount > 0
 
   const rootRef = useRef<HTMLDivElement>(null)
   const lastTriggerRef = useRef<HTMLElement | null>(null)
@@ -86,7 +98,7 @@ export function TimelineOrbit({
   // Run the orbit only while the planet is near the viewport.
   useEffect(() => {
     const el = rootRef.current
-    if (!hasVideos || !el || typeof IntersectionObserver === "undefined") {
+    if (!hasSats || !el || typeof IntersectionObserver === "undefined") {
       setVisible(true)
       return
     }
@@ -98,7 +110,7 @@ export function TimelineOrbit({
     )
     io.observe(el)
     return () => io.disconnect()
-  }, [hasVideos])
+  }, [hasSats])
 
   const open = useCallback((index: number, trigger: HTMLElement) => {
     lastTriggerRef.current = trigger
@@ -131,7 +143,7 @@ export function TimelineOrbit({
       data-visible={visible ? "true" : "false"}
       data-open={openIndex !== null ? "true" : "false"}
     >
-      {hasVideos && <span className={styles.ring} aria-hidden="true" />}
+      {hasSats && <span className={styles.ring} aria-hidden="true" />}
 
       <div className={styles.planet}>
         {/* One link over the whole face; the satellites are separate buttons stacked above it. */}
@@ -144,10 +156,10 @@ export function TimelineOrbit({
         </Link>
       </div>
 
-      {hasVideos && (
+      {hasSats && (
         <ul className={styles.spin}>
           {videos.map((video, index) => {
-            const angle = startAngle + (index * 360) / videos.length
+            const angle = startAngle + (index * 360) / satCount
             return (
               <li key={video.id} className={styles.slot} style={{ "--a": `${angle.toFixed(2)}deg` } as CSSProperties}>
                 <div
@@ -178,6 +190,44 @@ export function TimelineOrbit({
               </li>
             )
           })}
+          {site && (
+            <li
+              className={styles.slot}
+              style={{ "--a": `${(startAngle + (videos.length * 360) / satCount).toFixed(2)}deg` } as CSSProperties}
+            >
+              <div
+                className={styles.sat}
+                onPointerEnter={(e) => fitLabel(e.currentTarget)}
+                onFocus={(e) => fitLabel(e.currentTarget)}
+              >
+                <a
+                  href={site.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={`${styles.satBtn} ${styles.satSite}`}
+                  aria-label={
+                    lang === "es" ? `Abrir ${site.name} en una pestaña nueva` : `Open ${site.name} in a new tab`
+                  }
+                >
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={site.image}
+                    alt={lang === "es" ? `Vista previa de ${site.name}` : `Preview of ${site.name}`}
+                    width={640}
+                    height={400}
+                    loading="lazy"
+                    decoding="async"
+                    draggable={false}
+                  />
+                </a>
+                <span className={`${styles.label} ${styles.labelSite}`} data-label="" aria-hidden="true">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={site.image} alt="" width={640} height={400} loading="lazy" decoding="async" />
+                  {site.name} ↗
+                </span>
+              </div>
+            </li>
+          )}
         </ul>
       )}
 

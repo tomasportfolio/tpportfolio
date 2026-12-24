@@ -2,7 +2,7 @@
 
 import Link from "next/link"
 import { useLanguage } from "@/components/language-context"
-import { TimelineOrbit } from "@/components/timeline-orbit"
+import { TimelineOrbit, type OrbitSite } from "@/components/timeline-orbit"
 import styles from "@/components/timeline-orbit.module.css"
 import type { VideoItem } from "@/components/video-window"
 import { timelineExtras } from "@/lib/timeline-extras"
@@ -29,6 +29,8 @@ interface TimelineEntry {
   side: "left" | "right"
   /** Videos orbiting the planet. Omit for planets without videos. */
   videos?: VideoItem[]
+  /** Website orbiting the planet, with a still of its home. */
+  site?: OrbitSite
   /** Small tag shown inside the planet, under the year. */
   tag?: string
   /** Role text holds several lines (one role per line, each ending in its dates) in the callout. */
@@ -77,6 +79,11 @@ export default function Timeline() {
         en: "Marketing, communications and applied AI consultancy, in partnership with Natalia Gonzalez Amato. I worked on the brand refresh and the offer, and designed and built the website, becomemarketing.la, with AI. It has been live since December 2026.",
       },
       side: "left",
+      site: {
+        href: "https://becomemarketing.la",
+        name: "becomemarketing.la",
+        image: "/images/become-web-640.webp",
+      },
     },
     {
       id: "cada-una",
@@ -385,6 +392,7 @@ export default function Timeline() {
           tag={entry.tag}
           href={timelineExtras[entry.id].href}
           videos={entry.videos ?? []}
+          site={entry.site}
           phase={(entryIndex * 0.29) % 1}
           reverse={entryIndex % 2 === 1}
           duration={LAPS[entryIndex % LAPS.length]}
