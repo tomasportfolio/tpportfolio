@@ -1,5 +1,16 @@
 # Changelog
 
+## r57 (2026-12-23) — BECOME and Cada Una
+Branch `release/r57-consulting-updates`. Builds on r56. Every change is in Spanish and English, in the pages, `/acento`, `/highlights`, `agents.md` / `agents.txt` / `llms.txt` and Clippy's knowledge base.
+
+- `/work/independent-consultant` and `/timeline`: two new engagements first. BECOME, Partner, NOV 2026-PRESENT (in partnership with Natalia Gonzalez Amato), and Cada Una, Marketing & AI Automation Consultant, OCT 2026-PRESENT. New anchors `#become` and `#cada-una`.
+- Case pages (consulting, Air New Zealand, Disney, agencies): the RESULTADOS / RESULTS band at the top is removed. `components/case-results.tsx` and its styles stay in the repository, unused.
+- The 2024-2026 production company client is now described as "Productora boutique" / "Boutique production company". Its anchor is `#productora-boutique` and its video window AI_PITCHES. The `/canva_productora` webapp texts follow.
+- Air New Zealand: Tomás was part of the regional marketing team and launched the brand together with Natalia Gonzalez Amato, Marketing Manager, and the rest of the team. "Led brand positioning" becomes "Worked on brand positioning".
+- `/work/ai-experiments`: the sandwich pitch video was shown twice. It leaves the 2026 block (now three items) and stays under 2025; the timeline and `/acento` use the same name for it.
+- `/work/independent-consultant` on phones: the title no longer makes the page 5 px wider than the screen.
+- `qa/run.mjs`: checks updated to the new names.
+
 ## r56 (2026-12-23) — Security updates and lighter images
 Branch `release/r56-security-images`. Builds on r54 (r55 was a local design draft, not released). No change to content, copy or looks, so nothing changes in ES/EN, `agents.md` or Clippy's knowledge base.
 

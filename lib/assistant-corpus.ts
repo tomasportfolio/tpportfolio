@@ -68,7 +68,7 @@ const EXTRA_DOCS: ExtraDoc[] = [
     route: "/work/independent-consultant",
     section: "consulting",
     title: "Independent consultant",
-    keywords: ["consultoria", "consultor", "servicios", "clientes", "freelance", "paradise", "airtm", "drgea"],
+    keywords: ["consultoria", "consultor", "servicios", "clientes", "freelance", "become", "cada una", "gohighlevel", "productora", "airtm", "drgea"],
   },
   {
     file: "consulting.en.md",
@@ -76,7 +76,7 @@ const EXTRA_DOCS: ExtraDoc[] = [
     route: "/work/independent-consultant",
     section: "consulting",
     title: "Independent consultant",
-    keywords: ["consulting", "consultant", "services", "clients", "freelance", "paradise", "airtm", "drgea"],
+    keywords: ["consulting", "consultant", "services", "clients", "freelance", "become", "cada una", "gohighlevel", "productora", "airtm", "drgea"],
   },
   {
     file: "ai-lab.es.md",
@@ -273,7 +273,7 @@ function buildCareerChunk(lang: AssistantLang): AssistantChunk {
       copy.stages,
       ...stages.map((project) => `- ${projectHeading(project, lang)}`),
       copy.roles,
-      ...timelineEntries.map((entry) => `- ${entry.title} (${entry.year}): ${entry.role[lang]}`),
+      ...timelineEntries.map((entry) => `- ${localized(entry.title, lang)} (${entry.year}): ${entry.role[lang]}`),
     ].join("\n"),
   }
 }
@@ -315,14 +315,14 @@ function buildSiteChunks(): AssistantChunk[] {
 
     timelineEntries.forEach((entry) => {
       chunks.push({
-        id: `timeline-${entry.title}-${lang}`,
+        id: `timeline-${localized(entry.title, lang)}-${lang}`,
         route: "/timeline",
         section: "timeline",
-        title: entry.title,
+        title: localized(entry.title, lang),
         lang,
         sourceType: "site",
-        keywords: ["timeline", entry.title.toLowerCase(), normalize(entry.role[lang]), entry.year],
-        text: `${entry.title} (${entry.year}): ${entry.role[lang]}. ${entry.description[lang]}`,
+        keywords: ["timeline", localized(entry.title, lang).toLowerCase(), normalize(entry.role[lang]), entry.year],
+        text: `${localized(entry.title, lang)} (${entry.year}): ${entry.role[lang]}. ${entry.description[lang]}`,
       })
     })
 

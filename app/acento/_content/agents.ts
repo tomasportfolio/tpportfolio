@@ -1,6 +1,6 @@
 // Agent mode of the "acento" version: /acento/agents.md and /acento/agents.txt.
 // Built only from this version's own content (./site.ts), so the main site's /agents.md is untouched.
-import { BASE, footer, home, href, profile, projects, site, type Lang } from "./site"
+import { nameIn, BASE, footer, home, href, profile, projects, site, type Lang } from "./site"
 
 const intro = {
   en: {
@@ -85,7 +85,7 @@ function section(lang: Lang, md: boolean) {
   out.push(h2(t.pillars))
   for (const pillar of home.pillars) {
     out.push(h3(`${pillar.label[lang]}: ${pillar.lead[lang]}`))
-    for (const proof of pillar.proofs) out.push(li(`${proof.who}: ${proof.what[lang]}`))
+    for (const proof of pillar.proofs) out.push(li(`${nameIn(proof.who, lang)}: ${proof.what[lang]}`))
   }
   out.push("")
   for (const fact of home.facts) out.push(li(`${fact.value[lang]} ${fact.label[lang]}.`))
@@ -97,7 +97,7 @@ function section(lang: Lang, md: boolean) {
     out.push(li(`${t.role}: ${p.role[lang]}. ${t.where}: ${p.place[lang]}.`))
     out.push(li(p.summary[lang]), li(p.context[lang]))
     for (const block of p.blocks) out.push(li(`${block.heading[lang]}: ${block.items.map((i) => i[lang].replace(/\.$/, "")).join("; ")}.`))
-    for (const e of p.entries ?? []) out.push(li(`${e.company} (${e.title}, ${e.dates[lang]}, ${e.sector[lang]}): ${e.text[lang]}`))
+    for (const e of p.entries ?? []) out.push(li(`${nameIn(e.company, lang)} (${e.title}, ${e.dates[lang]}, ${e.sector[lang]}): ${e.text[lang]}`))
     for (const s of p.stats ?? []) out.push(li(`${s.value[lang]} ${s.label[lang]}.`))
     out.push(li(`${p.outcome.heading[lang]}: ${p.outcome.text[lang]}`))
     if (p.videos?.length) out.push(li(`${t.videos}: ${p.videos.map((v) => `${v.title[lang]} (https://youtu.be/${v.videoId})`).join("; ")}.`))
@@ -108,7 +108,7 @@ function section(lang: Lang, md: boolean) {
   out.push(h2(t.profile))
   for (const paragraph of profile.bio) out.push(li(paragraph[lang]))
   for (const list of profile.lists) out.push(li(`${list.heading[lang]}: ${list.items.map((i) => i[lang]).join("; ")}.`))
-  out.push(li(`${profile.pathHeading[lang]}: ${profile.path.map((s) => `${s.years} ${s.company} (${s.role})`).join("; ")}.`), "")
+  out.push(li(`${profile.pathHeading[lang]}: ${profile.path.map((s) => `${nameIn(s.years, lang)} ${nameIn(s.company, lang)} (${s.role})`).join("; ")}.`), "")
 
   out.push(h2(t.contact))
   out.push(li(`${footer.heading[lang]}`), li(`Email: ${site.email}`), li(`LinkedIn: ${site.linkedin}`), li(site.location[lang]), "")

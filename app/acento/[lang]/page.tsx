@@ -1,7 +1,7 @@
 import Link from "next/link"
 import { Mark, Name } from "../_components/name"
 import { ProjectStill } from "../_components/still"
-import { home, href, projects, site, type Lang } from "../_content/site"
+import { nameIn, home, href, projects, site, type Lang } from "../_content/site"
 
 type Params = Promise<{ lang: string }>
 
@@ -78,8 +78,8 @@ export default async function AcentoHome({ params }: { params: Params }) {
                 <p className="pillar__lead">{pillar.lead[lang]}</p>
                 <ul className="pillar__proofs">
                   {pillar.proofs.map((proof) => (
-                    <li key={proof.who}>
-                      <b>{proof.who}</b>
+                    <li key={nameIn(proof.who, lang)}>
+                      <b>{nameIn(proof.who, lang)}</b>
                       <span>{proof.what[lang]}</span>
                     </li>
                   ))}

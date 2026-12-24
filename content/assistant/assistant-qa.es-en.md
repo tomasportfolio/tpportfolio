@@ -170,7 +170,7 @@ Source: Professional Overview \- Digital Distribution
 
 ##### Respuesta
 
-Entre diciembre de 2015 y junio de 2020, como Marketing Specialist & Market Development, fue el líder de marketing regional de Air New Zealand para Sudamérica. Fue responsable del lanzamiento de la marca en la región y ejecutó la estrategia de lanzamiento de mercado de una nueva ruta de larga distancia, construyendo awareness y relevancia cultural en Argentina, Brasil, Chile y Uruguay.
+Entre diciembre de 2015 y junio de 2020, como Marketing Specialist & Market Development, fue parte del equipo de marketing de Air New Zealand para Sudamérica. Lanzó la marca en la región junto a Natalia Gonzalez Amato, gerenta de Marketing, y el resto del equipo, y ejecutó la estrategia de lanzamiento de mercado de una nueva ruta de larga distancia, construyendo awareness y relevancia cultural en Argentina, Brasil, Chile y Uruguay.
 
 ##### Tags
 
@@ -518,7 +518,7 @@ Source: ai-lab.es.md \- Bloque the8bureau
 
 #### Pregunta
 
-¿En qué consistió la colaboración de Tomás con Paradise.la?
+¿En qué consistió la colaboración de Tomás con una productora boutique?
 
 ##### Respuesta
 
@@ -526,7 +526,7 @@ Entre julio de 2024 y enero de 2026 trabajó como AI & Content Consultant & Prod
 
 ##### Tags
 
-casos, consultoría, paradise.la
+casos, consultoría, productora boutique
 
 ##### Source notes
 
@@ -890,7 +890,7 @@ Source: consulting.es.md \- Consultor independiente
 
 ##### Respuesta
 
-Sí, durante su etapa en Air New Zealand fue responsable de la estrategia de lanzamiento y consolidación de la ruta aérea en Sudamérica, logrando factores de ocupación estacionales competitivos.
+Sí, durante su etapa en Air New Zealand trabajó, como parte del equipo, en la estrategia de lanzamiento y consolidación de la ruta aérea en Sudamérica, logrando factores de ocupación estacionales competitivos.
 
 ##### Tags
 
@@ -1148,7 +1148,7 @@ What was Tomás Peró's main challenge at Air New Zealand?
 
 ##### Answer
 
-Between December 2015 and June 2020, as Marketing Specialist & Market Development, he was Air New Zealand's regional marketing lead for South America. He was responsible for the brand launch in the region and executed the market launch strategy for a new long-haul route, building brand awareness and cultural relevance in Argentina, Brazil, Chile, and Uruguay.
+Between December 2015 and June 2020, as Marketing Specialist & Market Development, he was part of Air New Zealand's marketing team for South America. He launched the brand in the region together with Natalia Gonzalez Amato, Marketing Manager, and the rest of the team, and executed the market launch strategy for a new long-haul route, building brand awareness and cultural relevance in Argentina, Brazil, Chile, and Uruguay.
 
 ##### Tags
 
@@ -1496,7 +1496,7 @@ Source: ai-lab.en.md \- the8bureau block
 
 #### Question
 
-What did Tomás’s collaboration with Paradise.la consist of?
+What did Tomás’s collaboration with a boutique production company consist of?
 
 ##### Answer
 
@@ -1504,7 +1504,7 @@ From July 2024 to January 2026, he worked as AI & Content Consultant & Producer,
 
 ##### Tags
 
-cases, consulting, paradise.la
+cases, consulting, boutique production company
 
 ##### Source notes
 
@@ -1868,7 +1868,7 @@ Did Tomás participate in the launch strategy for new air routes?
 
 ##### Answer
 
-Yes, during his time at Air New Zealand, he was responsible for the launch strategy and consolidation of the air route in South America, achieving competitive seasonal load factors.
+Yes, during his time at Air New Zealand, he worked, as part of the team, on the launch strategy and consolidation of the air route in South America, achieving competitive seasonal load factors.
 
 ##### Tags
 

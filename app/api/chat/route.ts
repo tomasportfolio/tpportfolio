@@ -372,7 +372,7 @@ export async function POST(request: Request) {
         {
           route: "/timeline",
           section: "timeline",
-          title: "PARADISE.LA",
+          title: language === "es" ? "PRODUCTORA BOUTIQUE" : "BOUTIQUE PRODUCTION COMPANY",
         },
       ],
       hadContext: true,

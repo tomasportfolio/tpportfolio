@@ -14,7 +14,7 @@ function CaseWindow({ item, lang, index }: { item: V2Case; lang: "es" | "en"; in
   return (
     <WindowFrame
       id={item.id}
-      title={item.client}
+      title={typeof item.client === "string" ? item.client : item.client[lang]}
       meta={`${item.dates[lang]} · ${item.duration[lang]}`}
       footRight={`${String(index + 1).padStart(2, "0")} / ${String(v2Cases.length).padStart(2, "0")}`}
       className="scroll-mt-6"

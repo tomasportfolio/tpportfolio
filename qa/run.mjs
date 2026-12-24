@@ -603,13 +603,13 @@ async function runInteractions(browser, base) {
     })
   }
 
-  // PARADISE
+  // Boutique production company block
   {
     const vp = vps[1]
-    await run('independent-consultant has PARADISE_PITCHES with 2 thumbs', vp, async () => {
+    await run('independent-consultant has AI_PITCHES with 2 thumbs', vp, async () => {
       const { ctx, page } = await openPage(vp, '/work/independent-consultant')
       try {
-        const sec = page.locator('section[aria-label="PARADISE_PITCHES"]')
+        const sec = page.locator('section[aria-label="AI_PITCHES"]')
         if ((await sec.count()) === 0) return 'absent'
         const n = await sec.first().locator('.vw-thumb').count()
         return { pass: n === 2, detail: `${n} thumbnails` }
@@ -645,12 +645,12 @@ async function runInteractions(browser, base) {
         return { pass: opened && closed, detail: `opened=${opened} closedByEscape=${closed}${byButton}` }
       } finally { await ctx.close() }
     })
-    await run('ai-experiments: BURGER KING / SUBWAY play inline (no dialog)', vp, async () => {
+    await run('ai-experiments: BURGER KING plays inline (no dialog)', vp, async () => {
       const { ctx, page } = await openPage(vp, '/work/ai-experiments')
       try {
         const det = []
         let ok = true, found = 0
-        for (const [kw, re, vid] of [['BURGER KING', /(Ad Messi|Messi Ad) BURGER KING/, 'pAdrOyzmmZs'], ['SUBWAY', /(Demo de producto|Product Demo) SUBWAY/, 'zW8DP4fr7xA']]) {
+        for (const [kw, re, vid] of [['BURGER KING', /(Ad Messi|Messi Ad) BURGER KING/, 'pAdrOyzmmZs']]) {
           const playBtn = () => page.locator(`button[aria-label*="${kw}"]`).locator('visible=true').first()
           if ((await playBtn().count()) === 0) {
             const t = page.getByText(re).first()

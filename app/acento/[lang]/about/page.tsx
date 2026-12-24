@@ -1,7 +1,7 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 import { Mark } from "../../_components/name"
-import { href, isLang, profile, site, type Lang } from "../../_content/site"
+import { nameIn, href, isLang, profile, site, type Lang } from "../../_content/site"
 
 type Params = Promise<{ lang: string }>
 
@@ -68,16 +68,16 @@ export default async function ProfilePage({ params }: { params: Params }) {
           {profile.path.map((step) => {
             const row = (
               <>
-                <span className="path__years">{step.years}</span>
+                <span className="path__years">{nameIn(step.years, lang)}</span>
                 <span className="path__company">
                   <Mark />
-                  <span className="stress">{step.company}</span>
+                  <span className="stress">{nameIn(step.company, lang)}</span>
                 </span>
                 <span className="path__role">{step.role}</span>
               </>
             )
             return (
-              <li key={`${step.years}-${step.company}`}>
+              <li key={`${nameIn(step.years, lang)}-${nameIn(step.company, lang)}`}>
                 {step.slug ? (
                   <Link className="path__row" href={href(lang, `/work/${step.slug}`)}>
                     {row}

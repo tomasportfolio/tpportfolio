@@ -35,7 +35,6 @@ import { AI_FILTER_PARAM } from "@/lib/site-state"
 import { useVisualMode } from "@/components/visual-mode-context"
 import { RetroPanel } from "@/components/retro-panel"
 import thumbMessiBK from "./thumb_2026_messi_bk.jpg"
-import thumbSubway from "./thumb_2026_subway.jpg"
 import thumbAyNotDead from "./thumb_2026_ay_not_dead.jpg"
 import thumbAND1 from "./thumb_AND_1.png"
 import thumbUGCMODEL1 from "./thumb_UGCMODEL_1.png"
@@ -182,22 +181,6 @@ function getWorks2026Items(language: SupportedLanguage): Work2026Item[] {
       videoId: "pAdrOyzmmZs",
       youtubeUrl: "https://youtu.be/pAdrOyzmmZs",
       thumbnail: thumbMessiBK,
-      locked: false,
-      opensPopup: false,
-    },
-    {
-      id: "demo-producto",
-      kind: "embed",
-      mediaTag: "video",
-      title: { es: "Demo de producto SUBWAY", en: "Product Demo SUBWAY" },
-      description: {
-        es: "Video embebido de referencia. Usa el mismo espacio visual que una galería.",
-        en: "Embedded reference video. It uses the same visual area as a gallery.",
-      },
-      videoId: "zW8DP4fr7xA",
-      youtubeUrl:
-        "https://www.youtube.com/watch?v=zW8DP4fr7xA&list=PLTai-gQI1os01OvFV9Xid5OXWWgoM9FCP&index=2",
-      thumbnail: thumbSubway,
       locked: false,
       opensPopup: false,
     },
@@ -2414,7 +2397,7 @@ function Works2026Carousel({
                 </div>
               )}
 
-              <div className="grid gap-3 xl:h-full xl:grid-rows-[40px_repeat(4,minmax(0,1fr))]">
+              <div className="grid gap-3 xl:h-full xl:grid-rows-[40px_repeat(3,minmax(0,1fr))]">
                 <div className="flex items-center justify-end gap-2">
                   <button
                     onClick={goPrev}
@@ -2604,7 +2587,7 @@ export default function AIExperimentsPage() {
     en: "https://www.youtube.com/watch?v=U6_3OB7ljvY&list=PLTai-gQI1os0TbsVxwy7hfGDe_eOUIPJO",
   }
 
-  const subwayLink = {
+  const sandwichPitchLink = {
     es: "https://www.youtube.com/watch?v=zW8DP4fr7xA&list=PLTai-gQI1os01OvFV9Xid5OXWWgoM9FCP&index=1",
     en: "https://www.youtube.com/watch?v=zW8DP4fr7xA&list=PLTai-gQI1os01OvFV9Xid5OXWWgoM9FCP&index=1",
   }
@@ -2705,9 +2688,9 @@ export default function AIExperimentsPage() {
                   A finales de <B>2022</B> empecé de forma autodidacta a aprender sobre IA, en <B>2023</B> generé un
                   LoRA de mi persona. Desde junio de <B>2024</B> participo del curso y comunidad de IA generativa{" "}
                   <B>Morfeo Academy</B>. Desde <B>2024</B> hasta principios de <B>2026</B> fui AI & Content Consultant &
-                  Producer en <B>Paradise.la</B>, donde trabajé en la transición hacia una productora audiovisual
+                  Producer en una <B>productora boutique</B>, donde trabajé en la transición hacia una productora audiovisual
                   impulsada por IA. Trabajo como creative technologist: uso un stack de IA todos los días para
-                  prototipar ideas y acelerar la producción de contenido. En <B>Paradise.la</B> el resultado fue pasar
+                  prototipar ideas y acelerar la producción de contenido. En esa <B>productora boutique</B> el resultado fue pasar
                   de ciclos de concepto a entrega de más de 2 semanas a 3–4 días. Exploro herramientas y workflows para
                   marcas y equipos, con foco en acelerar, iterar, reducir fricción y mejorar la calidad. Trabajo con IA en:{" "}
                   <span className="font-cyber text-neon-cyan">IMAGEN</span>: Nanobanana, GPT2, Flux, Midjourney.{" "}
@@ -2721,9 +2704,9 @@ export default function AIExperimentsPage() {
                   In late <B>2022</B> I started teaching myself about AI, and in <B>2023</B> I generated a LoRA of
                   myself. Since June <B>2024</B> I have been part of the generative AI course and community{" "}
                   <B>Morfeo Academy</B>. From <B>2024</B> to early <B>2026</B> I was AI & Content Consultant & Producer
-                  at <B>Paradise.la</B>, where I worked on its transition toward an AI-driven audiovisual production
+                  at a <B>boutique production company</B>, where I worked on its transition toward an AI-driven audiovisual production
                   company. I work as a creative technologist: I use an AI stack every day to prototype ideas and speed
-                  up content production. At <B>Paradise.la</B> the result was going from concept-to-delivery cycles of
+                  up content production. At that <B>boutique production company</B> the result was going from concept-to-delivery cycles of
                   2+ weeks to 3–4 days. I explore tools and workflows for brands and teams, focused on accelerating,
                   iterating, reducing friction and improving quality. I work with AI across{" "}
                   <span className="font-cyber text-neon-cyan">IMAGE</span>: Nanobanana, GPT2, Flux, Midjourney.{" "}
@@ -2873,7 +2856,7 @@ export default function AIExperimentsPage() {
                       ? "Animatic de técnica mixta: footage + contenido IA (esto último a mi cargo).\nPipeline IA end-to-end: im\u00e1genes -> video."
                       : "Mixed-technique animatic: footage + AI content (the AI part was my responsibility).\nEnd-to-end AI pipeline: images -> video."}
                   </div>
-                  <a href={subwayLink[currentLanguage]} target="_blank" rel="noreferrer" className="mt-3 block">
+                  <a href={sandwichPitchLink[currentLanguage]} target="_blank" rel="noreferrer" className="mt-3 block">
                     <div className="aspect-video w-full overflow-hidden rounded-md border border-neon-green/30 bg-black">
                       <img
                         src="https://img.youtube.com/vi/zW8DP4fr7xA/hqdefault.jpg"
@@ -2895,7 +2878,7 @@ export default function AIExperimentsPage() {
                       : "Skills: image and video generation.\nEditor: Fede Castro."}
                   </div>
                   <a
-                    href={subwayLink[currentLanguage]}
+                    href={sandwichPitchLink[currentLanguage]}
                     target="_blank"
                     rel="noreferrer"
                     className="vw-link mt-3 inline-block"
@@ -3028,8 +3011,8 @@ export default function AIExperimentsPage() {
                 </a>
                 <p className="mt-3 text-base leading-relaxed text-neon-green/90">
                   {currentLanguage === "es"
-                    ? "Canva ad hoc para Paradise. Propuesta de grilla de 3 para Instagram: (1) placa intro -CANVA- (2) foto/captura del video (3) placa negra con marca/año."
-                    : "Custom Canva for Paradise. 3-tile Instagram grid: (1) intro card -CANVA- (2) video still (3) black card with brand/year."}
+                    ? "Canva ad hoc para una productora boutique. Propuesta de grilla de 3 para Instagram: (1) placa intro -CANVA- (2) foto/captura del video (3) placa negra con marca/año."
+                    : "Custom Canva for a boutique production company. 3-tile Instagram grid: (1) intro card -CANVA- (2) video still (3) black card with brand/year."}
                 </p>
               </div>
 

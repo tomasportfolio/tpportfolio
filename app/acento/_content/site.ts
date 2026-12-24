@@ -100,8 +100,8 @@ export const home = {
         {
           who: "Air New Zealand",
           what: {
-            es: "Lanzamiento de la marca en Sudamérica y plan de negocios a 5 años.",
-            en: "Brand launch in South America and a 5-year business plan.",
+            es: "Lanzamiento de la marca en Sudamérica, en equipo, y plan de negocios a 5 años.",
+            en: "Brand launch in South America, as part of the team, and a 5-year business plan.",
           },
         },
         {
@@ -162,7 +162,7 @@ export const home = {
       },
       proofs: [
         {
-          who: "Paradise.la",
+          who: { es: "Productora boutique", en: "Boutique production company" },
           what: {
             es: "De más de 2 semanas a 3 o 4 días, de concepto a entrega, en producciones piloto.",
             en: "From 2+ weeks to 3 or 4 days, concept to delivery, on pilot productions.",
@@ -215,8 +215,8 @@ export const home = {
 
   profileHeading: { es: "Perfil", en: "Profile" } as L,
   profileText: {
-    es: "Me formé en agencias y mi carrera de marca empezó en The Walt Disney Company. Después lideré el marketing regional de Air New Zealand y, desde 2020, acompaño a marcas que se lanzan o cambian de etapa. Uso IA todos los días para prototipar campañas y acelerar la producción.",
-    en: "I trained in agencies and my brand career began at The Walt Disney Company. I then led regional marketing for Air New Zealand and, since 2020, I work with brands that are launching or changing stage. I use AI every day to prototype campaigns and speed up production.",
+    es: "Me formé en agencias y mi carrera de marca empezó en The Walt Disney Company. Después trabajé en el marketing regional de Air New Zealand y, desde 2020, acompaño a marcas que se lanzan o cambian de etapa. Uso IA todos los días para prototipar campañas y acelerar la producción.",
+    en: "I trained in agencies and my brand career began at The Walt Disney Company. I then worked on regional marketing for Air New Zealand and, since 2020, I work with brands that are launching or changing stage. I use AI every day to prototype campaigns and speed up production.",
   } as L,
   profileLink: { es: "Leer el perfil completo", en: "Read the full profile" } as L,
 }
@@ -276,12 +276,15 @@ export type Project = {
   context: L
   blocks: { heading: L; items: L[] }[]
   stats?: { value: L; label: L }[]
-  entries?: { company: string; title: string; dates: L; sector: L; text: L }[]
+  entries?: { company: string | L; title: string; dates: L; sector: L; text: L }[]
   videosHeading?: L
   videos?: Video[]
   outcome: { heading: L; text: L }
   links?: { href: string; label: L; external?: boolean }[]
 }
+
+/** Names are plain text unless they change with the language. */
+export const nameIn = (value: string | L, lang: "es" | "en") => (typeof value === "string" ? value : value[lang])
 
 const fromLib = (items: { videoId?: string; title: L; description?: L }[]): Video[] =>
   items.filter((v) => v.videoId).map((v) => ({ videoId: v.videoId as string, title: v.title, note: v.description }))
@@ -304,8 +307,11 @@ const aiVideos: Video[] = [
   },
   {
     videoId: "zW8DP4fr7xA",
-    title: { es: "Demo de producto Subway", en: "Subway product demo" },
-    note: { es: "Demo de producto generada con IA.", en: "AI-generated product demo." },
+    title: { es: "Pitch Sandwiches México: animatic", en: "Mexico sandwich pitch: animatic" },
+    note: {
+      es: "Animatic de técnica mixta: footage y contenido generado con IA. Pipeline de punta a punta: imágenes y video.",
+      en: "Mixed-technique animatic: footage and AI-generated content. End-to-end pipeline: images and video.",
+    },
   },
   {
     videoId: "U6_3OB7ljvY",
@@ -340,15 +346,14 @@ export const projects: Project[] = [
     },
     thumb: thumbMessi,
     context: {
-      es: "Exploro IA de forma autodidacta desde fines de 2022. En 2023 generé un LoRA de mi persona y desde junio de 2024 participo del curso y la comunidad de Morfeo Academy. Mi experiencia profesional con IA es mi trabajo como AI & Content Consultant & Producer en Paradise.la, de julio de 2024 a enero de 2026, durante su transformación en una productora audiovisual impulsada por IA.",
-      en: "I have explored AI as a self-taught practitioner since late 2022. In 2023 I generated a LoRA of myself, and since June 2024 I have been part of Morfeo Academy's course and community. My professional AI experience is my work as AI & Content Consultant & Producer at Paradise.la, from July 2024 to January 2026, during its transformation into an AI-driven audiovisual production company.",
+      es: "Exploro IA de forma autodidacta desde fines de 2022. En 2023 generé un LoRA de mi persona y desde junio de 2024 participo del curso y la comunidad de Morfeo Academy. Mi experiencia profesional con IA es mi trabajo como AI & Content Consultant & Producer en una productora boutique, de julio de 2024 a enero de 2026, durante su transformación en una productora audiovisual impulsada por IA.",
+      en: "I have explored AI as a self-taught practitioner since late 2022. In 2023 I generated a LoRA of myself, and since June 2024 I have been part of Morfeo Academy's course and community. My professional AI experience is my work as AI & Content Consultant & Producer at a boutique production company, from July 2024 to January 2026, during its transformation into an AI-driven audiovisual production company.",
     },
     blocks: [
       {
         heading: { es: "Trabajos 2026", en: "2026 works" },
         items: [
           { es: "Ad Messi Burger King (en proceso).", en: "Messi ad for Burger King (in progress)." },
-          { es: "Demo de producto Subway.", en: "Subway product demo." },
           { es: "Campaña de moda AY NOT DEAD.", en: "AY NOT DEAD fashion campaign." },
           { es: "Contenido UGC.", en: "UGC content." },
         ],
@@ -394,8 +399,8 @@ export const projects: Project[] = [
     outcome: {
       heading: { es: "Qué cambió", en: "What changed" },
       text: {
-        es: "En las producciones piloto de Paradise.la, los ciclos de concepto a entrega pasaron de más de 2 semanas a 3 o 4 días.",
-        en: "On Paradise.la pilot productions, concept-to-delivery cycles dropped from 2+ weeks to 3 or 4 days.",
+        es: "En las producciones piloto de una productora boutique, los ciclos de concepto a entrega pasaron de más de 2 semanas a 3 o 4 días.",
+        en: "On a boutique production company's pilot productions, concept-to-delivery cycles dropped from 2+ weeks to 3 or 4 days.",
       },
     },
     links: [
@@ -457,7 +462,27 @@ export const projects: Project[] = [
     ],
     entries: [
       {
-        company: "Paradise.la",
+        company: "BECOME",
+        title: "Partner",
+        dates: { es: "nov 2026 a hoy", en: "Nov 2026 to now" },
+        sector: { es: "Marketing, comunicación e IA aplicada", en: "Marketing, communications and applied AI" },
+        text: {
+          es: "Consultora de marketing, comunicación e IA aplicada, en sociedad con Natalia Gonzalez Amato. Trabajé en el refresh de marca, la oferta y la web, diseñada y construida con IA.",
+          en: "Marketing, communications and applied AI consultancy, in partnership with Natalia Gonzalez Amato. I worked on the brand refresh, the offer and the website, designed and built with AI.",
+        },
+      },
+      {
+        company: "Cada Una",
+        title: "Marketing & AI Automation Consultant",
+        dates: { es: "oct 2026 a hoy", en: "Oct 2026 to now" },
+        sector: { es: "Comunidad de mujeres profesionales y líderes", en: "Community of professional women and leaders" },
+        text: {
+          es: "CRM y automatización para una comunidad de mujeres profesionales de LATAM: base unificada, embudo de membresía, bienvenida por Instagram y newsletter.",
+          en: "CRM and automation for a LATAM community of professional women: unified database, membership pipeline, Instagram welcome and newsletter.",
+        },
+      },
+      {
+        company: { es: "Productora boutique", en: "Boutique production company" },
         title: "AI & Content Consultant & Producer",
         dates: { es: "jul 2024 a ene 2026", en: "Jul 2024 to Jan 2026" },
         sector: { es: "Producción audiovisual", en: "Audiovisual production" },
@@ -559,8 +584,8 @@ export const projects: Project[] = [
       },
     },
     context: {
-      es: "Entre diciembre de 2015 y junio de 2020 fui el líder de marketing regional de Air New Zealand para Sudamérica: Argentina, Brasil, Chile y Uruguay. Fui responsable del lanzamiento de la marca en la región y de la estrategia de salida al mercado de una nueva ruta de larga distancia.",
-      en: "From December 2015 to June 2020 I was Air New Zealand's regional marketing lead for South America: Argentina, Brazil, Chile and Uruguay. I was responsible for the brand launch in the region and for the market launch strategy of a new long-haul route.",
+      es: "Entre diciembre de 2015 y junio de 2020 fui parte del equipo de marketing de Air New Zealand para Sudamérica: Argentina, Brasil, Chile y Uruguay. Lancé la marca en la región junto a Natalia Gonzalez Amato, gerenta de Marketing, y el resto del equipo, y ejecuté la estrategia de salida al mercado de una nueva ruta de larga distancia.",
+      en: "From December 2015 to June 2020 I was part of Air New Zealand's marketing team for South America: Argentina, Brazil, Chile and Uruguay. I launched the brand in the region together with Natalia Gonzalez Amato, Marketing Manager, and the rest of the team, and executed the market launch strategy for a new long-haul route.",
     },
     blocks: [
       {
@@ -575,8 +600,8 @@ export const projects: Project[] = [
             en: "I co-developed the 5-year business plan for South America, aligning brand, commercial and partnership strategy.",
           },
           {
-            es: "Lideré el posicionamiento y las campañas 360° integradas, B2C y B2B, en los cuatro mercados.",
-            en: "I led positioning and integrated 360° campaigns, B2C and B2B, across the four markets.",
+            es: "Trabajé en el posicionamiento y las campañas 360° integradas, B2C y B2B, en los cuatro mercados.",
+            en: "I worked on positioning and integrated 360° campaigns, B2C and B2B, across the four markets.",
           },
         ],
       },
@@ -836,12 +861,12 @@ export const profile = {
       en: "I trained in agencies (Altheim and J. Walter Thompson), and my brand career began at The Walt Disney Company: brand promotions and partnerships for all of Latin America, then digital distribution and Disney Labs, its innovation programme.",
     },
     {
-      es: "En Air New Zealand, de 2015 a 2020, lideré el marketing regional y el desarrollo de mercado para Sudamérica: lanzamiento de marca, plan de negocios a 5 años y cinco agencias trabajando con una sola voz.",
-      en: "At Air New Zealand, from 2015 to 2020, I led regional marketing and market development for South America: brand launch, a 5-year business plan and five agencies working with a single voice.",
+      es: "En Air New Zealand, de 2015 a 2020, trabajé en el marketing regional y el desarrollo de mercado para Sudamérica: lanzamiento de marca junto a la gerenta de Marketing y el equipo, plan de negocios a 5 años y cinco agencias trabajando con una sola voz.",
+      en: "At Air New Zealand, from 2015 to 2020, I worked on regional marketing and market development for South America: brand launch together with the Marketing Manager and the team, a 5-year business plan and five agencies working with a single voice.",
     },
     {
-      es: "Desde 2020 acompaño a marcas en lanzamiento o en transición: Stone Movistar (esports y streaming), Airtm (fintech), DrGea.com (healthtech) y Paradise.la (producción creativa con IA).",
-      en: "Since 2020 I have worked with brands that are launching or in transition: Stone Movistar (esports and streaming), Airtm (fintech), DrGea.com (healthtech) and Paradise.la (creative production with AI).",
+      es: "Desde 2020 acompaño a marcas en lanzamiento o en transición: Stone Movistar (esports y streaming), Airtm (fintech), DrGea.com (healthtech), una productora boutique (producción creativa con IA) y Cada Una (comunidad, CRM y automatización). Desde noviembre de 2026 soy socio de BECOME.",
+      en: "Since 2020 I have worked with brands that are launching or in transition: Stone Movistar (esports and streaming), Airtm (fintech), DrGea.com (healthtech), a boutique production company (creative production with AI) and Cada Una (community, CRM and automation). Since November 2026 I have been a partner at BECOME.",
     },
     {
       es: "No miro la cultura desde afuera: soy fan del deporte, del stand-up y del hardware. Y uso todos los días un stack de IA para prototipar campañas, acelerar la producción de contenido y ampliar lo que puede entregar un equipo de marca chico.",
@@ -888,7 +913,9 @@ export const profile = {
   ] as { heading: L; items: L[] }[],
   pathHeading: { es: "Trayectoria", en: "Career path" } as L,
   path: [
-    { years: "2024-2026", company: "Paradise.la", role: "AI & Content Consultant & Producer", slug: "independent-consultant" },
+    { years: { es: "2026-hoy", en: "2026-now" }, company: "BECOME", role: "Partner", slug: "independent-consultant" },
+    { years: { es: "2026-hoy", en: "2026-now" }, company: "Cada Una", role: "Marketing & AI Automation Consultant", slug: "independent-consultant" },
+    { years: "2024-2026", company: { es: "Productora boutique", en: "Boutique production company" }, role: "AI & Content Consultant & Producer", slug: "independent-consultant" },
     { years: "2024", company: "$MAGAIBA", role: "Community, Comms & AI Content (side project)" },
     { years: "2023-2024", company: "DrGea.com", role: "Head of Communications", slug: "independent-consultant" },
     { years: "2022-2023", company: "Sinerlogic", role: "Marketing & Branding Consultant", slug: "independent-consultant" },

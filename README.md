@@ -2,15 +2,14 @@
 
 Deploy: `tomaspero.vercel.app` (Vercel, from the `main` branch of this repository).
 
-## Current version: r56 (2026-12-23) — Security updates and lighter images
+## Current version: r57 (2026-12-23) — BECOME and Cada Una
 
-No change to the site's content or looks.
+- **Consulting and timeline.** BECOME (partner, since November 2026) and Cada Una (Marketing & AI Automation Consultant, since October 2026) come first.
+- **Case pages.** The results band at the top is gone from the four case pages.
+- **Air New Zealand.** The brand launch is told as teamwork, with Natalia Gonzalez Amato as Marketing Manager.
+- **AI experiments.** The sandwich pitch video appears once, under 2025.
 
-- **Next.js 15.5.31.** Security release of the same 15.5 line, plus the safe updates `npm audit` offered for other packages.
-- **Clippy.** The assistant's image goes from 1.4 MB to 20 KB on every page that shows it.
-- **About.** The portrait goes from 573 KB to 23 KB.
-
-Previous version: r54 (2026-11-24) — New GitHub account name. (r55 was used for a local design draft and was not released.)
+Previous version: r56 (2026-12-23) — Security updates and lighter images.
 
 Full detail in [`CHANGELOG.md`](CHANGELOG.md).
 
@@ -21,7 +20,11 @@ Each version is published as its own branch and tag; earlier versions are never 
 | Branch / tag | What it is |
 |---|---|
 | `main` | What Vercel deploys to production |
-| `release/r52-site-state`, tag `r52` | This version |
+| `release/r57-consulting-updates`, tag `r57` | This version |
+| `release/r56-security-images`, tag `r56` | Next.js 15.5.31, lighter images |
+| `release/r54-repo-owner`, tag `r54` | New GitHub account name |
+| `release/r53-docs`, tag `r53` | Project documentation |
+| `release/r52-site-state`, tag `r52` | Language and AI filter in the URL |
 | `release/r51-no-role-home`, tag `r51` | "GEN_MARKETER.exe" only in the sidebar (in production) |
 | `release/r50-compact-home`, tag `r50` | A more compact project list |
 | `release/r49-spacing-cards`, tag `r49` | Tighter gap, shorter project windows |

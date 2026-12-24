@@ -16,8 +16,21 @@ export type TimelineExtra = {
 const same = (brands: string[]) => ({ es: brands, en: brands })
 
 export const timelineExtras: Record<string, TimelineExtra> = {
-  paradise: {
-    href: "/work/independent-consultant#paradise-la",
+  become: {
+    href: "/work/independent-consultant#become",
+    brandGroups: [
+      { label: { es: "SOCIA", en: "PARTNER" }, brands: same(["Natalia Gonzalez Amato"]) },
+      { label: { es: "SITIO", en: "WEBSITE" }, brands: same(["becomemarketing.la"]) },
+    ],
+  },
+  "cada-una": {
+    href: "/work/independent-consultant#cada-una",
+    brandGroups: [
+      { label: { es: "PLATAFORMAS", en: "PLATFORMS" }, brands: same(["GoHighLevel", "Instagram"]) },
+    ],
+  },
+  "productora-boutique": {
+    href: "/work/independent-consultant#productora-boutique",
     brandGroups: [
       { label: { es: "STACK IA", en: "AI STACK" }, brands: same(["Nano Banana", "Kling", "Veo", "ElevenLabs"]) },
     ],

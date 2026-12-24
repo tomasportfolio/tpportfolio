@@ -7,7 +7,6 @@ import { VideoCarousel } from "@/components/video-carousel"
 import { useLanguage } from "@/components/language-context"
 import { airNewZealandVideos } from "@/lib/work-videos"
 import { WindowFrame } from "@/components/video-window"
-import { CaseResults, type CaseResult } from "@/components/case-results"
 
 type L = { es: string; en: string }
 
@@ -35,16 +34,16 @@ const groups: { header: string; items: L[] }[] = [
     header: "STRATEGY_AND_LAUNCH",
     items: [
       {
-        es: "Fui responsable del lanzamiento de la marca en la región y ejecuté la estrategia de salida al mercado de una nueva ruta de larga distancia, construyendo awareness de marca y relevancia cultural.",
-        en: "Responsible for the brand launch in the region; executed the market launch strategy for a new long-haul route, building brand awareness and cultural relevance.",
+        es: "Lancé la marca en la región junto a Natalia Gonzalez Amato, gerenta de Marketing, y el resto del equipo, y ejecuté la estrategia de salida al mercado de una nueva ruta de larga distancia, construyendo awareness de marca y relevancia cultural.",
+        en: "Launched the brand in the region together with Natalia Gonzalez Amato, Marketing Manager, and the rest of the team; executed the market launch strategy for a new long-haul route, building brand awareness and cultural relevance.",
       },
       {
         es: "Co-desarrollé el plan de negocios a 5 años para Sudamérica, alineando estrategia de marca, comercial y de alianzas.",
         en: "Co-developed the 5-year business plan for the South America region, aligning brand, commercial and partnership strategy.",
       },
       {
-        es: "Lideré el posicionamiento de marca y las campañas 360° integradas (B2C y B2B) en cuatro mercados: Argentina, Brasil, Chile y Uruguay.",
-        en: "Led brand positioning and integrated 360° campaigns (B2C and B2B) across four markets: Argentina, Brazil, Chile and Uruguay.",
+        es: "Trabajé en el posicionamiento de marca y las campañas 360° integradas (B2C y B2B) en cuatro mercados: Argentina, Brasil, Chile y Uruguay.",
+        en: "Worked on brand positioning and integrated 360° campaigns (B2C and B2B) across four markets: Argentina, Brazil, Chile and Uruguay.",
       },
     ],
   },
@@ -95,13 +94,6 @@ const results: L[] = [
   },
 ]
 
-// Outcome first: shown at the top of the page.
-const caseResults: CaseResult[] = [
-  { value: { es: "3x", en: "3x" }, label: { es: "visitantes desde Argentina en 2 años (+225% el primer año)", en: "visitors from Argentina in 2 years (+225% in the first year)" } },
-  { value: { es: "50% → 24%", en: "50% → 24%" }, label: { es: "personas que veían la distancia como una barrera, antes y después", en: "people who saw distance as a barrier, before and after" } },
-  { value: { es: "USD 500K+", en: "USD 500K+" }, label: { es: "presupuesto anual, 4 mercados y 5 agencias bajo una sola voz de marca", en: "annual budget, 4 markets and 5 agencies under one brand voice" } },
-]
-
 export default function AirNewZealandPage() {
   const { t, language } = useLanguage()
   const lang = language === "es" ? "es" : "en"
@@ -129,8 +121,6 @@ export default function AirNewZealandPage() {
         </div>
         <div className="h-px bg-gradient-to-r from-transparent via-neon-green to-transparent mb-6"></div>
       </div>
-
-      <CaseResults items={caseResults} />
 
       {/* Air NZ Videos Carousel */}
       <VideoCarousel items={airNewZealandVideos} title="AIR_NZ_SHOWCASE" />

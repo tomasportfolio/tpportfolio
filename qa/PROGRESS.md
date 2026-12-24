@@ -1,4 +1,4 @@
-# PROGRESS — historial de QA (r42–r56)
+# PROGRESS — historial de QA (r42–r57)
 Última actualización: 2026-12-23
 Este archivo es solo el log de corridas de QA. El plan de cada versión y lo que falta hacer no se llevan acá.
 
@@ -53,3 +53,4 @@ Este archivo es solo el log de corridas de QA. El plan de cada versión y lo que
 - r51 (`release/r51-no-role-home`): sin "GEN_MARKETER.exe" debajo del nombre en la home (2026-10-23).
 - r52 (`release/r52-site-state`): estado direccionable (`?lang=`, `?filter=`). `node run.mjs --label r52 --quick` → 34 cargas (390 y 1440, oscuro, ES), 0 errores de consola, 0 pedidos fallidos, sin scroll lateral, 22/22 interacciones (2026-11-10).
 - r56 (`release/r56-security-images`): Next 15.5.31 e imágenes livianas. `node run.mjs --label r56 --quick` → 34 cargas (390 y 1440, oscuro, ES), 0 errores de consola, 0 pedidos fallidos, sin scroll lateral, 22/22 interacciones (2026-12-23). Ojo al comparar axe con r52: esa corrida usó axe-core 4.14.0 y esta 4.11.3 (la del lockfile), que no informa `label-content-name-mismatch`; esos casos siguen pendientes.
+- r57 (`release/r57-consulting-updates`): BECOME y Cada Una. `node run.mjs --label r57 --quick` → 34 cargas (390 y 1440, oscuro, ES), 0 errores de consola, 0 pedidos fallidos, sin scroll horizontal; 22/22 interacciones. Aparte, 14 rutas a 390 y 1440, ES/EN, claro y oscuro: sin errores del sitio; solo `/canva_productora` se pasa 75 px a 390, igual que en producción.

@@ -1,6 +1,6 @@
 import type { VideoItem } from "@/components/video-carousel"
 import type { LocalizedText } from "@/lib/site-content"
-import { consultantVideos, paradiseVideos } from "@/lib/work-videos"
+import { consultantVideos, productoraVideos } from "@/lib/work-videos"
 
 // Sample content for the design lab. The texts are copied from the live pages
 // (/work/independent-consultant and /work/walt-disney-company) so every proposal
@@ -58,7 +58,7 @@ export const page = {
 }
 
 export const reelTitle = "CONSULTING_SHOWCASE"
-export const reelItems: VideoItem[] = [...consultantVideos, ...paradiseVideos]
+export const reelItems: VideoItem[] = [...consultantVideos, ...productoraVideos]
 
 export const facts: { label: L; value: L }[] = [
   { label: { es: "ROL", en: "ROLE" }, value: { es: "Consultor de marca, marketing e IA", en: "Brand, marketing & AI consultant" } },
@@ -68,8 +68,8 @@ export const facts: { label: L; value: L }[] = [
   {
     label: { es: "CLIENTES", en: "CLIENTS" },
     value: {
-      es: "Paradise.la · DrGea.com · Sinerlogic · Airtm · Stone Movistar · Go Broadway!",
-      en: "Paradise.la · DrGea.com · Sinerlogic · Airtm · Stone Movistar · Go Broadway!",
+      es: "Productora boutique · DrGea.com · Sinerlogic · Airtm · Stone Movistar · Go Broadway!",
+      en: "Boutique production company · DrGea.com · Sinerlogic · Airtm · Stone Movistar · Go Broadway!",
     },
   },
 ]
@@ -111,15 +111,15 @@ export const overview = {
     },
   ] as L[],
   clients: {
-    es: "Clientes clave: Paradise.la, DrGea.com, Sinerlogic, Airtm, Stone Movistar, Go Broadway!.",
-    en: "Key clients: Paradise.la, DrGea.com, Sinerlogic, Airtm, Stone Movistar, Go Broadway!.",
+    es: "Clientes clave: una productora boutique, DrGea.com, Sinerlogic, Airtm, Stone Movistar, Go Broadway!.",
+    en: "Key clients: a boutique production company, DrGea.com, Sinerlogic, Airtm, Stone Movistar, Go Broadway!.",
   } as L,
 }
 
 export const jobsTitle = "ENGAGEMENTS"
 export const jobs: { company: string; role: string; dates: string; sector: L; bullets: L[] }[] = [
   {
-    company: "PARADISE.LA",
+    company: "PRODUCTORA BOUTIQUE",
     role: "AI & CONTENT CONSULTANT & PRODUCER",
     dates: "JUL 2024-JAN 2026",
     sector: { es: "LATAM | Producción audiovisual", en: "LATAM | Audiovisual production" },

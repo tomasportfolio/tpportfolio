@@ -2,7 +2,7 @@ import type { VideoItem } from "@/components/video-window"
 
 // Single source of truth for the videos shown in the work pages and orbiting the timeline blocks.
 
-export const paradiseVideos: VideoItem[] = [
+export const productoraVideos: VideoItem[] = [
   {
     id: "pitch-jugos-animatic",
     type: "youtube",
@@ -17,22 +17,22 @@ export const paradiseVideos: VideoItem[] = [
     },
   },
   {
-    id: "demo-producto",
+    id: "pitch-sandwiches-animatic",
     type: "youtube",
     videoId: "zW8DP4fr7xA",
     title: {
-      es: "Demo de producto",
-      en: "Product demo",
+      es: "Pitch Sandwiches México - Animatic",
+      en: "Mexico Sandwich Pitch - Animatic",
     },
     description: {
-      es: "Demo de producto generada con IA.",
-      en: "AI-generated product demo.",
+      es: "Animatic de técnica mixta: footage + contenido generado con IA (a mi cargo). Pipeline end-to-end: imágenes y video.",
+      en: "Mixed-technique animatic: footage + AI-generated content (my part). End-to-end pipeline: images and video.",
     },
   },
 ]
 
-// The two pitch animatics shown inside the Paradise.la block of /work/independent-consultant.
-export const paradisePitchVideos: VideoItem[] = [
+// The two pitch animatics shown inside the boutique production company block of /work/independent-consultant.
+export const productoraPitchVideos: VideoItem[] = [
   {
     id: "pitch-jugos-mexico-animatic",
     type: "youtube",

@@ -12,7 +12,7 @@ import {
   altheimVideos,
   jwtVideos,
   magaibaVideos,
-  paradiseVideos,
+  productoraVideos,
   stoneMovistarVideos,
 } from "@/lib/work-videos"
 import React, { useEffect, useRef } from "react"
@@ -22,7 +22,7 @@ type Localized = { es: string; en: string }
 interface TimelineEntry {
   id: string
   year: string
-  title: string
+  title: string | Localized
   role: Localized
   description: Localized
   /** Which side of the centre line the planet sits on (desktop); the callout hangs on the other side. */
@@ -64,13 +64,35 @@ export default function Timeline() {
   const timelineRef = useRef<HTMLDivElement>(null)
 
   // Timeline data, in display order. `side` is the side of the centre line where the planet sits.
-  // Strict zig-zag, one row per block: Paradise L, $MAGAIBA R, DrGea L, AirTM R, Stone L, Go Broadway R,
+  // Strict zig-zag, one row per block: BECOME L, Cada Una R, boutique production company L, $MAGAIBA R, DrGea L, AirTM R, Stone L, Go Broadway R,
   // Air NZ L, Disney R, JWT L, Altheim R.
   const timelineItems: TimelineEntry[] = [
     {
-      id: "paradise",
+      id: "become",
+      year: "NOV 2026-PRESENT",
+      title: "BECOME",
+      role: { es: "Partner", en: "Partner" },
+      description: {
+        es: "Consultora de marketing, comunicación e IA aplicada, en sociedad con Natalia Gonzalez Amato. Trabajé en el refresh de marca, la oferta y la web, diseñada y construida con IA.",
+        en: "Marketing, communications and applied AI consultancy, in partnership with Natalia Gonzalez Amato. I worked on the brand refresh, the offer and the website, designed and built with AI.",
+      },
+      side: "left",
+    },
+    {
+      id: "cada-una",
+      year: "OCT 2026-PRESENT",
+      title: "CADA UNA",
+      role: { es: "Marketing & AI Automation Consultant", en: "Marketing & AI Automation Consultant" },
+      description: {
+        es: "CRM y automatización para una comunidad de mujeres profesionales de LATAM: base unificada, embudo de membresía, bienvenida por Instagram y newsletter.",
+        en: "CRM and automation for a LATAM community of professional women: unified database, membership pipeline, Instagram welcome and newsletter.",
+      },
+      side: "right",
+    },
+    {
+      id: "productora-boutique",
       year: "JUL 2024-JAN 2026",
-      title: "PARADISE.LA",
+      title: { es: "PRODUCTORA BOUTIQUE", en: "BOUTIQUE PRODUCTION COMPANY" },
       role: {
         es: "AI & Content Consultant & Producer",
         en: "AI & Content Consultant & Producer",
@@ -80,7 +102,7 @@ export default function Timeline() {
         en: "I advised the studio on its transition to AI-enabled creative production: I mapped its processes, designed image, video and audio pipelines applied to real client projects, and built playbooks and SOPs to train the teams. On pilot productions I cut concept-to-delivery cycles from 2+ weeks to 3–4 days.",
       },
       side: "left",
-      videos: paradiseVideos,
+      videos: productoraVideos,
     },
     {
       id: "magaiba",
@@ -165,8 +187,8 @@ export default function Timeline() {
         en: "Marketing Specialist & Market Development",
       },
       description: {
-        es: "Lideré el marketing regional para Sudamérica (Argentina, Brasil, Chile y Uruguay): lancé la marca en la región, co-desarrollé el plan de negocios a 5 años y manejé un presupuesto anual de más de USD 500K. Conduje cinco agencias de creatividad, PR, medios y activaciones bajo una sola voz de marca, y gestioné alianzas con Tourism New Zealand, All Blacks y UAR, entre otras.",
-        en: "I led regional marketing for South America (Argentina, Brazil, Chile and Uruguay): I launched the brand in the region, co-developed the 5-year business plan and managed an annual budget of over USD 500K. I ran five creative, PR, media and activation agencies under a single brand voice, and managed partnerships with Tourism New Zealand, the All Blacks and UAR, among others.",
+        es: "Fui parte del equipo de marketing para Sudamérica (Argentina, Brasil, Chile y Uruguay). Lancé la marca en la región junto a Natalia Gonzalez Amato, gerenta de Marketing, y el resto del equipo. Co-desarrollé el plan de negocios a 5 años y manejé un presupuesto anual de más de USD 500K. Conduje cinco agencias de creatividad, PR, medios y activaciones bajo una sola voz de marca, y gestioné alianzas con Tourism New Zealand, All Blacks y UAR, entre otras.",
+        en: "I was part of the marketing team for South America (Argentina, Brazil, Chile and Uruguay). I launched the brand in the region together with Natalia Gonzalez Amato, Marketing Manager, and the rest of the team. I co-developed the 5-year business plan and managed an annual budget of over USD 500K. I ran five creative, PR, media and activation agencies under a single brand voice, and managed partnerships with Tourism New Zealand, the All Blacks and UAR, among others.",
       },
       side: "left",
       videos: airNewZealandVideos,
@@ -359,7 +381,7 @@ export default function Timeline() {
         <span aria-hidden="true" className={styles.node} />
         <TimelineOrbit
           year={entry.year}
-          name={entry.title}
+          name={typeof entry.title === "string" ? entry.title : entry.title[lang]}
           tag={entry.tag}
           href={timelineExtras[entry.id].href}
           videos={entry.videos ?? []}

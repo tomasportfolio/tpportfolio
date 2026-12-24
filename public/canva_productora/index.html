@@ -272,8 +272,8 @@ option{color:var(--fg);background:var(--bg);}
 <button id="btnGrid">SHOW GRID</button>
 <label class="btn zoomBtn"><span>ZOOM UI</span><input id="uiScale" max="1" min="0.35" step="0.05" style="width:120px" type="range" value="0.50"/></label>
 <div class="t8b-toolbar-reference-wrap">
-<button id="btnReferenceParadise" class="t8b-toolbar-reference" type="button" aria-haspopup="dialog" aria-controls="referenceParadiseModal">REFERENCE</button>
-<p class="t8b-toolbar-reference-note">Abre la referencia Paradise en grande para revisar proporciones, composicion y ritmo del layout base.</p>
+<button id="btnReferenceBoutique" class="t8b-toolbar-reference" type="button" aria-haspopup="dialog" aria-controls="referenceBoutiqueModal">REFERENCE</button>
+<p class="t8b-toolbar-reference-note">Abre la referencia en grande para revisar proporciones, composicion y ritmo del layout base.</p>
 </div>
 </div>
 </header>
@@ -437,11 +437,11 @@ option{color:var(--fg);background:var(--bg);}
 <!-- Derecha -->
 <aside class="col">
 <div class="card t8b-reference-card">
-  <h3>Referencia Paradise</h3>
+  <h3>Referencia de la productora</h3>
   <figure>
-    <img src="/t8b/references/paradise-canva-reference.jpeg" alt="Referencia de grilla Paradise para replicar la primera pieza del carrusel" loading="lazy" />
+    <img src="/t8b/references/paradise-canva-reference.jpeg" alt="Referencia de grilla para replicar la primera pieza del carrusel" loading="lazy" />
   </figure>
-  <p>Este canvas fue creado para replicar la estructura de la primera pieza de la grilla: bloque tipografico editorial a la izquierda, hero crop central, panel oscuro a la derecha y cierre de marca Paradise.</p>
+  <p>Este canvas fue creado para replicar la estructura de la primera pieza de la grilla: bloque tipografico editorial a la izquierda, hero crop central, panel oscuro a la derecha y cierre de marca.</p>
   <figcaption>Usalo como guia compositiva para el primer asset del carrusel.</figcaption>
 </div>
 <div class="card">
@@ -528,7 +528,7 @@ ACTIVATION)</textarea>
   const $=s=>document.querySelector(s);
   const ui = {
     file:$('#filePhoto'), reset:$('#btnReset'), download:$('#btnDownload'), grid:$('#btnGrid'),
-    uiScale:$('#uiScale'), reference:$('#btnReferenceParadise'),
+    uiScale:$('#uiScale'), reference:$('#btnReferenceBoutique'),
     bg:$('#bgColor'), pz:$('#photoZoom'),
     // Titles
     tA:$('#titleA'), tB:$('#titleB'), tC:$('#titleC'),
@@ -553,8 +553,8 @@ ACTIVATION)</textarea>
 
   // Seguridad: si falta el modal (por edicion), no romper toda la app
   const hasFontUrlModal = !!(fontUrlModal && fontUrlInput && fontUrlCancel && fontUrlLoad);
-  const getReferenceModal = () => document.getElementById('referenceParadiseModal');
-  const getReferenceClose = () => document.getElementById('referenceParadiseClose');
+  const getReferenceModal = () => document.getElementById('referenceBoutiqueModal');
+  const getReferenceClose = () => document.getElementById('referenceBoutiqueClose');
 
   function openReferenceModal(){
     const modal = getReferenceModal();
@@ -575,7 +575,7 @@ ACTIVATION)</textarea>
 
   if(ui.reference){ ui.reference.addEventListener('click', openReferenceModal); }
   document.addEventListener('click', (event)=>{
-    if(event.target && event.target.closest && event.target.closest('#referenceParadiseClose')){
+    if(event.target && event.target.closest && event.target.closest('#referenceBoutiqueClose')){
       closeReferenceModal();
       return;
     }
@@ -1183,7 +1183,7 @@ function resetPreset(){
   });
 
   // Descargar
-  ui.download.addEventListener('click',()=>{ const a=document.createElement('a'); a.download='paradise_post.png'; a.href=stage.toDataURL('image/png',1); a.click(); });
+  ui.download.addEventListener('click',()=>{ const a=document.createElement('a'); a.download='productora_post.png'; a.href=stage.toDataURL('image/png',1); a.click(); });
 
 
   
@@ -1431,18 +1431,18 @@ function resetPreset(){
   </div>
 </div>
 
-<div id="referenceParadiseModal" class="t8b-reference-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="referenceParadiseTitle">
+<div id="referenceBoutiqueModal" class="t8b-reference-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="referenceBoutiqueTitle">
   <div class="t8b-reference-modal__panel">
     <div class="t8b-reference-modal__head">
       <div>
-        <div class="t8b-reference-modal__eyebrow">Paradise reference</div>
-        <h3 id="referenceParadiseTitle">Referencia Paradise</h3>
+        <div class="t8b-reference-modal__eyebrow">Reference</div>
+        <h3 id="referenceBoutiqueTitle">Referencia de la productora</h3>
       </div>
-      <button id="referenceParadiseClose" class="btn t8b-reference-modal__close" type="button" aria-label="Cerrar referencia">&times;</button>
+      <button id="referenceBoutiqueClose" class="btn t8b-reference-modal__close" type="button" aria-label="Cerrar referencia">&times;</button>
     </div>
     <figure class="t8b-reference-modal__figure">
-      <img src="/t8b/references/paradise-canva-reference.jpeg" alt="Referencia de grilla Paradise para replicar la primera pieza del carrusel" loading="lazy" />
-      <figcaption class="t8b-reference-modal__caption">Usala como guia compositiva para revisar el bloque editorial izquierdo, el hero crop central, el panel oscuro lateral y el cierre de marca Paradise antes de construir la primera pieza.</figcaption>
+      <img src="/t8b/references/paradise-canva-reference.jpeg" alt="Referencia de grilla para replicar la primera pieza del carrusel" loading="lazy" />
+      <figcaption class="t8b-reference-modal__caption">Usala como guia compositiva para revisar el bloque editorial izquierdo, el hero crop central, el panel oscuro lateral y el cierre de marca antes de construir la primera pieza.</figcaption>
     </figure>
   </div>
 </div>

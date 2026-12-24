@@ -24,7 +24,7 @@ Tomás trained in agencies: Altheim Comunicaciones, as Account Assistant from Ju
 
 His brand career began at The Walt Disney Company, where he worked from March 2011 to December 2015 inside one of the world's most disciplined brand systems, in three roles. At The Walt Disney Company he was Promotions Coordinator from March 2011 to May 2014: he led 360° brand promotions and third-party partnerships for Latin America across all of Disney's lines of business, with 100+ promotions per year. At The Walt Disney Company he was Digital Distribution Sales Coordinator from May 2014 to December 2015: he managed digital distribution strategy for the Rest of Latin America with partners such as Netflix, Apple/iTunes and Google Play. At The Walt Disney Company he was also Disney Labs: Corporate Entrepreneur from May 2014 to December 2015, spending 20% of his time on Disney Latin America's first corporate entrepreneurship programme, an early signal of his dual brand and technology profile.
 
-At Air New Zealand he was Marketing Specialist & Market Development from December 2015 to June 2020, and the regional marketing lead for South America (Argentina, Brazil, Chile and Uruguay). At Air New Zealand he was responsible for the brand launch in the region and for the market launch of a new long-haul route, co-developed the 5-year business plan, managed an annual regional marketing budget of over USD 500K and led five agencies (creative, PR, media and activations) under a single brand voice. Results at Air New Zealand: visitors from Argentina tripled in 2 years (+225% in the first year), and the share of people who saw distance as a barrier fell from 50% to 24%.
+At Air New Zealand he was Marketing Specialist & Market Development from December 2015 to June 2020, and part of the marketing team for South America (Argentina, Brazil, Chile and Uruguay). At Air New Zealand he launched the brand in the region together with Natalia Gonzalez Amato, Marketing Manager, and the rest of the team, executed the market launch of a new long-haul route, co-developed the 5-year business plan, managed an annual regional marketing budget of over USD 500K and led five agencies (creative, PR, media and activations) under a single brand voice. Results at Air New Zealand: visitors from Argentina tripled in 2 years (+225% in the first year), and the share of people who saw distance as a barrier fell from 50% to 24%.
 
 Since July 2020 he has worked as an independent Brand, Marketing & AI Consultant for fintech, healthtech, esports and media companies across LATAM. His independent engagements, each with its own dates, are:
 
@@ -34,13 +34,15 @@ Since July 2020 he has worked as an independent Brand, Marketing & AI Consultant
 - Sinerlogic, Marketing & Branding Consultant, in 2022 and 2023: brand identity, messaging and value proposition for a B2B logistics company.
 - DrGea.com, Head of Communications, from February 2023 to April 2024: regional brand narrative and communications for a telemedicine platform.
 - $MAGAIBA, Community, Comms & AI Content, in 2024, as a web3 and AI side project.
-- Paradise.la, AI & Content Consultant & Producer, from July 2024 to January 2026: he advised the production studio on its transition to AI-enabled creative production.
+- Boutique production company, AI & Content Consultant & Producer, from July 2024 to January 2026: he advised the company on its transition to AI-enabled creative production.
+- Cada Una, Marketing & AI Automation Consultant, since October 2026: CRM and automation for a LATAM community of professional women and leaders.
+- BECOME, Partner, since November 2026: marketing, communications and applied AI consultancy, in partnership with Natalia Gonzalez Amato.
 
 ## Creative technology
 
 Tomás has explored artificial intelligence as a self-taught practitioner since late 2022. In 2023 he generated a LoRA of himself. Since June 2024 he has been part of Morfeo Academy's course and community. He runs a daily AI stack (ChatGPT, Claude, Perplexity, NotebookLM, Flux, Midjourney, Kling, Veo, ElevenLabs and v0, among others) to prototype campaigns, accelerate content production and expand what a small brand team can deliver. He also builds his own tools: local audio transcription, video subtitling, image resizing and lead extraction, under his personal AI brand the8bureau.
 
-His professional experience directly related to AI is his work as AI & Content Consultant & Producer at Paradise.la, from July 2024 to January 2026, where concept-to-delivery cycles dropped from 2+ weeks to 3–4 days on pilot productions.
+His professional experience directly related to AI is his work as AI & Content Consultant & Producer at a boutique production company, from July 2024 to January 2026, where concept-to-delivery cycles dropped from 2+ weeks to 3–4 days on pilot productions.
 
 ## Cultural lens
 

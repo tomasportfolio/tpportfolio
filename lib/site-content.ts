@@ -24,7 +24,7 @@ export interface NavigationItem {
 
 export interface TimelineEntry {
   year: string
-  title: string
+  title: string | LocalizedText
   role: LocalizedText
   description: LocalizedText
 }
@@ -114,8 +114,8 @@ export const homeProjects: HomeProject[] = [
     clientLine2: 'Marketing Specialist & Market Development',
     slug: 'air-new-zealand',
     summary: {
-      es: 'Líder de marketing regional para Sudamérica: lanzamiento de marca, plan de negocios a 5 años, campañas 360° y cinco agencias bajo una sola voz de marca.',
-      en: 'Regional marketing lead for South America: brand launch, 5-year business plan, 360° campaigns and five agencies under a single brand voice.',
+      es: 'Marketing regional para Sudamérica: lanzamiento de marca en equipo, plan de negocios a 5 años, campañas 360° y cinco agencias bajo una sola voz de marca.',
+      en: 'Regional marketing for South America: brand launch as part of the team, 5-year business plan, 360° campaigns and five agencies under a single brand voice.',
     },
   },
   {
@@ -163,8 +163,26 @@ export const specialties = [
 
 export const timelineEntries: TimelineEntry[] = [
   {
+    year: 'NOV 2026-PRESENT',
+    title: 'BECOME',
+    role: { es: 'Partner', en: 'Partner' },
+    description: {
+      es: 'Consultora de marketing, comunicación e IA aplicada, en sociedad con Natalia Gonzalez Amato: refresh de marca, oferta y web diseñada y construida con IA (https://becomemarketing.la).',
+      en: 'Marketing, communications and applied AI consultancy, in partnership with Natalia Gonzalez Amato: brand refresh, offer and a website designed and built with AI (https://becomemarketing.la).',
+    },
+  },
+  {
+    year: 'OCT 2026-PRESENT',
+    title: 'CADA UNA',
+    role: { es: 'Marketing & AI Automation Consultant', en: 'Marketing & AI Automation Consultant' },
+    description: {
+      es: 'CRM y automatización para una comunidad de mujeres profesionales de LATAM: base unificada, embudo de membresía, bienvenida por Instagram y newsletter.',
+      en: 'CRM and automation for a LATAM community of professional women: unified database, membership pipeline, Instagram welcome and newsletter.',
+    },
+  },
+  {
     year: 'JUL 2024-JAN 2026',
-    title: 'PARADISE.LA',
+    title: { es: 'PRODUCTORA BOUTIQUE', en: 'BOUTIQUE PRODUCTION COMPANY' },
     role: { es: 'AI & Content Consultant & Producer', en: 'AI & Content Consultant & Producer' },
     description: {
       es: 'Consultoría estratégica para la transición de la productora hacia la producción creativa con IA: pipelines asistidos por IA aplicados a proyectos reales de clientes, con ciclos de concepto a entrega que pasaron de más de 2 semanas a 3–4 días en producciones piloto.',
@@ -230,8 +248,8 @@ export const timelineEntries: TimelineEntry[] = [
     title: 'AIR NEW ZEALAND',
     role: { es: 'Marketing Specialist & Market Development', en: 'Marketing Specialist & Market Development' },
     description: {
-      es: 'Líder de marketing regional para Sudamérica (Argentina, Brasil, Chile y Uruguay): lanzamiento de marca, plan de negocios a 5 años, campañas 360° y cinco agencias bajo una sola voz de marca.',
-      en: 'Regional marketing lead for South America (Argentina, Brazil, Chile and Uruguay): brand launch, 5-year business plan, 360° campaigns and five agencies under a single brand voice.',
+      es: 'Parte del equipo de marketing para Sudamérica (Argentina, Brasil, Chile y Uruguay): lanzamiento de marca junto a Natalia Gonzalez Amato, gerenta de Marketing, y el resto del equipo, plan de negocios a 5 años, campañas 360° y cinco agencias bajo una sola voz de marca.',
+      en: 'Part of the marketing team for South America (Argentina, Brazil, Chile and Uruguay): brand launch together with Natalia Gonzalez Amato, Marketing Manager, and the rest of the team, 5-year business plan, 360° campaigns and five agencies under a single brand voice.',
     },
   },
   {
@@ -269,8 +287,8 @@ export const timelineEntries: TimelineEntry[] = [
 export const aiExperimentsAgentSummary = {
   route: '/work/ai-experiments',
   overview: {
-    es: 'Tomás trabaja como creative technologist: explora IA de forma autodidacta desde fines de 2022. En 2023 generó un LoRA de su persona. Desde junio de 2024 participa del curso y la comunidad de Morfeo Academy. Su experiencia profesional aplicada a IA incluye su trabajo como AI & Content Consultant & Producer en Paradise.la, de julio de 2024 a enero de 2026, durante la transformación hacia una productora audiovisual impulsada por IA; en las producciones piloto de Paradise.la, los ciclos de concepto a entrega pasaron de más de 2 semanas a 3–4 días. Además desarrolla experimentos, herramientas y workflows para marcas y equipos.',
-    en: 'Tomás works as a creative technologist and has explored AI as a self-taught practitioner since late 2022. In 2023 he generated a LoRA of himself. Since June 2024, he has been part of Morfeo Academy’s course and community. His professional AI experience includes working as AI & Content Consultant & Producer at Paradise.la, from July 2024 to January 2026, during its transformation into an AI-driven audiovisual production company; on Paradise.la pilot productions, concept-to-delivery cycles dropped from 2+ weeks to 3–4 days. He also develops experiments, tools and workflows for brands and teams.',
+    es: 'Tomás trabaja como creative technologist: explora IA de forma autodidacta desde fines de 2022. En 2023 generó un LoRA de su persona. Desde junio de 2024 participa del curso y la comunidad de Morfeo Academy. Su experiencia profesional aplicada a IA incluye su trabajo como AI & Content Consultant & Producer en una productora boutique, de julio de 2024 a enero de 2026, durante la transformación hacia una productora audiovisual impulsada por IA; en las producciones piloto, los ciclos de concepto a entrega pasaron de más de 2 semanas a 3–4 días. Además desarrolla experimentos, herramientas y workflows para marcas y equipos.',
+    en: 'Tomás works as a creative technologist and has explored AI as a self-taught practitioner since late 2022. In 2023 he generated a LoRA of himself. Since June 2024, he has been part of Morfeo Academy’s course and community. His professional AI experience includes working as AI & Content Consultant & Producer at a boutique production company, from July 2024 to January 2026, during its transformation into an AI-driven audiovisual production company; on pilot productions, concept-to-delivery cycles dropped from 2+ weeks to 3–4 days. He also develops experiments, tools and workflows for brands and teams.',
   },
   stack: [
     { label: 'Image', items: ['Nanobanana', 'Seedream', 'Leonardo', 'Flux', 'Ideogram', 'GoogleFX', 'Midjourney'] },
@@ -323,8 +341,8 @@ export const aiExperimentsAgentSummary = {
       route: '/canva_productora',
       title: 'CANVA_PRODUCTORA',
       summary: {
-        es: 'Mini app para proponer una grilla 3x para Paradise con intro, still y tarjeta negra de marca/a\u00f1o.',
-        en: 'Mini app to assemble a 3-tile Paradise grid with intro card, still image and black brand/year card.',
+        es: 'Mini app para proponer una grilla 3x para una productora boutique con intro, still y tarjeta negra de marca/a\u00f1o.',
+        en: 'Mini app to assemble a 3-tile grid for a boutique production company, with intro card, still image and black brand/year card.',
       },
     },
     {
@@ -400,8 +418,8 @@ export const aiExperimentsAgentSummary = {
 } as const
 
 export const aiExperienceAnswer = {
-  es: 'Tomás trabaja como creative technologist. Empezó a explorar inteligencia artificial de forma autodidacta a fines de 2022. En 2023 generó un LoRA de su persona. Desde junio de 2024 participa del curso y la comunidad de Morfeo Academy. En el plano profesional, su experiencia directamente vinculada a IA es su trabajo como AI & Content Consultant & Producer en Paradise.la, entre julio de 2024 y enero de 2026, en la transición hacia una productora audiovisual impulsada por inteligencia artificial: en las producciones piloto de Paradise.la, los ciclos de concepto a entrega pasaron de más de 2 semanas a 3–4 días. Sus experimentos y herramientas están en la sección AI Experiments.',
-  en: 'Tomás works as a creative technologist. He began exploring artificial intelligence independently in late 2022. In 2023, he generated a LoRA of himself. Since June 2024, he has been part of Morfeo Academy’s course and community. Professionally, his directly AI-related experience is his work as AI & Content Consultant & Producer at Paradise.la, from July 2024 to January 2026, during its transition toward an AI-driven audiovisual production company: on Paradise.la pilot productions, concept-to-delivery cycles dropped from 2+ weeks to 3–4 days. His experiments and tools are featured in the AI Experiments section.',
+  es: 'Tomás trabaja como creative technologist. Empezó a explorar inteligencia artificial de forma autodidacta a fines de 2022. En 2023 generó un LoRA de su persona. Desde junio de 2024 participa del curso y la comunidad de Morfeo Academy. En el plano profesional, su experiencia directamente vinculada a IA es su trabajo como AI & Content Consultant & Producer en una productora boutique, entre julio de 2024 y enero de 2026, en la transición hacia una productora audiovisual impulsada por inteligencia artificial: en las producciones piloto, los ciclos de concepto a entrega pasaron de más de 2 semanas a 3–4 días. Sus experimentos y herramientas están en la sección AI Experiments.',
+  en: 'Tomás works as a creative technologist. He began exploring artificial intelligence independently in late 2022. In 2023, he generated a LoRA of himself. Since June 2024, he has been part of Morfeo Academy’s course and community. Professionally, his directly AI-related experience is his work as AI & Content Consultant & Producer at a boutique production company, from July 2024 to January 2026, during its transition toward an AI-driven audiovisual production company: on pilot productions, concept-to-delivery cycles dropped from 2+ weeks to 3–4 days. His experiments and tools are featured in the AI Experiments section.',
 } satisfies LocalizedText
 
 export const crawlHints = [

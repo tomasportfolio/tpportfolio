@@ -6,16 +6,15 @@ import { ArrowLeft } from "lucide-react"
 import { VideoCarousel } from "@/components/video-carousel"
 import { useLanguage } from "@/components/language-context"
 import { useVisualMode } from "@/components/visual-mode-context"
-import { consultantVideos, paradisePitchVideos } from "@/lib/work-videos"
+import { consultantVideos, productoraPitchVideos } from "@/lib/work-videos"
 import { VideoWindow, WindowFrame, type VideoItem } from "@/components/video-window"
-import { CaseResults, type CaseResult } from "@/components/case-results"
 
 type L = { es: string; en: string }
 
 type Engagement = {
   // Id of the block in the page, so other pages can link to it (e.g. /timeline).
   anchor: string
-  company: string
+  company: string | L
   title: string
   dates: string
   sector: L
@@ -52,8 +51,8 @@ const overviewScope: L[] = [
 
 const keyAchievements: L[] = [
   {
-    es: "Paradise.la: reduje los ciclos de concepto a entrega de más de 2 semanas a 3–4 días en producciones piloto, con pipelines de IA, playbooks y SOPs.",
-    en: "Paradise.la: cut concept-to-delivery cycles from 2+ weeks to 3–4 days on pilot productions, with AI pipelines, playbooks and SOPs.",
+    es: "Productora boutique: reduje los ciclos de concepto a entrega de más de 2 semanas a 3–4 días en producciones piloto, con pipelines de IA, playbooks y SOPs.",
+    en: "Boutique production company: cut concept-to-delivery cycles from 2+ weeks to 3–4 days on pilot productions, with AI pipelines, playbooks and SOPs.",
   },
   {
     es: "Airtm: creé y lancé Airtalks, un podcast de marca que construyó autoridad con freelancers y creadores de LATAM.",
@@ -75,8 +74,75 @@ const keyAchievements: L[] = [
 
 const engagements: Engagement[] = [
   {
-    anchor: "paradise-la",
-    company: "PARADISE.LA",
+    anchor: "become",
+    company: "BECOME",
+    title: "PARTNER",
+    dates: "NOV 2026-PRESENT",
+    sector: { es: "LATAM | Marketing, comunicación e IA aplicada", en: "LATAM | Marketing, communications and applied AI" },
+    bullets: [
+      {
+        es: "Consultora de marketing, comunicación e IA aplicada, en sociedad con Natalia Gonzalez Amato.",
+        en: "Marketing, communications and applied AI consultancy, in partnership with Natalia Gonzalez Amato.",
+      },
+      {
+        es: "Refresh de marca: paleta, tipografía y tono de voz.",
+        en: "Brand refresh: palette, typography and tone of voice.",
+      },
+      {
+        es: "Oferta: seis servicios, un método de cuatro pasos y Consultor.ia, el servicio de IA aplicada.",
+        en: "Offer: six services, a four-step method and Consultor.ia, the applied AI service.",
+      },
+      {
+        es: "Web diseñada y construida con IA, online desde diciembre de 2026.",
+        en: "Website designed and built with AI, live since December 2026.",
+      },
+      {
+        es: "Preparación de la web para buscadores y asistentes de IA.",
+        en: "Website prepared for search engines and AI assistants.",
+      },
+    ],
+    links: [{ href: "https://becomemarketing.la", label: { es: "Sitio de BECOME", en: "BECOME website" } }],
+  },
+  {
+    anchor: "cada-una",
+    company: "CADA UNA",
+    title: "MARKETING & AI AUTOMATION CONSULTANT",
+    dates: "OCT 2026-PRESENT",
+    sector: { es: "LATAM | Comunidad de mujeres profesionales y líderes", en: "LATAM | Community of professional women and leaders" },
+    bullets: [
+      {
+        es: "CRM unificado en GoHighLevel.",
+        en: "Unified CRM in GoHighLevel.",
+      },
+      {
+        es: "Embudo de membresía y panel de seguimiento.",
+        en: "Membership pipeline and tracking dashboard.",
+      },
+      {
+        es: "Bienvenida automática por mensaje directo de Instagram, conectada al CRM.",
+        en: "Automated Instagram direct message welcome, connected to the CRM.",
+      },
+      {
+        es: "Migración del newsletter a GoHighLevel, con una guía para el equipo.",
+        en: "Newsletter migration to GoHighLevel, with a guide for the team.",
+      },
+      {
+        es: "Diseño y carga de la campaña de mails de membresía.",
+        en: "Design and setup of the membership email campaign.",
+      },
+      {
+        es: "Sección de prensa, logos de empresas y página de links en la web.",
+        en: "Press section, company logos and links page on the website.",
+      },
+    ],
+    links: [
+      { href: "https://www.cadauna.com/prensa", label: { es: "Cada Una en los medios", en: "Cada Una in the media" } },
+      { href: "https://www.cadauna.com/links", label: { es: "Links de Cada Una", en: "Cada Una links" } },
+    ],
+  },
+  {
+    anchor: "productora-boutique",
+    company: { es: "PRODUCTORA BOUTIQUE", en: "BOUTIQUE PRODUCTION COMPANY" },
     title: "AI & CONTENT CONSULTANT & PRODUCER",
     dates: "JUL 2024-JAN 2026",
     companyHref: "/work/ai-experiments#ejemplos-trabajos-ia-2025",
@@ -107,7 +173,7 @@ const engagements: Engagement[] = [
         en: "Also worked on the brand refresh, roadmap and talent structure.",
       },
     ],
-    videos: paradisePitchVideos,
+    videos: productoraPitchVideos,
   },
   {
     anchor: "drgea",
@@ -252,17 +318,10 @@ const copy = {
     en: "Since 2020 I have worked as an independent brand, marketing and AI consultant for fintech, healthtech, esports and media companies across LATAM. I work at the intersection of brand strategy, cultural marketing and creative technology: I define positioning and narrative, turn them into integrated go-to-market campaigns, and add AI workflows to speed up and raise the creative output of brand teams, agencies and studios.",
   },
   clients: {
-    es: "Clientes clave: Paradise.la, DrGea.com, Sinerlogic, Airtm, Stone Movistar, Go Broadway!.",
-    en: "Key clients: Paradise.la, DrGea.com, Sinerlogic, Airtm, Stone Movistar, Go Broadway!.",
+    es: "Clientes clave: Cada Una, una productora boutique, DrGea.com, Sinerlogic, Airtm, Stone Movistar, Go Broadway!.",
+    en: "Key clients: Cada Una, a boutique production company, DrGea.com, Sinerlogic, Airtm, Stone Movistar, Go Broadway!.",
   },
 }
-
-// Outcome first: shown at the top of the page.
-const caseResults: CaseResult[] = [
-  { value: { es: "3–4 días", en: "3–4 days" }, label: { es: "de concepto a entrega con IA en Paradise.la (antes, más de 2 semanas)", en: "from concept to delivery with AI at Paradise.la (before, over 2 weeks)" } },
-  { value: { es: "6 marcas", en: "6 brands" }, label: { es: "en lanzamiento o transición en LATAM desde 2020", en: "at launch or in transition across LATAM since 2020" } },
-  { value: { es: "Airtalks", en: "Airtalks" }, label: { es: "podcast de marca creado y lanzado para Airtm", en: "branded podcast created and launched for Airtm" } },
-]
 
 export default function IndependentConsultantPage() {
   const { t, language } = useLanguage()
@@ -286,12 +345,10 @@ export default function IndependentConsultantPage() {
       </Link>
 
       <div className="mb-8">
-        <h1 className="text-3xl lg:text-4xl font-bold mb-4 text-neon-green font-cyber">/INDEPENDENT_CONSULTANT</h1>
+        <h1 className="text-[1.75rem] sm:text-3xl lg:text-4xl font-bold mb-4 text-neon-green font-cyber">/INDEPENDENT_CONSULTANT</h1>
         <div className="text-xl text-neon-cyan mb-2 font-cyber">JUL 2020-PRESENT // Brand, Marketing &amp; AI Consultant</div>
         <div className="h-px bg-gradient-to-r from-transparent via-neon-green to-transparent mb-6"></div>
       </div>
-
-      <CaseResults items={caseResults} />
 
       {/* Consulting Videos Carousel */}
       <VideoCarousel items={consultantVideos} title="CONSULTING_SHOWCASE" />
@@ -328,10 +385,12 @@ export default function IndependentConsultantPage() {
                 <p className={`font-bold ${headingColor}`}>
                   {eng.companyHref ? (
                     <Link href={eng.companyHref} className="underline hover:text-neon-magenta">
-                      {eng.company}
+                      {typeof eng.company === "string" ? eng.company : eng.company[lang]}
                     </Link>
-                  ) : (
+                  ) : typeof eng.company === "string" ? (
                     eng.company
+                  ) : (
+                    eng.company[lang]
                   )}{" "}
                   | {eng.title} | {eng.dates}
                 </p>
@@ -359,7 +418,7 @@ export default function IndependentConsultantPage() {
                 )}
                 {eng.videos ? (
                   <div className="pt-4">
-                    <VideoWindow items={eng.videos} title="PARADISE_PITCHES" />
+                    <VideoWindow items={eng.videos} title="AI_PITCHES" />
                   </div>
                 ) : null}
               </div>

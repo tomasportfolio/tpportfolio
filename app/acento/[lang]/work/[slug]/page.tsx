@@ -3,7 +3,7 @@ import Link from "next/link"
 import { notFound } from "next/navigation"
 import { Mark } from "../../../_components/name"
 import { Reel } from "../../../_components/reel"
-import { href, isLang, langs, projectBySlug, projects, ui, work, type Lang } from "../../../_content/site"
+import { nameIn, href, isLang, langs, projectBySlug, projects, ui, work, type Lang } from "../../../_content/site"
 
 export function generateStaticParams() {
   return langs.flatMap((lang) => projects.map((project) => ({ lang, slug: project.slug })))
@@ -107,9 +107,9 @@ export default async function CasePage({ params }: { params: Params }) {
             <h2 className="case__h">{work.engagements[lang]}</h2>
             <div className="entries">
               {project.entries.map((entry) => (
-                <div className="entry" key={entry.company}>
+                <div className="entry" key={nameIn(entry.company, lang)}>
                   <div>
-                    <h3>{entry.company}</h3>
+                    <h3>{nameIn(entry.company, lang)}</h3>
                     <p className="meta">
                       {entry.title}
                       <br />

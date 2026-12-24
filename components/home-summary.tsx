@@ -26,8 +26,8 @@ const items: { key: L; text: L }[] = [
   {
     key: { es: "Hoy", en: "Today" },
     text: {
-      es: "Creative technologist: usa IA todos los días para producir más rápido (en Paradise.la, de más de 2 semanas a 3–4 días por pieza piloto).",
-      en: "Creative technologist: uses AI every day to produce faster (at Paradise.la, from 2+ weeks to 3–4 days per pilot piece).",
+      es: "Creative technologist: usa IA todos los días para producir más rápido (en una productora boutique, de más de 2 semanas a 3–4 días por pieza piloto).",
+      en: "Creative technologist: uses AI every day to produce faster (at a boutique production company, from 2+ weeks to 3–4 days per pilot piece).",
     },
   },
 ]

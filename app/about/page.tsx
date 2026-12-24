@@ -68,12 +68,13 @@ const copyEs: AboutCopy = {
       ", su programa de innovación.",
     ],
     [
-      "En ", B("Air New Zealand"), " (2015–2020) lideré el ", B("marketing regional"), " y el ", B("desarrollo de mercado"),
-      " para Sudamérica: ", B("lanzamiento de marca"), ", plan de negocios a 5 años y cinco agencias trabajando con una sola voz de marca.",
+      "En ", B("Air New Zealand"), " (2015–2020) trabajé en el ", B("marketing regional"), " y el ", B("desarrollo de mercado"),
+      " para Sudamérica: ", B("lanzamiento de marca"), " junto a la gerenta de Marketing y el equipo, plan de negocios a 5 años y cinco agencias trabajando con una sola voz de marca.",
     ],
     [
       "Desde 2020 acompaño a marcas en lanzamiento o en transición: ", B("Stone Movistar"), " (esports y streaming), ", B("Airtm"),
-      " (fintech), ", B("DrGea.com"), " (healthtech) y ", B("Paradise.la"), " (producción creativa con ", B("IA"), ").",
+      " (fintech), ", B("DrGea.com"), " (healthtech), una ", B("productora boutique"), " (producción creativa con ", B("IA"), ") y ", B("Cada Una"),
+      " (comunidad, CRM y automatización). Desde noviembre de 2026 soy socio de ", B("BECOME"), ".",
     ],
     [
       "Miro las marcas con ", B("lente cultural"),
@@ -157,12 +158,13 @@ const copyEn: AboutCopy = {
       ", its innovation programme.",
     ],
     [
-      "At ", B("Air New Zealand"), " (2015–2020) I led ", B("regional marketing"), " and ", B("market development"),
-      " for South America: ", B("brand launch"), ", a 5-year business plan and five agencies working with a single brand voice.",
+      "At ", B("Air New Zealand"), " (2015–2020) I worked on ", B("regional marketing"), " and ", B("market development"),
+      " for South America: ", B("brand launch"), " together with the Marketing Manager and the team, a 5-year business plan and five agencies working with a single brand voice.",
     ],
     [
       "Since 2020 I have worked with brands that are launching or in transition: ", B("Stone Movistar"), " (esports and streaming), ", B("Airtm"),
-      " (fintech), ", B("DrGea.com"), " (healthtech) and ", B("Paradise.la"), " (creative production with ", B("AI"), ").",
+      " (fintech), ", B("DrGea.com"), " (healthtech), a ", B("boutique production company"), " (creative production with ", B("AI"), ") and ", B("Cada Una"),
+      " (community, CRM and automation). Since November 2026 I have been a partner at ", B("BECOME"), ".",
     ],
     [
       "I look at brands through a ", B("cultural lens"),

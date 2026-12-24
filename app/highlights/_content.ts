@@ -1,4 +1,4 @@
-import { airNewZealandVideos, airtmVideos, jwtVideos, magaibaVideos, paradiseVideos, stoneMovistarVideos } from "@/lib/work-videos"
+import { airNewZealandVideos, airtmVideos, jwtVideos, magaibaVideos, productoraVideos, stoneMovistarVideos } from "@/lib/work-videos"
 
 // Content of the work-first version (/highlights). Every case opens with its result; the text comes after as context.
 // Facts come from the work pages, lib/site-content.ts and the About page. The Air New Zealand figures
@@ -13,7 +13,7 @@ export type V2Result = {
 
 export type V2Case = {
   id: string
-  client: string
+  client: string | L
   dates: L
   duration: L
   role: L
@@ -59,15 +59,15 @@ export const v2Cases: V2Case[] = [
       { es: "USD 500K+ de presupuesto anual", en: "USD 500K+ annual budget" },
     ],
     context: {
-      es: "Lancé la marca en Sudamérica junto con su nueva ruta de larga distancia: plan de negocios a 5 años, campañas 360° en Argentina, Brasil, Chile y Uruguay, y alianzas con los All Blacks, la UAR, Tourism New Zealand y ESPN.",
-      en: "I launched the brand in South America along with its new long-haul route: a 5-year business plan, 360° campaigns in Argentina, Brazil, Chile and Uruguay, and partnerships with the All Blacks, the UAR, Tourism New Zealand and ESPN.",
+      es: "Lancé la marca en Sudamérica, junto a Natalia Gonzalez Amato y el resto del equipo, con su nueva ruta de larga distancia: plan de negocios a 5 años, campañas 360° en Argentina, Brasil, Chile y Uruguay, y alianzas con los All Blacks, la UAR, Tourism New Zealand y ESPN.",
+      en: "I launched the brand in South America, together with Natalia Gonzalez Amato and the rest of the team, along with its new long-haul route: a 5-year business plan, 360° campaigns in Argentina, Brazil, Chile and Uruguay, and partnerships with the All Blacks, the UAR, Tourism New Zealand and ESPN.",
     },
     video: { videoId: airNewZealandVideos[0].videoId, title: airNewZealandVideos[0].title },
     href: "/work/air-new-zealand",
   },
   {
-    id: "paradise",
-    client: "PARADISE.LA",
+    id: "productora-boutique",
+    client: { es: "PRODUCTORA BOUTIQUE", en: "BOUTIQUE PRODUCTION COMPANY" },
     dates: { es: "JUL 2024 – ENE 2026", en: "JUL 2024 – JAN 2026" },
     duration: { es: "1 año y 7 meses", en: "1 year, 7 months" },
     role: same("AI & Content Consultant & Producer"),
@@ -84,8 +84,8 @@ export const v2Cases: V2Case[] = [
       es: "Acompañé a la productora en su transición hacia la producción creativa con IA: mapeé sus procesos, diseñé pipelines de imagen, video y audio para proyectos reales de clientes, y armé playbooks y SOPs para capacitar a los equipos.",
       en: "I guided the studio through its transition to AI-enabled creative production: I mapped its processes, designed image, video and audio pipelines for real client projects, and built playbooks and SOPs to train the teams.",
     },
-    video: { videoId: paradiseVideos[0].videoId, title: paradiseVideos[0].title },
-    href: "/work/independent-consultant#paradise-la",
+    video: { videoId: productoraVideos[0].videoId, title: productoraVideos[0].title },
+    href: "/work/independent-consultant#productora-boutique",
   },
   {
     id: "disney",
@@ -204,6 +204,8 @@ export const v2Cases: V2Case[] = [
 
 /** Engagements without a case of their own: they live in the thread. */
 export const v2OtherWork: { client: string; dates: L; role: L; href: string }[] = [
+  { client: "BECOME", dates: { es: "NOV 2026 – PRESENTE", en: "NOV 2026 – PRESENT" }, role: same("Partner"), href: "/work/independent-consultant#become" },
+  { client: "CADA UNA", dates: { es: "OCT 2026 – PRESENTE", en: "OCT 2026 – PRESENT" }, role: same("Marketing & AI Automation Consultant"), href: "/work/independent-consultant#cada-una" },
   { client: "DRGEA.COM", dates: { es: "FEB 2023 – ABR 2024", en: "FEB 2023 – APR 2024" }, role: same("Head of Communications"), href: "/work/independent-consultant#drgea" },
   { client: "SINERLOGIC", dates: same("2022 – 2023"), role: same("Marketing & Branding Consultant"), href: "/work/independent-consultant#sinerlogic" },
   { client: "GO BROADWAY!", dates: { es: "AGO 2020 – NOV 2020", en: "AUG 2020 – NOV 2020" }, role: same("Marketing Consultant"), href: "/work/independent-consultant#go-broadway" },
@@ -223,12 +225,12 @@ export const v2Copy = {
   thread: {
     es: [
       "Empecé en agencias (Altheim y J. Walter Thompson) y seguí en The Walt Disney Company, donde aprendí marca dentro de uno de los sistemas más disciplinados del mundo.",
-      "En Air New Zealand lideré el lanzamiento de la marca en Sudamérica. Desde 2020 acompaño a marcas en lanzamiento o en transición como consultor independiente.",
+      "En Air New Zealand lancé la marca en Sudamérica como parte del equipo de marketing. Desde 2020 acompaño a marcas en lanzamiento o en transición como consultor independiente.",
       "Desde fines de 2022 trabajo con IA como creative technologist, y la uso todos los días para prototipar y producir.",
     ],
     en: [
       "I started at agencies (Altheim and J. Walter Thompson) and moved on to The Walt Disney Company, where I learned brand inside one of the most disciplined systems in the world.",
-      "At Air New Zealand I led the brand launch in South America. Since 2020 I have worked with brands at launch or in transition as an independent consultant.",
+      "At Air New Zealand I launched the brand in South America as part of the marketing team. Since 2020 I have worked with brands at launch or in transition as an independent consultant.",
       "Since late 2022 I have worked with AI as a creative technologist, and I use it every day to prototype and produce.",
     ],
   },
