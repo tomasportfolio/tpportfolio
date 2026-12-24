@@ -36,7 +36,7 @@ Since July 2020 he has worked as an independent Brand, Marketing & AI Consultant
 - $MAGAIBA, Community, Comms & AI Content, in 2024, as a web3 and AI side project.
 - Boutique production company, AI & Content Consultant & Producer, from July 2024 to January 2026: he advised the company on its transition to AI-enabled creative production.
 - Cada Una, Marketing & AI Automation Consultant, since October 2026: CRM and automation for a LATAM community of professional women and leaders.
-- BECOME, Partner, since November 2026: marketing, communications and applied AI consultancy, in partnership with Natalia Gonzalez Amato.
+- BECOME, Partner, since November 2026: marketing, communications and applied AI consultancy, in partnership with Natalia Gonzalez Amato; he designed and built its website, becomemarketing.la, with AI.
 
 ## Creative technology
 

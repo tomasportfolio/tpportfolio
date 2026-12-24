@@ -167,8 +167,8 @@ export const timelineEntries: TimelineEntry[] = [
     title: 'BECOME',
     role: { es: 'Partner', en: 'Partner' },
     description: {
-      es: 'Consultora de marketing, comunicación e IA aplicada, en sociedad con Natalia Gonzalez Amato: refresh de marca, oferta y web diseñada y construida con IA (https://becomemarketing.la).',
-      en: 'Marketing, communications and applied AI consultancy, in partnership with Natalia Gonzalez Amato: brand refresh, offer and a website designed and built with AI (https://becomemarketing.la).',
+      es: 'Consultora de marketing, comunicación e IA aplicada, en sociedad con Natalia Gonzalez Amato: refresh de marca y oferta; diseñó y construyó con IA la web (https://becomemarketing.la), online desde diciembre de 2026.',
+      en: 'Marketing, communications and applied AI consultancy, in partnership with Natalia Gonzalez Amato: brand refresh and offer; he designed and built the website with AI (https://becomemarketing.la), live since December 2026.',
     },
   },
   {

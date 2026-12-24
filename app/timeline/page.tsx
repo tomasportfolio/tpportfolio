@@ -73,8 +73,8 @@ export default function Timeline() {
       title: "BECOME",
       role: { es: "Partner", en: "Partner" },
       description: {
-        es: "Consultora de marketing, comunicación e IA aplicada, en sociedad con Natalia Gonzalez Amato. Trabajé en el refresh de marca, la oferta y la web, diseñada y construida con IA.",
-        en: "Marketing, communications and applied AI consultancy, in partnership with Natalia Gonzalez Amato. I worked on the brand refresh, the offer and the website, designed and built with AI.",
+        es: "Consultora de marketing, comunicación e IA aplicada, en sociedad con Natalia Gonzalez Amato. Trabajé en el refresh de marca y la oferta, y diseñé y construí con IA la web, becomemarketing.la, online desde diciembre de 2026.",
+        en: "Marketing, communications and applied AI consultancy, in partnership with Natalia Gonzalez Amato. I worked on the brand refresh and the offer, and designed and built the website, becomemarketing.la, with AI. It has been live since December 2026.",
       },
       side: "left",
     },

@@ -93,8 +93,8 @@ const engagements: Engagement[] = [
         en: "Offer: six services, a four-step method and Consultor.ia, the applied AI service.",
       },
       {
-        es: "Web diseñada y construida con IA, online desde diciembre de 2026.",
-        en: "Website designed and built with AI, live since December 2026.",
+        es: "Diseñé y construí con IA la web de BECOME, becomemarketing.la, online desde diciembre de 2026.",
+        en: "I designed and built the BECOME website, becomemarketing.la, with AI. Live since December 2026.",
       },
       {
         es: "Preparación de la web para buscadores y asistentes de IA.",
