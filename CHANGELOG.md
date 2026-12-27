@@ -10,7 +10,8 @@ Branch `release/r58-copy-accuracy`. Builds on r57. Every change is in Spanish an
 - The Burger King ad and the AY NOT DEAD campaign are labelled as experiments, without "WIP". The two pitches name their brands: Jumex and Subway.
 - "On pilot productions" added to the production time figure where it was missing (AI experiments page and FAQ).
 - Stone Movistar founders grouped by company: Cinco Yardas (Natalí Doreski and Corina Bespresvany) and Ideasports (Gustavo Weledniger).
-- Home: closing question with a link to `/contact`.
+- Home: closing question with a link to `/contact`, and the last update date.
+- The video comparator says the feature was not in Dropbox Replay or Frame.io when it was built. Clippy describes Autonomous Ad Agency as discontinued.
 - `/magaiba`: two broken press links and one about another topic removed; the RT headline is the real one.
 - `/timeline`: the link of the production company block has a proper accessible name.
 - `/canva_productora`: neutral reference image.

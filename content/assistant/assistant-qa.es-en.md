@@ -458,7 +458,7 @@ Source: ai-lab.es.md \- AI Stack Section
 
 ##### Respuesta
 
-Es una herramienta diseñada para automatizar flujos de trabajo de creación y gestión publicitaria de forma autónoma.
+Fue un sistema de agentes que recibía un brief y lo trabajaba con inputs humanos. Hoy está discontinuado.
 
 ##### Tags
 
@@ -1436,7 +1436,7 @@ What is the "Autonomous Ad Agency" within the8bureau?
 
 ##### Answer
 
-It is a tool designed to automate advertising creation and management workflows autonomously.
+It was an agent system that took a brief and worked on it with human input. It is now discontinued.
 
 ##### Tags
 

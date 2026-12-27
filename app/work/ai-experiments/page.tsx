@@ -3067,8 +3067,8 @@ export default function AIExperimentsPage() {
                 </a>
                 <p className="mt-3 text-base leading-relaxed text-neon-green/90">
                   {currentLanguage === "es"
-                    ? "Comparador lado a lado de 2 versiones de un video. Feature no disponible en Dropbox Replay ni en Frame.io, herramientas pagas de productora."
-                    : "Side-by-side comparison of 2 video versions. Not available in Dropbox Replay or Frame.io (paid production-company tools)."}
+                    ? "Comparador lado a lado de 2 versiones de un video. Feature no disponible en Dropbox Replay ni en Frame.io al momento de crearlo, herramientas pagas de productora."
+                    : "Side-by-side comparison of 2 video versions. Not available in Dropbox Replay or Frame.io (paid production-company tools) when it was built."}
                 </p>
               </div>
 
