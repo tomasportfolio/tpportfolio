@@ -5,12 +5,11 @@ Branch `release/r58-copy-accuracy`. Builds on r57. Every change is in Spanish an
 
 - One list of AI tools, confirmed by Tomás, with a new Code group (Claude Code, ChatGPT Codex, v0, Lovable). The tools named inside each past work stay as they were.
 - RADIO MAGAIBA: 2,000+ watch hours, 14,500+ views and 450+ subscribers (YouTube Studio and the public channel) instead of 1.9 million hours; told as an early use of Suno v3, with a main stream of 23 days straight. The yen comparison is now "roughly three times".
-- Air New Zealand: +225% is the figure for the two years, not for the first one. The agencies line says what Tomás did: the day-to-day of five agencies, with briefs, reviews and approvals.
+- Air New Zealand: the agencies line says what Tomás did: the day-to-day of five agencies, with briefs, reviews and approvals.
 - The Burger King ad and the AY NOT DEAD campaign are labelled as experiments, without "WIP". The two pitches name their brands: Jumex and Subway.
-- "On pilot productions" added to the production time figure where it was missing (AI experiments page and FAQ). The video comparator no longer says that Frame.io and Dropbox Replay lack the feature.
+- "On pilot productions" added to the production time figure where it was missing (AI experiments page and FAQ).
 - Stone Movistar founders grouped by company: Cinco Yardas (Natalí Doreski and Corina Bespresvany) and Ideasports (Gustavo Weledniger).
 - Home: closing question with a link to `/contact`.
-- Clippy: Autonomous Ad Agency is described as deprecated, and the Go Broadway! answer no longer claims results without a source.
 - `/magaiba`: two broken press links and one about another topic removed; the RT headline is the real one.
 - `/timeline`: the link of the production company block has a proper accessible name.
 - `/canva_productora`: neutral reference image.

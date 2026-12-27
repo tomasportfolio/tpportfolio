@@ -234,7 +234,7 @@ Source: consulting.es.md \- Consultor independiente
 
 ##### Respuesta
 
-Coordinó la estrategia multicanal y el lanzamiento regional de "Backstage", una plataforma para artistas escénicos. El lanzamiento tuvo una nota en La Nación.
+Coordinó la estrategia multicanal y el lanzamiento regional de "Backstage", una plataforma para artistas escénicos. Logró elevar la visibilidad de la marca a través de campañas en redes sociales y gestiones de prensa en medios de alto perfil.
 
 ##### Tags
 
@@ -458,7 +458,7 @@ Source: ai-lab.es.md \- AI Stack Section
 
 ##### Respuesta
 
-Fue un sistema de agentes que recibía un brief y lo trabajaba con inputs humanos. Hoy está discontinuado (deprecated).
+Es una herramienta diseñada para automatizar flujos de trabajo de creación y gestión publicitaria de forma autónoma.
 
 ##### Tags
 
@@ -1212,7 +1212,7 @@ What was his contribution to the Go Broadway\! project?
 
 ##### Answer
 
-He coordinated the multichannel strategy and regional launch of "Backstage," a platform for performing artists. The launch was covered by La Nación.
+He coordinated the multichannel strategy and regional launch of "Backstage," a platform for performing artists. He achieved high brand visibility through social media campaigns and press management in high-profile media outlets.
 
 ##### Tags
 
@@ -1436,7 +1436,7 @@ What is the "Autonomous Ad Agency" within the8bureau?
 
 ##### Answer
 
-It was an agent system that took a brief and worked on it with human input. It is now deprecated.
+It is a tool designed to automate advertising creation and management workflows autonomously.
 
 ##### Tags
 

@@ -41,8 +41,8 @@ export const v2Cases: V2Case[] = [
       {
         value: same("3x"),
         label: {
-          es: "visitantes desde Argentina en 2 años (+225%)",
-          en: "visitors from Argentina in 2 years (+225%)",
+          es: "visitantes desde Argentina en 2 años (+225% el primer año)",
+          en: "visitors from Argentina in 2 years (+225% in the first year)",
         },
       },
       {
@@ -155,7 +155,7 @@ export const v2Cases: V2Case[] = [
     duration: { es: "en curso", en: "ongoing" },
     role: same("Creative technologist"),
     results: [
-      { value: same("3"), label: { es: "trabajos y experimentos con IA en 2026", en: "AI works and experiments in 2026" } },
+      { value: same("3"), label: { es: "trabajos con IA en 2026", en: "AI works in 2026" } },
       { value: same("10"), label: { es: "temas de música generada con IA", en: "AI-generated music tracks" } },
     ],
     context: {

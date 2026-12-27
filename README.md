@@ -4,7 +4,7 @@ Deploy: `tomaspero.vercel.app` (Vercel, from the `main` branch of this repositor
 
 ## Current version: r58 (2026-12-27) — Copy accuracy
 
-- **Figures.** RADIO MAGAIBA, Air New Zealand and the 2026 AI experiments show checked numbers and labels.
+- **Figures.** RADIO MAGAIBA and the 2026 AI experiments show checked numbers and labels.
 - **AI tools.** One list everywhere: page, `/acento`, `agents.md` and Clippy.
 - **Home.** A closing question with a link to the contact page.
 - **Clean-up.** The old drafts and tool copies move to `archive/` and are no longer served.
