@@ -40,9 +40,9 @@ Since July 2020 he has worked as an independent Brand, Marketing & AI Consultant
 
 ## Creative technology
 
-Tomás has explored artificial intelligence as a self-taught practitioner since late 2022. In 2023 he generated a LoRA of himself. Since June 2024 he has been part of Morfeo Academy's course and community. He runs a daily AI stack (ChatGPT, Claude, Perplexity, Flux, Midjourney, Kling, Veo, ElevenLabs and v0, among others) to prototype campaigns, accelerate content production and expand what a small brand team can deliver. He also builds his own tools: local audio transcription, video subtitling, image resizing and lead extraction, under his personal AI brand the8bureau.
+Tomás has explored artificial intelligence as a self-taught practitioner since late 2022. In 2023 he generated a LoRA of himself. Since June 2024 he has been part of Morfeo Academy's course and community. He runs a daily AI stack (ChatGPT, Claude, Perplexity, NotebookLM, Flux, Midjourney, Kling, Veo, ElevenLabs and v0, among others) to prototype campaigns, accelerate content production and expand what a small brand team can deliver. He also builds his own tools: local audio transcription, video subtitling, image resizing and lead extraction, under his personal AI brand the8bureau.
 
-His professional experience directly related to AI is his work as AI & Content Consultant & Producer at a boutique production company, from July 2024 to January 2026, where concept-to-delivery cycles dropped from 2+ weeks to 3–4 days on pilot productions.
+His professional experience directly related to AI is his work as AI & Content Consultant & Producer at a boutique production company, from July 2024 to January 2026, where concept-to-delivery cycles dropped from 2+ weeks to 3-4 days on pilot productions.
 
 ## Cultural lens
 
@@ -52,8 +52,8 @@ Tomás looks at brands through a cultural lens, from genuine immersion: he is a 
 
 What Tomás studied: he studied Advertising at Universidad de Ciencias Empresariales y Sociales (UCES). His education, university degree, study background, studies and courses are:
 
-- Bachelor's degree in Advertising (Licenciatura en Publicidad), Universidad de Ciencias Empresariales y Sociales (UCES) (2006–2010).
-- Generative AI at Morfeo Academy (2024–2026).
+- Bachelor's degree in Advertising (Licenciatura en Publicidad), Universidad de Ciencias Empresariales y Sociales (UCES) (2006-2010).
+- Generative AI at Morfeo Academy (2024-2026).
 - Crypto Ecosystem & DeFi, Defy Education (2022).
 - Digital Marketing, UBA Capacitarte (2012).
 - Insight Training, Escuela Superior de Creativos Publicitarios (2009).

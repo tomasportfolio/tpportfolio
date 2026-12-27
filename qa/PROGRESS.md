@@ -1,9 +1,9 @@
-# PROGRESS — historial de QA (r42–r57)
+# PROGRESS - historial de QA (r42-r57)
 Última actualización: 2026-12-23
 Este archivo es solo el log de corridas de QA. El plan de cada versión y lo que falta hacer no se llevan acá.
 
 ## Hecho
-- [Etapa 1] Nivel 0 sobre r41 — rama `release/r42-qa`.
+- [Etapa 1] Nivel 0 sobre r41 - rama `release/r42-qa`.
 
 - [Etapa 2] `qa/run.mjs` (Sonnet): barrido 17 rutas × 6 viewports × 4 variantes, interacciones, axe, comparación visual. Corridas completas sobre r41 (:3242) y producción.
 
@@ -26,11 +26,11 @@ Este archivo es solo el log de corridas de QA. El plan de cada versión y lo que
 - `MSYS_NO_PATHCONV=1 node run.mjs --label r43b --routes /timeline,/canva_productora` → sin desborde horizontal (2026-10-22). Ojo: en Git Bash, `--routes` necesita MSYS_NO_PATHCONV=1.
 
 ## Decisiones tomadas en el camino
-- `qa/` como paquete aparte con su propio Playwright — no toca el lockfile que usa Vercel ni el `node_modules` compartido con Acento — descartado: devDependency en el `package.json` del sitio.
-- axe-core desde el lockfile existente — sin dependencia nueva — descartado: `@axe-core/playwright`.
-- PLAN/PROGRESS en `qa/` y no en la raíz — el repo es público y la raíz ya tiene README/CHANGELOG.
+- `qa/` como paquete aparte con su propio Playwright - no toca el lockfile que usa Vercel ni el `node_modules` compartido con Acento - descartado: devDependency en el `package.json` del sitio.
+- axe-core desde el lockfile existente - sin dependencia nueva - descartado: `@axe-core/playwright`.
+- PLAN/PROGRESS en `qa/` y no en la raíz - el repo es público y la raíz ya tiene README/CHANGELOG.
 
-- Webapps the8bureau a v2 (pedido de Tomás 2026-10-22) — se arman en el scratch y entran en r43 recién cuando termine la corrida del QA, para no cambiar el build que se está midiendo:
+- Webapps the8bureau a v2 (pedido de Tomás 2026-10-22) - se arman en el scratch y entran en r43 recién cuando termine la corrida del QA, para no cambiar el build que se está midiendo:
   - PDF Toolkit reconstruido con la piel v2 adentro de `/pdf_toolkit/` (`scratchpad/build_pdf/out`).
   - Canva Productora, Comparador de videos y Unyellower desde `the8bureau/public/tool-suite` (v2, 14/10) con la piel compartida en `/t8b/` (`scratchpad/t8b_v2`, script `scratchpad/t8b_v2.py`). `/tool-suite/` viejo queda intacto como respaldo.
   - Image Compare: no tenía versión v2 (el dashboard abre `fork_app`, de marzo, con la cabecera vieja). Se le hizo la misma adaptación que al PDF Toolkit: cabecera v2 (`components/bridge-chrome.tsx`) y ventana `.vw`; `body[data-t8b-tool="image-compare"]` (`scratchpad/build_cmp`).

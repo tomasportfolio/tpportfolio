@@ -1,9 +1,10 @@
 # Changelog
 
-## r58 (2026-12-27) — Copy accuracy
+## r58 (2026-12-27) - Copy accuracy
 Branch `release/r58-copy-accuracy`. Builds on r57. Every change is in Spanish and English, in the pages, `/acento`, `/highlights`, `agents.md` / `agents.txt` / `llms.txt` and Clippy's knowledge base.
 
 - One list of AI tools, confirmed by Tomás, with a new Code group (Claude Code, ChatGPT Codex, v0, Lovable). The tools named inside each past work stay as they were.
+- Plain hyphens instead of long dashes in every text of the site. NotebookLM stays in the AI tools list. Clippy's Go Broadway! answer names La Nación as an example of the press coverage.
 - RADIO MAGAIBA: 2,000+ watch hours, 14,500+ views and 450+ subscribers (YouTube Studio and the public channel) instead of 1.9 million hours; told as an early use of Suno v3, with a main stream of 23 days straight. The yen comparison is now "roughly three times".
 - Air New Zealand: the agencies line says what Tomás did: the day-to-day of five agencies, with briefs, reviews and approvals.
 - The Burger King ad and the AY NOT DEAD campaign are labelled as experiments, without "WIP". The two pitches name their brands: Jumex and Subway.
@@ -15,7 +16,7 @@ Branch `release/r58-copy-accuracy`. Builds on r57. Every change is in Spanish an
 - `/canva_productora`: neutral reference image.
 - `/drafts/*` and `/tool-suite/*` are no longer served; their files are in `archive/`.
 
-## r57 (2026-12-23) — BECOME and Cada Una
+## r57 (2026-12-23) - BECOME and Cada Una
 Branch `release/r57-consulting-updates`. Builds on r56. Every change is in Spanish and English, in the pages, `/acento`, `/highlights`, `agents.md` / `agents.txt` / `llms.txt` and Clippy's knowledge base.
 
 - `/work/independent-consultant` and `/timeline`: two new engagements first. BECOME, Partner, NOV 2026-PRESENT (in partnership with Natalia Gonzalez Amato; Tomás designed and built its website, becomemarketing.la, with AI), and Cada Una, Marketing & AI Automation Consultant, OCT 2026-PRESENT. On the timeline, a still of becomemarketing.la orbits the BECOME planet: hover shows it larger, click opens the site in a new tab. New anchors `#become` and `#cada-una`.
@@ -26,7 +27,7 @@ Branch `release/r57-consulting-updates`. Builds on r56. Every change is in Spani
 - `/work/independent-consultant` on phones: the title no longer makes the page 5 px wider than the screen.
 - `qa/run.mjs`: checks updated to the new names.
 
-## r56 (2026-12-23) — Security updates and lighter images
+## r56 (2026-12-23) - Security updates and lighter images
 Branch `release/r56-security-images`. Builds on r54 (r55 was a local design draft, not released). No change to content, copy or looks, so nothing changes in ES/EN, `agents.md` or Clippy's knowledge base.
 
 - Next.js 15.5.12 → 15.5.31 (and `eslint-config-next` to match), with the security fixes published for the 15.5 line. Other packages updated with `npm audit fix`, without breaking changes.
@@ -34,20 +35,20 @@ Branch `release/r56-security-images`. Builds on r54 (r55 was a local design draf
 - Clippy's image: `clippy-character-320.webp` (20 KB) instead of the 1.4 MB PNG. The PNG stays in the repository.
 - About portrait: `images/cuadrada-720.webp` (23 KB) instead of the 573 KB JPG, which `/acento` still uses.
 
-## r54 (2026-11-24) — New GitHub account name
+## r54 (2026-11-24) - New GitHub account name
 Branch `release/r54-repo-owner`. Builds on r53. The GitHub account `tpportfolio` is now `tomasportfolio`; the old name is free, so links that relied on the redirect are updated.
 
 - Maps Lead Extractor: the "Open source on GitHub" link in `/work/ai-experiments` and the ES/EN text in `agents.md` / `agents.txt` / `llms.txt` (`lib/agents.ts`) now point to `https://github.com/tomasportfolio/maps-lead-extractor`. The link is the same in both languages; Clippy's knowledge base did not mention it.
 - `CLAUDE.md`: the production repository is `tomasportfolio/tpportfolio`.
 - Older entries in this changelog keep the old name: they describe what was true then.
 
-## r53 (2026-11-24) — Project documentation
+## r53 (2026-11-24) - Project documentation
 Branch `release/r53-docs`. Builds on r52. Documentation only: no change to the site, content, copy or looks, so nothing changes in ES/EN, `agents.md` or Clippy's knowledge base.
 
 - `CLAUDE.md` rewritten: the five rules plus the years-of-experience rule (`lib/career.ts`), Clippy on the free tier, archiving instead of deleting; the stack, the commands, where things live (including `lib/site-state.ts` and `qa/`), how to promote to production and roll back, and known build traps.
 - `qa/PROGRESS.md` is now only the QA log: the header no longer says r43 is waiting, the old "next step" is gone and the r52 run is added.
 
-## r52 (2026-11-10) — State you can address: language and AI filter in the URL
+## r52 (2026-11-10) - State you can address: language and AI filter in the URL
 Branch `release/r52-site-state`. Builds on r51. No change to content, copy or looks.
 
 - Language is no longer memory-only: `?lang=en` (or `?lang=es`) on any page opens it in that language, the choice made with the ES/EN switch is remembered between visits, and `<html lang>` follows it. Without a parameter or a stored choice the site opens in Spanish, as before. The parameter survives the intro redirect.
@@ -62,43 +63,43 @@ Branch `release/r52-site-state`. Builds on r51. No change to content, copy or lo
 - `agents.md` / `llms.txt`: how to choose the language and the AI filter by address (ES/EN); notes about the site's inner workings (menu order, the old `/home-variant` alias, the intro mechanism) are gone, so the file only carries what helps a visiting agent.
 - Known limit: the HTML served is still Spanish; English is applied on load.
 
-## r51 (2026-10-23) — "GEN_MARKETER.exe" only in the sidebar
+## r51 (2026-10-23) - "GEN_MARKETER.exe" only in the sidebar
 Branch `release/r51-no-role-home`. Builds on r50.
 
 - Home: the "GEN_MARKETER.exe" line under the name is gone; it stays only in the sidebar brand, top left (on mobile, inside the menu).
 
-## r50 (2026-10-23) — A more compact project list on the home
+## r50 (2026-10-23) - A more compact project list on the home
 Branch `release/r50-compact-home`. Builds on r49.
 
 - Home: less space between the intro text and the PROJECT DATABASE title, and between that title and the project windows.
 - Home: the project windows are 2% wider (97% of the column) and 5% shorter (minimum height 10.92 / 11.62 / 14.08rem on mobile / tablet / desktop).
 
-## r49 (2026-10-23) — Tighter gap above the project list; shorter project windows
+## r49 (2026-10-23) - Tighter gap above the project list; shorter project windows
 Branch `release/r49-spacing-cards`. Builds on r48.
 
 - Home: less space between the end of the intro text and the PROJECT DATABASE title (desktop 58px → about 39px; mobile about 45px → 32px).
 - Home: the project windows are another 7% shorter (minimum height 11.49 / 12.23 / 14.82rem on mobile / tablet / desktop).
 
-## r48 (2026-10-23) — Shorter home project windows without "[ACCESS DATA]"; weekly regeneration
+## r48 (2026-10-23) - Shorter home project windows without "[ACCESS DATA]"; weekly regeneration
 Branch `release/r48-cards-weekly`. Builds on r47.
 
 - Home: the project windows are 7% shorter (minimum height 12.35 / 13.15 / 15.94rem on mobile / tablet / desktop) and no longer show the "[ACCEDER A DATOS]" / "[ACCESS DATA]" line; the whole window is still the link to the case.
 - Pages, `agents.md`, `llms.txt` and the share image regenerate once a week instead of once a day (`revalidate = 604800`): enough for a number that changes every August.
 
-## r47 (2026-10-23) — Home project windows: shorter, smaller text
+## r47 (2026-10-23) - Home project windows: shorter, smaller text
 Branch `release/r47-cards-tweak`. Builds on r46.
 
 - Home: the project windows keep the r46 width (95% of the column) and are 3% shorter: minimum height 13.28 / 14.14 / 17.14rem on mobile / tablet / desktop. The height is a minimum, so a card with more text grows instead of squeezing "ACCESS DATA" against the bottom edge (it happened on mobile).
 - Home: the text inside the project windows is 2px smaller (title bar, year, client, lines, ACCESS DATA), never under 12px. On mobile it was 13px, so it goes to 12px.
 
-## r46 (2026-10-23) — Years of experience count themselves; smaller project windows on the home
+## r46 (2026-10-23) - Years of experience count themselves; smaller project windows on the home
 Branch `release/r46-years-auto`. Builds on r45.
 
 - Years of experience are calculated from August 2007 (`lib/career.ts`) instead of a fixed "18": today it says 19, and it goes up by itself every August. Everywhere it appeared: home intro and "In short", About (text and metadata), site description, share image, Acento version, `agents.md` / `llms.txt` (also `/acento`), CLIPPY.EXE knowledge base (`{{CAREER_YEARS}}` in `content/assistant/*.md`, filled in when it is read) and the long intro (small script).
 - Pages, `agents.md`, `llms.txt` and the share image regenerate once a day (`revalidate = 86400`), so the change shows up without a new deploy.
 - Home: the project windows are 5% smaller (width and height), centered in their column.
 
-## r45 (2026-10-23) — Home adjustments; 3 s boot with the white rabbit on /highlights
+## r45 (2026-10-23) - Home adjustments; 3 s boot with the white rabbit on /highlights
 Branch `release/r45-home-ajustes`. Builds on r44.
 
 - Home: the name keeps glitching, at a slower pace (3 s skew, 12 s slices); the marquee is gone.
@@ -108,7 +109,7 @@ Branch `release/r45-home-ajustes`. Builds on r44.
 - `/highlights`: the boot lasts about 3 s (it was ~1.5 s) and signs off with the white rabbit (same glyph as the long intro) at the bottom. Any key, scroll or touch still skips it.
 - `agents.md` / `llms.txt`: no content change.
 
-## r44 (2026-10-23) — A calmer home
+## r44 (2026-10-23) - A calmer home
 Branch `release/r44-home-calma`. Builds on r43.
 
 Feedback from someone outside the field: the home felt overwhelming on arrival. Same terminal look, lower volume (ES and EN, same components):
@@ -120,7 +121,7 @@ Feedback from someone outside the field: the home felt overwhelming on arrival. 
 - CLIPPY.EXE appears on the home once the visitor scrolls or after 12 seconds; on every other page it is there from the start.
 - `agents.md` / `llms.txt`: no content change.
 
-## r43 (2026-10-22) — the8bureau webapps on v2; fixes from the pre-release QA
+## r43 (2026-10-22) - the8bureau webapps on v2; fixes from the pre-release QA
 Branch `release/r43-webapps-v2-fixes`. Builds on r42 (QA tooling in `qa/`).
 
 - Webapps on the8bureau v2: Canva Productora, Comparador de videos and Unyellower come from the v2 tool suite (2026-10-14); the PDF Toolkit is rebuilt with its v2 skin; Side-by-Side Image Compare gets the v2 header and window (it had the old one). Shared skin in `public/t8b/` (the old `public/tool-suite/` stays as a backup).
@@ -132,19 +133,19 @@ Branch `release/r43-webapps-v2-fixes`. Builds on r42 (QA tooling in `qa/`).
 - No sideways scroll: `/timeline` (an orbiting video label passed the right edge at 1024px) and Canva Productora (its 1080px preview scaled to 50% kept its full layout width).
 - QA on r43 (`qa/run.mjs`, 408 loads): 0 console errors, 0 failed requests, 22/22 interactions, no overlaps, no sideways scroll; remaining axe items are the existing design ones (contrast, small labels).
 
-## r41 (2026-10-22) — boutique production company pitch animatics back on the consultant page
+## r41 (2026-10-22) - boutique production company pitch animatics back on the consultant page
 Tag `r41`. Builds on r40.
 
 - `/work/independent-consultant#productora-boutique`: the boutique production company block shows again "Pitch Jugos México - Animatic" (U6_3OB7ljvY) and "Pitch Sandwiches México - Animatic" (zW8DP4fr7xA), in a PARADISE_PITCHES video window with thumbnails.
 - `agents.md` / `llms.txt`: the boutique production company entry mentions both animatics with their links (ES/EN).
 
-## r40 (2026-10-22) — Text uses the full width of each window
+## r40 (2026-10-22) - Text uses the full width of each window
 Branch `release/r40-full-width-text`. Builds on r39.
 
 - Text inside the site windows (PROJECT_OVERVIEW, STRATEGY_AND_LAUNCH and the rest of the work pages, About, Contact) no longer stops at 78 characters per line: it fills the window. With Geist Mono that limit cut every line at about 70% of the window on desktop.
 - The description under each video also uses the full width next to the previous / next buttons (it stopped at 65 characters).
 
-## r39 (2026-10-22) — Two the8bureau webapps on the site; Maps Lead Extractor code; "when it makes sense to talk"
+## r39 (2026-10-22) - Two the8bureau webapps on the site; Maps Lead Extractor code; "when it makes sense to talk"
 Branch `release/r39-webapps-contact`. Builds on r38.
 
 - New webapp `/pdf_toolkit` (the8bureau PDF Toolkit): convert PDF pages to PNG/JPG with adjustable quality, combine 2 PDFs into 1 image, merge several PDFs into one. Static export served from `public/pdf_toolkit/`; everything runs in the visitor's browser.
@@ -154,7 +155,7 @@ Branch `release/r39-webapps-contact`. Builds on r38.
 - Contact: new block "Cuándo tiene sentido hablar / When it makes sense to talk" with three situations (launch in Latin America, brand in transition, producing faster with AI without losing brand judgment).
 - `agents.md`, `agents.txt`, `llms.txt` and Clippy's knowledge: the two new webapps, the Maps repo and the contact block, in Spanish and English.
 
-## r38 (2026-10-22) — Results first on each case; AI experiments tweaks; new the8bureau screenshot
+## r38 (2026-10-22) - Results first on each case; AI experiments tweaks; new the8bureau screenshot
 Branch `release/r38-cases-ai-tweaks`. Builds on r37.
 
 - Case pages (`/work/air-new-zealand`, `/work/walt-disney-company`, `/work/independent-consultant`, `/work/agency-experience`): a RESULTS band at the top, before the videos, with the key figures (Air New Zealand: 3x visitors from Argentina in 2 years, "distance is a barrier" 50% → 24%, USD 500K+).
@@ -163,7 +164,7 @@ Branch `release/r38-cases-ai-tweaks`. Builds on r37.
 - UGC content: the generic YouTube search link is gone.
 - the8bureau: new control-dashboard screenshot, shown at its full height and top-aligned with the text.
 
-## r37 (2026-10-22) — Geist Mono, "In short" band, new intro text; FAQ moved to agents.md (draft)
+## r37 (2026-10-22) - Geist Mono, "In short" band, new intro text; FAQ moved to agents.md (draft)
 Branch `release/r37-home-geist-strip`. Builds on r36. Not promoted yet.
 
 - Typeface: Geist Mono across the site (self-hosted). `/acento` keeps its own type.
@@ -172,13 +173,13 @@ Branch `release/r37-home-geist-strip`. Builds on r36. Not promoted yet.
 - The intro text is now read in full by screen readers (it was hidden from them while typing).
 - Measured with AEO_GEO_V2 on the home: Overall 57 (production with the FAQ block: 77).
 
-## r36 (2026-10-22) — Meta's indexer allowed; descriptive alt text on video images
+## r36 (2026-10-22) - Meta's indexer allowed; descriptive alt text on video images
 Branch `release/r36-agents-a11y`. Builds on r33 (production). No visible change.
 
 - `/robots.txt` now also names `meta-webindexer` and `Meta-ExternalFetcher` (Meta AI / Muse).
 - Video thumbnails and stills (timeline satellites, video windows) have descriptive alt text in Spanish and English ("Miniatura del video: <título>"), instead of empty alt text.
 
-## r33 (2026-10-15) — Audit tools can read the site; summary and FAQ on the home
+## r33 (2026-10-15) - Audit tools can read the site; summary and FAQ on the home
 Branch `release/r33-crawler-access`. Builds on r32.
 
 - The intro screen is now shown only to real browsers (they send `Sec-Fetch-Dest: document`). Scripts and audit tools such as curl, node-fetch or the8bureau got the intro (a page with no text) before, which is why the re-run analysis still read "Portfolio Boot". Known crawlers still get the real page by name.
@@ -187,50 +188,50 @@ Branch `release/r33-crawler-access`. Builds on r32.
 - Home: a short summary (TL;DR) under the title, and a FAQ at the end with six questions and short answers (Spanish and English), with FAQPage structured data and an "updated" date. Facts only from the site.
 - `/agents.md`: unchanged. No new content beyond what the site already said.
 
-## r32 (2026-10-15) — /v2 becomes /highlights
+## r32 (2026-10-15) - /v2 becomes /highlights
 Branch `release/r32-highlights`. Builds on r31. No content changes.
 
 - The work-first version now lives at `/highlights` (it was `/v2`). `/v2` redirects to `/highlights` permanently.
 - Canonical URL, intro exclusion and the note in `/agents.md` (Spanish and English) follow the new name.
 - Still not indexed, still outside the sitemap.
 
-## r31 (2026-10-15) — Home title
+## r31 (2026-10-15) - Home title
 Branch `release/r31-home-title`. Builds on r30.
 
 - The home kept its old title ("Tomás Peró | GEN_MARKETER.exe") because the page set its own. It now reads "Tomás Peró | Brand Strategist y líder de marketing", with its canonical URL.
 
-## r30 (2026-10-15) — Visibility for search engines and AI
+## r30 (2026-10-15) - Visibility for search engines and AI
 Branch `release/r30-ai-visibility`. Builds on r29. No visible change for visitors.
 
 - Crawlers get the real pages: search engines, AI crawlers and link previews (GPTBot, ClaudeBot, PerplexityBot, Googlebot, LinkedIn, WhatsApp...) are no longer sent to the intro. Until now every bot only saw `/intro.html` ("Portfolio Boot", no text), which is what external audits measured. People still get the intro.
 - `/robots.txt`: open to everyone, with explicit rules for AI crawlers; only `/api/`, `/drafts/` and `/home-variant` are closed. Points to the sitemap.
 - `/sitemap.xml`: the ten public pages plus `/agents.md` and `/llms.txt`.
 - `/llms.txt`: the same bilingual summary as `/agents.md`.
-- Metadata: a title (30–60 characters), description (120–160), canonical URL, Open Graph and large Twitter card on every public page; shared preview image (`/opengraph-image`) and a favicon (`/icon.svg`).
+- Metadata: a title (30-60 characters), description (120-160), canonical URL, Open Graph and large Twitter card on every public page; shared preview image (`/opengraph-image`) and a favicon (`/icon.svg`).
 - Structured data (JSON-LD): Person and WebSite on every page, ProfilePage on About. Only facts already on the site; LinkedIn as the external profile.
 - Security headers: nosniff, referrer policy, frame options, permissions policy and HSTS.
 - `/v2` keeps noindex, with a Spanish title and description and its own canonical. `/acento` is unchanged (it keeps its own metadata and noindex).
 - `/agents.md`: notes about `/llms.txt` and crawler access (Spanish and English).
 
-## r29 (2026-10-15) — Work-first version at /v2
+## r29 (2026-10-15) - Work-first version at /v2
 Branch `release/r29-v2-work-first`. Builds on r28. The current home (`/`) and every other page are unchanged.
 
 - New route `/v2`: an alternative home where the work comes first. Eight cases (Air New Zealand, boutique production company, The Walt Disney Company, Stone Movistar, Airtm, AI experiments, $MAGAIBA, agencies), each opening with its result, then a video and the text as context, and a link to the full case.
 - Air New Zealand opens with 3x visitors from Argentina in 2 years (+225% in the first year) and "distance is a barrier" dropping from 50% to 24%.
-- Every case shows its dates and duration in the title bar; AI experiments reads "late 2022 – ongoing".
+- Every case shows its dates and duration in the title bar; AI experiments reads "late 2022 - ongoing".
 - The career story stays at the end as a short thread, with links to the timeline, About and Contact.
 - Boot as texture, not as a gate: `/v2` skips the intro page; a short boot screen (same lines and look) shows over the page for about 1.5 s, lets clicks and scroll through, and goes away with any key, scroll or touch. Once per browser session; off with reduced motion.
 - `/v2` is not indexed.
 - `/agents.md` and the assistant's knowledge base: new Air New Zealand results (Spanish and English), and a note about `/v2`.
 - Windows: on narrow screens, long title-bar text (dates, duration) moves under the title.
 
-## r28 (2026-10-14) — New reel link
+## r28 (2026-10-14) - New reel link
 Branch `release/r28-reel-link`. Builds on r27 (current `main`).
 
 - The REEL 2025/2026 video is now https://youtu.be/bC8TGT4mD3Q (it was https://youtu.be/5T6cRU6AdNs). Changed in the AI experiments page, in `/agents.md` and `/agents.txt` (Spanish and English) and in the reel of the Acento version.
 - No other change.
 
-## r27 (2026-10-14) — "Acento" at /acento
+## r27 (2026-10-14) - "Acento" at /acento
 Branch `release/r27-acento-route`. Builds on r26.
 
 - The "Acento" design moves from `/drafts/acento` to `/acento`, as an alternative home of the portfolio. `/acento` opens the Spanish version (`/acento/es`); the English one is at `/acento/en`. Case pages at `/acento/<lang>/work/<slug>`, profile at `/acento/<lang>/about`.
@@ -241,7 +242,7 @@ Branch `release/r27-acento-route`. Builds on r26.
 - Agent mode of this version: new `/acento/agents.md` and `/acento/agents.txt` (bilingual), built only from the content of `/acento` (`app/acento/_content/agents.ts`): routes, idea, pillars, figures, the five work stages, profile and contact. Linked from the footer of `/acento` ("Modo agente" / "Agent mode").
 - Nothing of the current version changes: the main site's `/agents.md`, `/agents.txt`, `lib/site-content.ts`, `lib/agents.ts` and the assistant's knowledge base are as they were.
 
-## r26 (2026-10-14) — "Acento", an alternative design (draft)
+## r26 (2026-10-14) - "Acento", an alternative design (draft)
 Branch `release/r26-acento-alt`. Builds on r25. Adds a draft; no existing page, text or video changes.
 
 The draft
@@ -270,7 +271,7 @@ Agent mode
 - No content of the site changed, so `/agents.md`, `/agents.txt` and the assistant's knowledge base stay as they were.
 
 
-## r25 (2026-10-14) — Intro: tighter pace, lower volume ceiling
+## r25 (2026-10-14) - Intro: tighter pace, lower volume ceiling
 Branch `release/r25-intro-pace-2`. Builds on r24. No text changes.
 
 - First part (up to the rabbit) 5% faster.
@@ -280,13 +281,13 @@ Branch `release/r25-intro-pace-2`. Builds on r24. No text changes.
 - Volume: the slider's 100% is what used to be 50%, so it can never get loud. It still starts at 10% of the slider.
 - The music itself is unchanged.
 
-## r24 (2026-10-14) — Intro: faster second half, quieter start
+## r24 (2026-10-14) - Intro: faster second half, quieter start
 Branch `release/r24-intro-pace`. Builds on r23. No text changes.
 
 - From the moment the terminal (and the rabbit) fades out until the end, the intro runs 20% faster: 11.3 s in total instead of 12.4 s. The first part is unchanged.
 - The volume starts at 10% (it was 20%). The slider moves in steps of 1% instead of 5%, and the level glides to the new value instead of jumping.
 
-## r23 (2026-10-14) — The default mode follows the system
+## r23 (2026-10-14) - The default mode follows the system
 Branch `release/r23-system-mode`. Builds on r22. No text changes.
 
 - First visit: the site opens in LIGHT or in terminal (dark) mode according to the visitor's system or browser setting. It used to open always in terminal mode.
@@ -294,7 +295,7 @@ Branch `release/r23-system-mode`. Builds on r22. No text changes.
 - The mode is set before the first paint, so there is no flash of the other mode.
 - Earlier visitors start again from their system setting once (the old stored value could not tell a choice from a plain visit).
 
-## r22 (2026-10-14) — LIGHT mode in the amber range
+## r22 (2026-10-14) - LIGHT mode in the amber range
 Branch `release/r22-light-mode`. Builds on r21. Only LIGHT mode changes; terminal mode is untouched. No text changes.
 
 - Timeline: the falling characters are amber on the cream page (they were green on a grey veil).
@@ -304,7 +305,7 @@ Branch `release/r22-light-mode`. Builds on r21. Only LIGHT mode changes; termina
 - The mode switch glow is amber.
 - `/agents.md` and the assistant's knowledge base are unchanged.
 
-## r21 (2026-10-13) — Copy tweaks
+## r21 (2026-10-13) - Copy tweaks
 Branch `release/r21-copy-tweaks`. Builds on r20.
 
 - AI experiments: new intro paragraph, in Spanish and English, with the years and the names Morfeo Academy and boutique production company in bold. The LLM list now starts with Claude.
@@ -312,7 +313,7 @@ Branch `release/r21-copy-tweaks`. Builds on r20.
 - Home: the intro line says "Brand Strategist y líder de marketing" / "Brand Strategist and Marketing Leader" and "más de 18 años" / "18+ years" (it used to compute the number of years).
 - The assistant's knowledge base keeps the same facts, so it is unchanged.
 
-## r20 (2026-10-13) — The window on the home cards and the AI panels
+## r20 (2026-10-13) - The window on the home cards and the AI panels
 Branch `release/r20-window-everywhere`. Builds on r19. Step 2 of 2. No text changes.
 
 - Home: the five project cards use the site window. The AI card keeps its cyan accent and glow; cards lift on hover.
@@ -323,7 +324,7 @@ Branch `release/r20-window-everywhere`. Builds on r19. Step 2 of 2. No text chan
 - Not changed: the timeline planets and the `/drafts` pages.
 - `/agents.md` and the assistant's knowledge base are unchanged.
 
-## r19 (2026-10-13) — The same window for work pages, About, Contact and MAGAIBA
+## r19 (2026-10-13) - The same window for work pages, About, Contact and MAGAIBA
 Branch `release/r19-video-links`. Builds on r18. Step 1 of 2 of taking the r18 window to the whole site. No text changes.
 
 - Text panels now use the same window as the videos (title bar with the three lights, rounded corners, one outer glow, status foot) in `/work/walt-disney-company`, `/work/air-new-zealand`, `/work/independent-consultant`, `/work/agency-experience`, `/about`, `/contact` and `/magaiba`.
@@ -333,7 +334,7 @@ Branch `release/r19-video-links`. Builds on r18. Step 1 of 2 of taking the r18 w
 - Not in this step: the home project cards (`RetroBrowser`), the AI experiments panels that still use `RetroPanel` (Music Lab, the8bureau, webapps) and the timeline.
 - `/agents.md` and the assistant's knowledge base are unchanged.
 
-## r18 (2026-10-13) — One video window for the whole site
+## r18 (2026-10-13) - One video window for the whole site
 Branch `release/r18-video-containers`. Builds on r17. Brings the video container of design lab proposal 6.2 AUDIT FIX v2 to the real pages. No text, video or order changes.
 
 The window
@@ -360,7 +361,7 @@ How it is built
 Agent mode
 - No content changed, so `/agents.md`, `/agents.txt` and the assistant's knowledge base stay as they were.
 
-## r17 (2026-10-13) — Design lab, round 2
+## r17 (2026-10-13) - Design lab, round 2
 Branch `release/r17-design-lab-v2`. Builds on r16. Only the `/drafts/design-lab` draft changes; no existing page is touched.
 
 Second-round variants
@@ -380,7 +381,7 @@ How it is built
 - Modified: `design-lab.tsx`, `content.ts` and `lab.css` in the same folder.
 - Each new skin only contains rules that start with `.dl-stage[data-p="p3b"]` (and the same for p4b, p6b and p8b), so nothing outside the lab is affected.
 
-## r16 (2026-10-13) — Intro, timeline planets, 2026 works
+## r16 (2026-10-13) - Intro, timeline planets, 2026 works
 Branch `release/r16-intro-timeline`. Builds on r15.
 
 Intro
@@ -393,7 +394,7 @@ Timeline
 - Airtm: the brand line is now HIGHLIGHTS (Airtalks, Axie Infinity, B2B Partnerships).
 - Stone Movistar: full list of founders.
 
-AI experiments — 2026 works
+AI experiments - 2026 works
 - New order and names: Messi Ad BURGER KING (WIP), Product Demo SUBWAY, Fashion Campaign AY NOT DEAD, UGC content.
 - No locks on any item. The Messi ad plays https://youtu.be/pAdrOyzmmZs.
 - New thumbnails for the Messi ad, the Subway demo and the AY NOT DEAD campaign.
@@ -401,7 +402,7 @@ AI experiments — 2026 works
 Agent mode
 - `/agents.md`, `/agents.txt` and the assistant's knowledge base reflect the new 2026 items and timeline tags.
 
-## r15 (2026-10-12) — Design lab, timeline links, sidebar order
+## r15 (2026-10-12) - Design lab, timeline links, sidebar order
 Branch `release/r15-design-lab`. Builds on r14. The design lab is additive and changes no existing page; the changes to the timeline, the sidebar and the visit counter are listed at the end of this entry.
 
 Design lab
@@ -438,7 +439,7 @@ Timeline, navigation and visit counter (commits `73f5738`, `c38dd0b`)
 - Sidebar order: Home, Timeline, Work, AI Experiments, About, Contact.
 - Visit counter: the count lives in the KV store and is not affected by deploys (production and the store both read 423 on 2026-10-12). Production keeps adding visits even if `VERCEL_ENV` is not set.
 
-## r14 (2026-10-12) — Navigation, timeline callouts, AI section
+## r14 (2026-10-12) - Navigation, timeline callouts, AI section
 Branch `release/r14-nav-timeline-ai`. Builds on r13.
 
 Project rules
@@ -458,7 +459,7 @@ Timeline
 
 AI experiments
 - New first block: REEL 2025/2026.
-- Block order: reel, 2026 works, AUDIO IA — MUSIC LAB, 2025 works, the8bureau, webapps, archive.
+- Block order: reel, 2026 works, AUDIO IA - MUSIC LAB, 2025 works, the8bureau, webapps, archive.
 - 2026 works: Product Demo, Fashion Campaign, UGC content, Ad 30-40 Messi. The first two are open; Ad 30-40 Messi has no link.
 - Music Lab: rebuilt as a continuous cover flow (drag with momentum, spring settling, interruptible; click, arrow keys and trackpad). The hint text was removed; controls sit in a fixed strip.
 - the8bureau: new intro, Autonomous Ad Agency marked deprecated and moved to sixth place, new "New in v2" group (Prompt Studio, PDF Toolkit, Cost Calculator, Brand Analyzer), new screenshots of the v2 dashboard.
@@ -467,7 +468,7 @@ Agent mode and assistant
 - `/agents.md` and `/agents.txt` updated: navigation with localized notes, timeline order, AI page structure, the8bureau tools, contact route.
 - Assistant knowledge base: MAGAIBA document, contact details, updated AI lab notes.
 
-## r13 (2026-10-12) — Brand positioning
+## r13 (2026-10-12) - Brand positioning
 Branch `release/r13-brand-positioning`. Builds on production (`main` @ `722a743`).
 
 Positioning and content

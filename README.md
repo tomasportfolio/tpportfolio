@@ -1,15 +1,15 @@
-# Portfolio (Next.js) — Tomás Peró
+# Portfolio (Next.js) - Tomás Peró
 
 Deploy: `tomaspero.vercel.app` (Vercel, from the `main` branch of this repository).
 
-## Current version: r58 (2026-12-27) — Copy accuracy
+## Current version: r58 (2026-12-27) - Copy accuracy
 
 - **Figures.** RADIO MAGAIBA and the 2026 AI experiments show checked numbers and labels.
 - **AI tools.** One list everywhere: page, `/acento`, `agents.md` and Clippy.
 - **Home.** A closing question with a link to the contact page.
 - **Clean-up.** The old drafts and tool copies move to `archive/` and are no longer served.
 
-Previous version: r57 (2026-12-23) — BECOME and Cada Una.
+Previous version: r57 (2026-12-23) - BECOME and Cada Una.
 
 Full detail in [`CHANGELOG.md`](CHANGELOG.md).
 

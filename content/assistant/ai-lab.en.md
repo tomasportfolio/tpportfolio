@@ -10,7 +10,7 @@ Current stack reflected in the site:
 - Image: Nano Banana 3, GPT Image 2, Seedream, Flux, Midjourney
 - Video: Seedance, HappyWan, Omni Flash / Veo, Kling, Runway, Higgsfield / Freepik
 - Audio: ElevenLabs, fish.audio, Seed Audio, Suno
-- LLMs: Claude, ChatGPT, Gemini, Perplexity, Kimi
+- LLMs: Claude, ChatGPT, Gemini, NotebookLM, Perplexity, Kimi
 - Code: Claude Code, ChatGPT Codex, v0, Lovable
 
 the8bureau is Tomás's personal AI brand and his sandbox for testing tools, skills and workflows. He shares a set of tools that runs locally on his computer, privately and offline.
@@ -25,6 +25,6 @@ Tools in the the8bureau block:
 
 New in the8bureau v2: Prompt Studio, PDF Toolkit, Cost Calculator and Brand Analyzer.
 
-The AI Experiments page (/work/ai-experiments) opens with REEL 2025/2026, a video reel with a selection of AI works and experiments. Then come 2026 Works and Experiments, AUDIO IA — MUSIC LAB (with a shortcut to RADIO MAGAIBA), 2025 Works and Experiments, the8bureau, the webapps and the 2022-2024 archive.
+The AI Experiments page (/work/ai-experiments) opens with REEL 2025/2026, a video reel with a selection of AI works and experiments. Then come 2026 Works and Experiments, AUDIO IA - MUSIC LAB (with a shortcut to RADIO MAGAIBA), 2025 Works and Experiments, the8bureau, the webapps and the 2022-2024 archive.
 
 The 2026 Works and Experiments block shows three items, all open: Messi Ad BURGER KING (Experiment), Fashion Campaign AY NOT DEAD (Experiment) and UGC content.

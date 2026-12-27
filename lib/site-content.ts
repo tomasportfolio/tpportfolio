@@ -185,8 +185,8 @@ export const timelineEntries: TimelineEntry[] = [
     title: { es: 'PRODUCTORA BOUTIQUE', en: 'BOUTIQUE PRODUCTION COMPANY' },
     role: { es: 'AI & Content Consultant & Producer', en: 'AI & Content Consultant & Producer' },
     description: {
-      es: 'Consultoría estratégica para la transición de la productora hacia la producción creativa con IA: pipelines asistidos por IA aplicados a proyectos reales de clientes, con ciclos de concepto a entrega que pasaron de más de 2 semanas a 3–4 días en producciones piloto.',
-      en: 'Strategic consulting for the studio’s transition to AI-enabled creative production: AI-assisted pipelines applied to real client projects, cutting concept-to-delivery cycles from 2+ weeks to 3–4 days on pilot productions.',
+      es: 'Consultoría estratégica para la transición de la productora hacia la producción creativa con IA: pipelines asistidos por IA aplicados a proyectos reales de clientes, con ciclos de concepto a entrega que pasaron de más de 2 semanas a 3-4 días en producciones piloto.',
+      en: 'Strategic consulting for the studio’s transition to AI-enabled creative production: AI-assisted pipelines applied to real client projects, cutting concept-to-delivery cycles from 2+ weeks to 3-4 days on pilot productions.',
     },
   },
   {
@@ -287,14 +287,14 @@ export const timelineEntries: TimelineEntry[] = [
 export const aiExperimentsAgentSummary = {
   route: '/work/ai-experiments',
   overview: {
-    es: 'Tomás trabaja como creative technologist: explora IA de forma autodidacta desde fines de 2022. En 2023 generó un LoRA de su persona. Desde junio de 2024 participa del curso y la comunidad de Morfeo Academy. Su experiencia profesional aplicada a IA incluye su trabajo como AI & Content Consultant & Producer en una productora boutique, de julio de 2024 a enero de 2026, durante la transformación hacia una productora audiovisual impulsada por IA; en las producciones piloto, los ciclos de concepto a entrega pasaron de más de 2 semanas a 3–4 días. Además desarrolla experimentos, herramientas y workflows para marcas y equipos.',
-    en: 'Tomás works as a creative technologist and has explored AI as a self-taught practitioner since late 2022. In 2023 he generated a LoRA of himself. Since June 2024, he has been part of Morfeo Academy’s course and community. His professional AI experience includes working as AI & Content Consultant & Producer at a boutique production company, from July 2024 to January 2026, during its transformation into an AI-driven audiovisual production company; on pilot productions, concept-to-delivery cycles dropped from 2+ weeks to 3–4 days. He also develops experiments, tools and workflows for brands and teams.',
+    es: 'Tomás trabaja como creative technologist: explora IA de forma autodidacta desde fines de 2022. En 2023 generó un LoRA de su persona. Desde junio de 2024 participa del curso y la comunidad de Morfeo Academy. Su experiencia profesional aplicada a IA incluye su trabajo como AI & Content Consultant & Producer en una productora boutique, de julio de 2024 a enero de 2026, durante la transformación hacia una productora audiovisual impulsada por IA; en las producciones piloto, los ciclos de concepto a entrega pasaron de más de 2 semanas a 3-4 días. Además desarrolla experimentos, herramientas y workflows para marcas y equipos.',
+    en: 'Tomás works as a creative technologist and has explored AI as a self-taught practitioner since late 2022. In 2023 he generated a LoRA of himself. Since June 2024, he has been part of Morfeo Academy’s course and community. His professional AI experience includes working as AI & Content Consultant & Producer at a boutique production company, from July 2024 to January 2026, during its transformation into an AI-driven audiovisual production company; on pilot productions, concept-to-delivery cycles dropped from 2+ weeks to 3-4 days. He also develops experiments, tools and workflows for brands and teams.',
   },
   stack: [
     { label: 'Image', items: ['Nano Banana 3', 'GPT Image 2', 'Seedream', 'Flux', 'Midjourney'] },
     { label: 'Video', items: ['Seedance', 'HappyWan', 'Omni Flash / Veo', 'Kling', 'Runway', 'Higgsfield / Freepik'] },
     { label: 'Audio', items: ['ElevenLabs', 'fish.audio', 'Seed Audio', 'Suno'] },
-    { label: 'LLMs', items: ['Claude', 'ChatGPT', 'Gemini', 'Perplexity', 'Kimi'] },
+    { label: 'LLMs', items: ['Claude', 'ChatGPT', 'Gemini', 'NotebookLM', 'Perplexity', 'Kimi'] },
     { label: 'Code', items: ['Claude Code', 'ChatGPT Codex', 'v0', 'Lovable'] },
   ] satisfies AiAgentSection[],
   highlights: [
@@ -419,8 +419,8 @@ export const aiExperimentsAgentSummary = {
 } as const
 
 export const aiExperienceAnswer = {
-  es: 'Tomás trabaja como creative technologist. Empezó a explorar inteligencia artificial de forma autodidacta a fines de 2022. En 2023 generó un LoRA de su persona. Desde junio de 2024 participa del curso y la comunidad de Morfeo Academy. En el plano profesional, su experiencia directamente vinculada a IA es su trabajo como AI & Content Consultant & Producer en una productora boutique, entre julio de 2024 y enero de 2026, en la transición hacia una productora audiovisual impulsada por inteligencia artificial: en las producciones piloto, los ciclos de concepto a entrega pasaron de más de 2 semanas a 3–4 días. Sus experimentos y herramientas están en la sección AI Experiments.',
-  en: 'Tomás works as a creative technologist. He began exploring artificial intelligence independently in late 2022. In 2023, he generated a LoRA of himself. Since June 2024, he has been part of Morfeo Academy’s course and community. Professionally, his directly AI-related experience is his work as AI & Content Consultant & Producer at a boutique production company, from July 2024 to January 2026, during its transition toward an AI-driven audiovisual production company: on pilot productions, concept-to-delivery cycles dropped from 2+ weeks to 3–4 days. His experiments and tools are featured in the AI Experiments section.',
+  es: 'Tomás trabaja como creative technologist. Empezó a explorar inteligencia artificial de forma autodidacta a fines de 2022. En 2023 generó un LoRA de su persona. Desde junio de 2024 participa del curso y la comunidad de Morfeo Academy. En el plano profesional, su experiencia directamente vinculada a IA es su trabajo como AI & Content Consultant & Producer en una productora boutique, entre julio de 2024 y enero de 2026, en la transición hacia una productora audiovisual impulsada por inteligencia artificial: en las producciones piloto, los ciclos de concepto a entrega pasaron de más de 2 semanas a 3-4 días. Sus experimentos y herramientas están en la sección AI Experiments.',
+  en: 'Tomás works as a creative technologist. He began exploring artificial intelligence independently in late 2022. In 2023, he generated a LoRA of himself. Since June 2024, he has been part of Morfeo Academy’s course and community. Professionally, his directly AI-related experience is his work as AI & Content Consultant & Producer at a boutique production company, from July 2024 to January 2026, during its transition toward an AI-driven audiovisual production company: on pilot productions, concept-to-delivery cycles dropped from 2+ weeks to 3-4 days. His experiments and tools are featured in the AI Experiments section.',
 } satisfies LocalizedText
 
 export const crawlHints = [

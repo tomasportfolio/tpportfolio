@@ -10,4 +10,4 @@ MAGAIBA was a side project for Tomás in 2024, mixing web3, communication and ar
 
 ## Where to see MAGAIBA in the portfolio
 
-The MAGAIBA page lives at the /magaiba route of the site: it has the recap video ($MAGAIBA Recap), the project details and the press coverage. It is not in the sidebar menu: you reach it from the $MAGAIBA block of the Timeline (/timeline), from the RADIO MAGAIBA shortcut below AUDIO IA — MUSIC LAB in AI Experiments (/work/ai-experiments), or by asking CLIPPY.EXE.
+The MAGAIBA page lives at the /magaiba route of the site: it has the recap video ($MAGAIBA Recap), the project details and the press coverage. It is not in the sidebar menu: you reach it from the $MAGAIBA block of the Timeline (/timeline), from the RADIO MAGAIBA shortcut below AUDIO IA - MUSIC LAB in AI Experiments (/work/ai-experiments), or by asking CLIPPY.EXE.

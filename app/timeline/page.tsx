@@ -105,8 +105,8 @@ export default function Timeline() {
         en: "AI & Content Consultant & Producer",
       },
       description: {
-        es: "Asesoré a la productora en su transición hacia la producción creativa con IA: mapeé sus procesos, diseñé pipelines de imagen, video y audio aplicados a proyectos reales de clientes y armé playbooks y SOPs para capacitar a los equipos. En producciones piloto bajé el ciclo de concepto a entrega de más de 2 semanas a 3–4 días.",
-        en: "I advised the studio on its transition to AI-enabled creative production: I mapped its processes, designed image, video and audio pipelines applied to real client projects, and built playbooks and SOPs to train the teams. On pilot productions I cut concept-to-delivery cycles from 2+ weeks to 3–4 days.",
+        es: "Asesoré a la productora en su transición hacia la producción creativa con IA: mapeé sus procesos, diseñé pipelines de imagen, video y audio aplicados a proyectos reales de clientes y armé playbooks y SOPs para capacitar a los equipos. En producciones piloto bajé el ciclo de concepto a entrega de más de 2 semanas a 3-4 días.",
+        en: "I advised the studio on its transition to AI-enabled creative production: I mapped its processes, designed image, video and audio pipelines applied to real client projects, and built playbooks and SOPs to train the teams. On pilot productions I cut concept-to-delivery cycles from 2+ weeks to 3-4 days.",
       },
       side: "left",
       videos: productoraVideos,

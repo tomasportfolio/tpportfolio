@@ -1738,7 +1738,7 @@ html[data-visual-mode="light"] .home-summary li span {
   color: #4e240c;
 }
 
-/* case pages: results band (components/case-results.tsx) — the figure is the headline */
+/* case pages: results band (components/case-results.tsx) - the figure is the headline */
 .home-summary--results {
   margin: 0 0 2rem;
 }

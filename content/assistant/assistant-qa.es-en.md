@@ -234,7 +234,7 @@ Source: consulting.es.md \- Consultor independiente
 
 ##### Respuesta
 
-Coordinó la estrategia multicanal y el lanzamiento regional de "Backstage", una plataforma para artistas escénicos. Logró elevar la visibilidad de la marca a través de campañas en redes sociales y gestiones de prensa en medios de alto perfil.
+Coordinó la estrategia multicanal y el lanzamiento regional de "Backstage", una plataforma para artistas escénicos. Logró elevar la visibilidad de la marca a través de campañas en redes sociales y gestiones de prensa en medios de alto perfil, por ejemplo, una nota en La Nación.
 
 ##### Tags
 
@@ -410,7 +410,7 @@ Source: AI & Marketing Workflows Section
 
 ##### Respuesta
 
-Su stack de LLMs incluye Claude, ChatGPT, Gemini, Perplexity y Kimi.
+Su stack de LLMs incluye Claude, ChatGPT, Gemini, NotebookLM, Perplexity y Kimi.
 
 ##### Tags
 
@@ -1212,7 +1212,7 @@ What was his contribution to the Go Broadway\! project?
 
 ##### Answer
 
-He coordinated the multichannel strategy and regional launch of "Backstage," a platform for performing artists. He achieved high brand visibility through social media campaigns and press management in high-profile media outlets.
+He coordinated the multichannel strategy and regional launch of "Backstage," a platform for performing artists. He achieved high brand visibility through social media campaigns and press management in high-profile media outlets, for example, an article in La Nación.
 
 ##### Tags
 
@@ -1388,7 +1388,7 @@ What Large Language Models (LLMs) does he use in his workflows?
 
 ##### Answer
 
-His LLM stack includes Claude, ChatGPT, Gemini, Perplexity, and Kimi.
+His LLM stack includes Claude, ChatGPT, Gemini, NotebookLM, Perplexity, and Kimi.
 
 ##### Tags
 
@@ -1963,5 +1963,5 @@ Source: Professional Overview \- Airtm Section
 * **Regional C-Suite Names:**  While global leaders like Andy Bird are identified, the specific names of the regional Latin American C-suite members and mentors to whom Tomás pitched Disney Labs projects are not detailed in the source documentation.
 * **Specific Agency Names:**  The documentation mentions that Tomás managed 5 agencies simultaneously at Air New Zealand: Don (creative), Muchnik (PR), FG (media), and Ideapolis and Human (activations).
 * **Specific Founder Names:**  It is noted that Tomás developed narrative frameworks for "founders and executive teams" in his independent consulting role, but the specific names of these individual founders are not provided.
-* **Detailed Quantities:**  Per professional directive, specific quantitative performance data—such as exact ROI percentages, daily conversion rates, or precise unit sales for various campaigns—is not included in this repository to focus on strategic methodologies.
+* **Detailed Quantities:**  Per professional directive, specific quantitative performance data - such as exact ROI percentages, daily conversion rates, or precise unit sales for various campaigns - is not included in this repository to focus on strategic methodologies.
 * **Long-term Cooking Durations:**  In the culinary section, while base methods are defined, the specific number of minutes or hours for "slow cooking for a long time" (Bolognese) or "chilling for several hours" (Chocotorta) is not numerically specified.

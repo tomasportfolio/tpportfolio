@@ -34,7 +34,7 @@ export const v2Cases: V2Case[] = [
   {
     id: "air-new-zealand",
     client: "AIR NEW ZEALAND",
-    dates: { es: "DIC 2015 – JUN 2020", en: "DEC 2015 – JUN 2020" },
+    dates: { es: "DIC 2015 - JUN 2020", en: "DEC 2015 - JUN 2020" },
     duration: { es: "4 años y 7 meses", en: "4 years, 7 months" },
     role: same("Marketing Specialist & Market Development · South America"),
     results: [
@@ -68,12 +68,12 @@ export const v2Cases: V2Case[] = [
   {
     id: "productora-boutique",
     client: { es: "PRODUCTORA BOUTIQUE", en: "BOUTIQUE PRODUCTION COMPANY" },
-    dates: { es: "JUL 2024 – ENE 2026", en: "JUL 2024 – JAN 2026" },
+    dates: { es: "JUL 2024 - ENE 2026", en: "JUL 2024 - JAN 2026" },
     duration: { es: "1 año y 7 meses", en: "1 year, 7 months" },
     role: same("AI & Content Consultant & Producer"),
     results: [
       {
-        value: { es: "3–4 días", en: "3–4 days" },
+        value: { es: "3-4 días", en: "3-4 days" },
         label: {
           es: "de concepto a entrega en producciones piloto (antes, más de 2 semanas)",
           en: "from concept to delivery on pilot productions (before, over 2 weeks)",
@@ -90,7 +90,7 @@ export const v2Cases: V2Case[] = [
   {
     id: "disney",
     client: "THE WALT DISNEY COMPANY",
-    dates: { es: "MAR 2011 – DIC 2015", en: "MAR 2011 – DEC 2015" },
+    dates: { es: "MAR 2011 - DIC 2015", en: "MAR 2011 - DEC 2015" },
     duration: { es: "4 años y 10 meses", en: "4 years, 10 months" },
     role: same("Promotions · Digital Distribution · Disney Labs"),
     results: [
@@ -115,7 +115,7 @@ export const v2Cases: V2Case[] = [
   {
     id: "stone-movistar",
     client: "STONE MOVISTAR",
-    dates: { es: "JUL 2020 – DIC 2021", en: "JUL 2020 – DEC 2021" },
+    dates: { es: "JUL 2020 - DIC 2021", en: "JUL 2020 - DEC 2021" },
     duration: { es: "1 año y 6 meses", en: "1 year, 6 months" },
     role: same("Brand & Marketing Consultant"),
     results: [],
@@ -133,7 +133,7 @@ export const v2Cases: V2Case[] = [
   {
     id: "airtm",
     client: "AIRTM",
-    dates: { es: "SEP 2021 – JUL 2022", en: "SEP 2021 – JUL 2022" },
+    dates: { es: "SEP 2021 - JUL 2022", en: "SEP 2021 - JUL 2022" },
     duration: { es: "11 meses", en: "11 months" },
     role: same("Growth Marketing + R&D"),
     results: [],
@@ -151,7 +151,7 @@ export const v2Cases: V2Case[] = [
   {
     id: "ai",
     client: "AI EXPERIMENTS",
-    dates: { es: "FINES DE 2022 – EN CURSO", en: "LATE 2022 – ONGOING" },
+    dates: { es: "FINES DE 2022 - EN CURSO", en: "LATE 2022 - ONGOING" },
     duration: { es: "en curso", en: "ongoing" },
     role: same("Creative technologist"),
     results: [
@@ -185,7 +185,7 @@ export const v2Cases: V2Case[] = [
   {
     id: "agencies",
     client: "J. WALTER THOMPSON · ALTHEIM",
-    dates: { es: "JUN 2007 – MAR 2011", en: "JUN 2007 – MAR 2011" },
+    dates: { es: "JUN 2007 - MAR 2011", en: "JUN 2007 - MAR 2011" },
     duration: { es: "3 años y 9 meses", en: "3 years, 9 months" },
     role: same("Account Executive · Account Assistant"),
     results: [],
@@ -204,11 +204,11 @@ export const v2Cases: V2Case[] = [
 
 /** Engagements without a case of their own: they live in the thread. */
 export const v2OtherWork: { client: string; dates: L; role: L; href: string }[] = [
-  { client: "BECOME", dates: { es: "NOV 2026 – PRESENTE", en: "NOV 2026 – PRESENT" }, role: same("Partner"), href: "/work/independent-consultant#become" },
-  { client: "CADA UNA", dates: { es: "OCT 2026 – PRESENTE", en: "OCT 2026 – PRESENT" }, role: same("Marketing & AI Automation Consultant"), href: "/work/independent-consultant#cada-una" },
-  { client: "DRGEA.COM", dates: { es: "FEB 2023 – ABR 2024", en: "FEB 2023 – APR 2024" }, role: same("Head of Communications"), href: "/work/independent-consultant#drgea" },
-  { client: "SINERLOGIC", dates: same("2022 – 2023"), role: same("Marketing & Branding Consultant"), href: "/work/independent-consultant#sinerlogic" },
-  { client: "GO BROADWAY!", dates: { es: "AGO 2020 – NOV 2020", en: "AUG 2020 – NOV 2020" }, role: same("Marketing Consultant"), href: "/work/independent-consultant#go-broadway" },
+  { client: "BECOME", dates: { es: "NOV 2026 - PRESENTE", en: "NOV 2026 - PRESENT" }, role: same("Partner"), href: "/work/independent-consultant#become" },
+  { client: "CADA UNA", dates: { es: "OCT 2026 - PRESENTE", en: "OCT 2026 - PRESENT" }, role: same("Marketing & AI Automation Consultant"), href: "/work/independent-consultant#cada-una" },
+  { client: "DRGEA.COM", dates: { es: "FEB 2023 - ABR 2024", en: "FEB 2023 - APR 2024" }, role: same("Head of Communications"), href: "/work/independent-consultant#drgea" },
+  { client: "SINERLOGIC", dates: same("2022 - 2023"), role: same("Marketing & Branding Consultant"), href: "/work/independent-consultant#sinerlogic" },
+  { client: "GO BROADWAY!", dates: { es: "AGO 2020 - NOV 2020", en: "AUG 2020 - NOV 2020" }, role: same("Marketing Consultant"), href: "/work/independent-consultant#go-broadway" },
 ]
 
 export const v2Copy = {

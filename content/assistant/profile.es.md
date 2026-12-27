@@ -40,9 +40,9 @@ Desde julio de 2020 trabaja como Brand, Marketing & AI Consultant independiente 
 
 ## Tecnología creativa
 
-Tomás explora inteligencia artificial de forma autodidacta desde fines de 2022. En 2023 generó un LoRA de su persona. Desde junio de 2024 participa del curso y la comunidad de Morfeo Academy. Usa todos los días un stack de IA (ChatGPT, Claude, Perplexity, Flux, Midjourney, Kling, Veo, ElevenLabs y v0, entre otros) para prototipar campañas, acelerar la producción de contenido y ampliar lo que puede entregar un equipo de marca chico. También desarrolla sus propias herramientas: transcripción local de audio, subtitulado de video, redimensionado de imágenes y extracción de leads, bajo su marca personal de IA the8bureau.
+Tomás explora inteligencia artificial de forma autodidacta desde fines de 2022. En 2023 generó un LoRA de su persona. Desde junio de 2024 participa del curso y la comunidad de Morfeo Academy. Usa todos los días un stack de IA (ChatGPT, Claude, Perplexity, NotebookLM, Flux, Midjourney, Kling, Veo, ElevenLabs y v0, entre otros) para prototipar campañas, acelerar la producción de contenido y ampliar lo que puede entregar un equipo de marca chico. También desarrolla sus propias herramientas: transcripción local de audio, subtitulado de video, redimensionado de imágenes y extracción de leads, bajo su marca personal de IA the8bureau.
 
-Su experiencia profesional directamente vinculada a IA es su trabajo como AI & Content Consultant & Producer en una productora boutique, entre julio de 2024 y enero de 2026, donde los ciclos de concepto a entrega pasaron de más de 2 semanas a 3–4 días en producciones piloto.
+Su experiencia profesional directamente vinculada a IA es su trabajo como AI & Content Consultant & Producer en una productora boutique, entre julio de 2024 y enero de 2026, donde los ciclos de concepto a entrega pasaron de más de 2 semanas a 3-4 días en producciones piloto.
 
 ## Lente cultural
 
@@ -52,8 +52,8 @@ Tomás mira las marcas con lente cultural, desde una inmersión genuina: es fan 
 
 Qué estudió Tomás: estudió Publicidad en la Universidad de Ciencias Empresariales y Sociales (UCES). Su formación académica, su carrera universitaria, sus estudios y sus cursos son:
 
-- Licenciatura en Publicidad, Universidad de Ciencias Empresariales y Sociales (UCES) (2006–2010).
-- IA generativa en Morfeo Academy (2024–2026).
+- Licenciatura en Publicidad, Universidad de Ciencias Empresariales y Sociales (UCES) (2006-2010).
+- IA generativa en Morfeo Academy (2024-2026).
 - Crypto Ecosystem & DeFi, Defy Education (2022).
 - Marketing Digital, UBA Capacitarte (2012).
 - Insight Training, Escuela Superior de Creativos Publicitarios (2009).

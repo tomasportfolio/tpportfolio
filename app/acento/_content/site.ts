@@ -371,8 +371,8 @@ export const projects: Project[] = [
           },
           { es: "Audio: ElevenLabs, fish.audio, Seed Audio y Suno.", en: "Audio: ElevenLabs, fish.audio, Seed Audio and Suno." },
           {
-            es: "LLMs: Claude, ChatGPT, Gemini, Perplexity y Kimi.",
-            en: "LLMs: Claude, ChatGPT, Gemini, Perplexity and Kimi.",
+            es: "LLMs: Claude, ChatGPT, Gemini, NotebookLM, Perplexity y Kimi.",
+            en: "LLMs: Claude, ChatGPT, Gemini, NotebookLM, Perplexity and Kimi.",
           },
         ],
       },

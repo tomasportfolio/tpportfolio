@@ -83,7 +83,7 @@ export default function WorkFirstPage() {
         <h2 id="v2-thread" className="v2-section">
           {v2Copy.threadLabel[lang]}
         </h2>
-        <WindowFrame title="CAREER_THREAD.log" footRight="2007 – 2026">
+        <WindowFrame title="CAREER_THREAD.log" footRight="2007 - 2026">
           <div className="vw-text space-y-3">
             {v2Copy.thread[lang].map((paragraph) => (
               <p key={paragraph}>{paragraph}</p>

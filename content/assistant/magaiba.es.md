@@ -10,4 +10,4 @@ MAGAIBA fue un proyecto paralelo (side project) de Tomás en 2024, que mezcló w
 
 ## Dónde ver MAGAIBA en el portfolio
 
-La página de MAGAIBA está en la ruta /magaiba del sitio: tiene el video resumen ($MAGAIBA Recap), el detalle del proyecto y las notas de prensa. No está en el menú lateral: se llega desde el bloque $MAGAIBA del Timeline (/timeline), desde el atajo RADIO MAGAIBA que está debajo de AUDIO IA — MUSIC LAB en Experimentos IA (/work/ai-experiments), o preguntándole a CLIPPY.EXE.
+La página de MAGAIBA está en la ruta /magaiba del sitio: tiene el video resumen ($MAGAIBA Recap), el detalle del proyecto y las notas de prensa. No está en el menú lateral: se llega desde el bloque $MAGAIBA del Timeline (/timeline), desde el atajo RADIO MAGAIBA que está debajo de AUDIO IA - MUSIC LAB en Experimentos IA (/work/ai-experiments), o preguntándole a CLIPPY.EXE.

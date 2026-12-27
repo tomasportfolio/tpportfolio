@@ -51,8 +51,8 @@ const overviewScope: L[] = [
 
 const keyAchievements: L[] = [
   {
-    es: "Productora boutique: reduje los ciclos de concepto a entrega de más de 2 semanas a 3–4 días en producciones piloto, con pipelines de IA, playbooks y SOPs.",
-    en: "Boutique production company: cut concept-to-delivery cycles from 2+ weeks to 3–4 days on pilot productions, with AI pipelines, playbooks and SOPs.",
+    es: "Productora boutique: reduje los ciclos de concepto a entrega de más de 2 semanas a 3-4 días en producciones piloto, con pipelines de IA, playbooks y SOPs.",
+    en: "Boutique production company: cut concept-to-delivery cycles from 2+ weeks to 3-4 days on pilot productions, with AI pipelines, playbooks and SOPs.",
   },
   {
     es: "Airtm: creé y lancé Airtalks, un podcast de marca que construyó autoridad con freelancers y creadores de LATAM.",
@@ -165,8 +165,8 @@ const engagements: Engagement[] = [
         en: "Trained teams and delivered research, playbooks and SOPs; built prototypes for pitches and creative treatments.",
       },
       {
-        es: "Resultado: ciclos de concepto a entrega reducidos de más de 2 semanas a 3–4 días en producciones piloto.",
-        en: "Result: concept-to-delivery cycles cut from 2+ weeks to 3–4 days on pilot productions.",
+        es: "Resultado: ciclos de concepto a entrega reducidos de más de 2 semanas a 3-4 días en producciones piloto.",
+        en: "Result: concept-to-delivery cycles cut from 2+ weeks to 3-4 days on pilot productions.",
       },
       {
         es: "También trabajé en el refresh de marca, el roadmap y la estructura de talentos.",

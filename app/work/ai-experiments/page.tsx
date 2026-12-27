@@ -75,9 +75,9 @@ const IA_AUDIO_TRACKS: AudioTrack[] = [
   { id: "mogmaxxing-anthem", title: "Mogmaxxing Anthem", tag: "Anthem", file: "/audio/ia-tracks/mogmaxxing-anthem.mp3", cover: "/audio/ia-tracks/covers/mogmaxxing-anthem.jpg", gradient: "linear-gradient(135deg,#111827,#6b21a8)" },
   { id: "humming-deals", title: "Electronic Humming Deals", tag: "Jingle", file: "/audio/ia-tracks/humming-deals.mp3", cover: "/audio/ia-tracks/covers/humming-deals.jpg", gradient: "linear-gradient(135deg,#0ea5e9,#22c55e)" },
   { id: "jingle-the8bureau-indie", title: "the8bureau - Indie Jingle", tag: "Jingle", file: "/audio/ia-tracks/jingle-the8bureau-indie-version.mp3", cover: "/audio/ia-tracks/covers/jingle-the8bureau-indie-version.jpg", gradient: "linear-gradient(135deg,#065f46,#39ff14)" },
-  { id: "parody-herbon", title: "Parody — Deja que entre Herbon", tag: "Parodia", file: "/audio/ia-tracks/parody-deja-que-entre-herbon.mp3", cover: "/audio/ia-tracks/covers/parody-deja-que-entre-herbon.jpg", gradient: "linear-gradient(135deg,#16a34a,#84cc16)" },
-  { id: "parody-todos", title: "Parody — Todos dicen todo", tag: "Parodia", file: "/audio/ia-tracks/parody-todos-dicen-todo.mp3", cover: "/audio/ia-tracks/covers/parody-todos-dicen-todo.jpg", gradient: "linear-gradient(135deg,#0891b2,#6366f1)" },
-  { id: "parody-chacal", title: "Parody — La cumbia del chacal", tag: "Parodia / Cumbia", file: "/audio/ia-tracks/parody-la-cumbia-del-chacal.mp3", cover: "/audio/ia-tracks/covers/parody-la-cumbia-del-chacal.jpg", gradient: "linear-gradient(135deg,#dc2626,#f59e0b)" },
+  { id: "parody-herbon", title: "Parody - Deja que entre Herbon", tag: "Parodia", file: "/audio/ia-tracks/parody-deja-que-entre-herbon.mp3", cover: "/audio/ia-tracks/covers/parody-deja-que-entre-herbon.jpg", gradient: "linear-gradient(135deg,#16a34a,#84cc16)" },
+  { id: "parody-todos", title: "Parody - Todos dicen todo", tag: "Parodia", file: "/audio/ia-tracks/parody-todos-dicen-todo.mp3", cover: "/audio/ia-tracks/covers/parody-todos-dicen-todo.jpg", gradient: "linear-gradient(135deg,#0891b2,#6366f1)" },
+  { id: "parody-chacal", title: "Parody - La cumbia del chacal", tag: "Parodia / Cumbia", file: "/audio/ia-tracks/parody-la-cumbia-del-chacal.mp3", cover: "/audio/ia-tracks/covers/parody-la-cumbia-del-chacal.jpg", gradient: "linear-gradient(135deg,#dc2626,#f59e0b)" },
 ]
 
 function localizeTrackTag(tag: string, language: SupportedLanguage) {
@@ -2691,13 +2691,13 @@ export default function AIExperimentsPage() {
                   Producer en una <B>productora boutique</B>, donde trabajé en la transición hacia una productora audiovisual
                   impulsada por IA. Trabajo como creative technologist: uso un stack de IA todos los días para
                   prototipar ideas y acelerar la producción de contenido. En las producciones piloto de esa{" "}
-                  <B>productora boutique</B>, los ciclos de concepto a entrega pasaron de más de 2 semanas a 3–4 días. Exploro herramientas y workflows para
+                  <B>productora boutique</B>, los ciclos de concepto a entrega pasaron de más de 2 semanas a 3-4 días. Exploro herramientas y workflows para
                   marcas y equipos, con foco en acelerar, iterar, reducir fricción y mejorar la calidad. Trabajo con IA en:{" "}
                   <span className="font-cyber text-neon-cyan">IMAGEN</span>: Nano Banana 3, GPT Image 2, Seedream, Flux, Midjourney.{" "}
                   <span className="font-cyber text-neon-cyan">VIDEO</span>: Seedance, HappyWan, Omni Flash / Veo, Kling, Runway,
                   Higgsfield / Freepik. <span className="font-cyber text-neon-cyan">AUDIO</span>: ElevenLabs,
                   fish.audio, Seed Audio, Suno. <span className="font-cyber text-neon-cyan">LLMS</span>: Claude,
-                  ChatGPT, Gemini, Perplexity, Kimi. <span className="font-cyber text-neon-cyan">CÓDIGO</span>: Claude Code, ChatGPT Codex, v0, Lovable.
+                  ChatGPT, Gemini, NotebookLM, Perplexity, Kimi. <span className="font-cyber text-neon-cyan">CÓDIGO</span>: Claude Code, ChatGPT Codex, v0, Lovable.
                 </>
               ) : (
                 <>
@@ -2707,13 +2707,13 @@ export default function AIExperimentsPage() {
                   at a <B>boutique production company</B>, where I worked on its transition toward an AI-driven audiovisual production
                   company. I work as a creative technologist: I use an AI stack every day to prototype ideas and speed
                   up content production. On pilot productions at that <B>boutique production company</B>, concept-to-delivery cycles went
-                  from 2+ weeks to 3–4 days. I explore tools and workflows for brands and teams, focused on accelerating,
+                  from 2+ weeks to 3-4 days. I explore tools and workflows for brands and teams, focused on accelerating,
                   iterating, reducing friction and improving quality. I work with AI across{" "}
                   <span className="font-cyber text-neon-cyan">IMAGE</span>: Nano Banana 3, GPT Image 2, Seedream, Flux, Midjourney.{" "}
                   <span className="font-cyber text-neon-cyan">VIDEO</span>: Seedance, HappyWan, Omni Flash / Veo, Kling, Runway,
                   Higgsfield / Freepik. <span className="font-cyber text-neon-cyan">AUDIO</span>: ElevenLabs,
                   fish.audio, Seed Audio, Suno. <span className="font-cyber text-neon-cyan">LLMS</span>: Claude,
-                  ChatGPT, Gemini, Perplexity, Kimi. <span className="font-cyber text-neon-cyan">CODE</span>: Claude Code, ChatGPT Codex, v0, Lovable.
+                  ChatGPT, Gemini, NotebookLM, Perplexity, Kimi. <span className="font-cyber text-neon-cyan">CODE</span>: Claude Code, ChatGPT Codex, v0, Lovable.
                 </>
               )}
             </p>
@@ -2757,7 +2757,7 @@ export default function AIExperimentsPage() {
           {showAudioSection ? (
             <div className="space-y-3">
               <RetroPanel
-                title={currentLanguage === "es" ? "AUDIO IA — MUSIC LAB" : "AI AUDIO — MUSIC LAB"}
+                title={currentLanguage === "es" ? "AUDIO IA - MUSIC LAB" : "AI AUDIO - MUSIC LAB"}
                 statusRight={`${IA_AUDIO_TRACKS.length} TRACKS`}
                 highlight
                 accent={isLight ? "amber" : "blue"}

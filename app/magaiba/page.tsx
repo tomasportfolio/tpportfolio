@@ -72,7 +72,7 @@ export default function Magaiba() {
             ) : (
               <>
                 <p className="mb-6 text-lg font-bold">
-                  $MAGAIBA was the first Argentine memecoin to reach truly global virality. It was created by Juan Ruocco and Pablo Wasserman, hosts of the podcast Círculo Vicioso, along with two anonymous devs. This memecoin reached a $16,000,000 market cap, around $350,000 in liquidity, and an ATH price of $0.02132—at the time, roughly three times the value of a Japanese yen.
+                  $MAGAIBA was the first Argentine memecoin to reach truly global virality. It was created by Juan Ruocco and Pablo Wasserman, hosts of the podcast Círculo Vicioso, along with two anonymous devs. This memecoin reached a $16,000,000 market cap, around $350,000 in liquidity, and an ATH price of $0.02132 - at the time, roughly three times the value of a Japanese yen.
                 </p>
 
                 <p className="mb-6 text-lg">
@@ -84,7 +84,7 @@ export default function Magaiba() {
                 </p>
 
                 <p className="mb-6 text-lg">
-                  Due to copyright issues (some community songs used samples from popular tracks), only a few videos remain accessible—sharing them here:
+                  Due to copyright issues (some community songs used samples from popular tracks), only a few videos remain accessible - sharing them here:
                 </p>
               </>
             )}

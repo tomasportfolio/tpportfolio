@@ -68,7 +68,7 @@ const copyEs: AboutCopy = {
       ", su programa de innovación.",
     ],
     [
-      "En ", B("Air New Zealand"), " (2015–2020) trabajé en el ", B("marketing regional"), " y el ", B("desarrollo de mercado"),
+      "En ", B("Air New Zealand"), " (2015-2020) trabajé en el ", B("marketing regional"), " y el ", B("desarrollo de mercado"),
       " para Sudamérica: ", B("lanzamiento de marca"), " junto a la gerenta de Marketing y el equipo, plan de negocios a 5 años y cinco agencias trabajando con una sola voz de marca.",
     ],
     [
@@ -124,7 +124,7 @@ const copyEs: AboutCopy = {
       label: "BRAND_LEADERSHIP",
       value: "Estrategia y posicionamiento de marca, lanzamientos go-to-market, orquestación de agencias y liderazgo cross-funcional entre marketing, ventas, producto y producción.",
     },
-    { label: "EDUCATION", value: "Lic. en Publicidad (UCES). IA generativa en Morfeo Academy (2024–2026)." },
+    { label: "EDUCATION", value: "Lic. en Publicidad (UCES). IA generativa en Morfeo Academy (2024-2026)." },
     {
       label: "TARGET_ROLES",
       value: "Head of Brand · Brand Lead · Brand Manager · Brand Marketing Manager · Brand Strategist · Cultural Marketing · Creative Technologist",
@@ -158,7 +158,7 @@ const copyEn: AboutCopy = {
       ", its innovation programme.",
     ],
     [
-      "At ", B("Air New Zealand"), " (2015–2020) I worked on ", B("regional marketing"), " and ", B("market development"),
+      "At ", B("Air New Zealand"), " (2015-2020) I worked on ", B("regional marketing"), " and ", B("market development"),
       " for South America: ", B("brand launch"), " together with the Marketing Manager and the team, a 5-year business plan and five agencies working with a single brand voice.",
     ],
     [
@@ -214,7 +214,7 @@ const copyEn: AboutCopy = {
       label: "BRAND_LEADERSHIP",
       value: "Brand strategy and positioning, go-to-market launches, agency orchestration and cross-functional leadership across marketing, sales, product and production.",
     },
-    { label: "EDUCATION", value: "Bachelor's degree in Advertising (UCES). Generative AI at Morfeo Academy (2024–2026)." },
+    { label: "EDUCATION", value: "Bachelor's degree in Advertising (UCES). Generative AI at Morfeo Academy (2024-2026)." },
     {
       label: "TARGET_ROLES",
       value: "Head of Brand · Brand Lead · Brand Manager · Brand Marketing Manager · Brand Strategist · Cultural Marketing · Creative Technologist",

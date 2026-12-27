@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og"
 import { CAREER_YEARS } from "@/lib/career"
 
-export const alt = "Tomás Peró — Brand Strategist y líder de marketing"
+export const alt = "Tomás Peró - Brand Strategist y líder de marketing"
 export const size = { width: 1200, height: 630 }
 export const contentType = "image/png"
 export const revalidate = 604800
