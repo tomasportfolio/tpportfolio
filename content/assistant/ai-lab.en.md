@@ -27,4 +27,4 @@ New in the8bureau v2: Prompt Studio, PDF Toolkit, Cost Calculator and Brand Anal
 
 The AI Experiments page (/work/ai-experiments) opens with REEL 2025/2026, a video reel with a selection of AI works and experiments. Then come 2026 Works and Experiments, AUDIO IA — MUSIC LAB (with a shortcut to RADIO MAGAIBA), 2025 Works and Experiments, the8bureau, the webapps and the 2022-2024 archive.
 
-The 2026 Works and Experiments block shows three items, all open: Messi Ad BURGER KING (WIP, work in progress), Fashion Campaign AY NOT DEAD and UGC content.
+The 2026 Works and Experiments block shows three items, all open: Messi Ad BURGER KING (Experiment), Fashion Campaign AY NOT DEAD (Experiment) and UGC content.

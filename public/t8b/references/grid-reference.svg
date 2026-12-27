@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1920" height="1080" fill="#23282a"/>
+  <g>
+    <rect x="233" y="240" width="476" height="595" fill="#e6e6e4"/>
+    <text x="275" y="330" font-size="64" fill="#111">BEHIND</text>
+    <text x="275" y="392" font-size="64" fill="#111">THE SCENES</text>
+    <ellipse cx="617" cy="307" rx="56" ry="22" fill="none" stroke="#111" stroke-width="2"/>
+    <text x="617" y="313" font-size="16" fill="#111" text-anchor="middle">(YEAR)</text>
+    <rect x="383" y="455" width="176" height="220" fill="#6f8f9c"/>
+    <text x="275" y="585" font-size="15" fill="#111">(INTRO)</text>
+    <text x="592" y="585" font-size="15" fill="#111">(BRAND)</text>
+    <text x="471" y="770" font-size="30" fill="#111" text-anchor="middle">STUDIO</text>
+  </g>
+  <g>
+    <rect x="722" y="240" width="476" height="595" fill="#6f8f9c"/>
+    <circle cx="860" cy="370" r="54" fill="#e9dfc4"/>
+    <path d="M722 835 L722 700 L900 560 L1040 690 L1110 630 L1198 710 L1198 835 Z" fill="#3f5a55"/>
+    <text x="960" y="800" font-size="22" fill="#fff" text-anchor="middle">STILL</text>
+  </g>
+  <g>
+    <rect x="1211" y="240" width="476" height="595" fill="#050505"/>
+    <text x="1449" y="370" font-size="18" fill="#fff" text-anchor="middle">WORK TO WATCH</text>
+    <text x="1449" y="555" font-size="68" fill="#fff" text-anchor="middle">BRAND</text>
+    <text x="1290" y="610" font-size="15" fill="#fff">(CITY)</text>
+    <text x="1570" y="610" font-size="15" fill="#fff">(YEAR)</text>
+    <circle cx="1449" cy="740" r="26" fill="none" stroke="#fff" stroke-width="3"/>
+  </g>
+</svg>

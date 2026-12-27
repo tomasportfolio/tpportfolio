@@ -173,10 +173,10 @@ function getWorks2026Items(language: SupportedLanguage): Work2026Item[] {
       id: "ad-messi-bk",
       kind: "embed",
       mediaTag: "video",
-      title: { es: "Ad Messi BURGER KING (WIP)", en: "Messi Ad BURGER KING (WIP)" },
+      title: { es: "Ad Messi BURGER KING (Experimento)", en: "Messi Ad BURGER KING (Experiment)" },
       description: {
-        es: "Ad en proceso (work in progress). Click para ver el video.",
-        en: "Ad in progress (work in progress). Click to watch the video.",
+        es: "Experimento. Click para ver el video.",
+        en: "Experiment. Click to watch the video.",
       },
       videoId: "pAdrOyzmmZs",
       youtubeUrl: "https://youtu.be/pAdrOyzmmZs",
@@ -188,7 +188,7 @@ function getWorks2026Items(language: SupportedLanguage): Work2026Item[] {
       id: "campana-moda",
       kind: "gallery",
       mediaTag: "imagen",
-      title: { es: "Campaña Moda AY NOT DEAD", en: "Fashion Campaign AY NOT DEAD" },
+      title: { es: "Campaña Moda AY NOT DEAD (Experimento)", en: "Fashion Campaign AY NOT DEAD (Experiment)" },
       description: {
         es: "Galería placeholder de 16 imágenes en grilla 4x4. Click para abrir en pantalla completa.",
         en: "16-image placeholder gallery in a 4x4 grid. Click to open in fullscreen.",
@@ -2690,8 +2690,8 @@ export default function AIExperimentsPage() {
                   <B>Morfeo Academy</B>. Desde <B>2024</B> hasta principios de <B>2026</B> fui AI & Content Consultant &
                   Producer en una <B>productora boutique</B>, donde trabajé en la transición hacia una productora audiovisual
                   impulsada por IA. Trabajo como creative technologist: uso un stack de IA todos los días para
-                  prototipar ideas y acelerar la producción de contenido. En esa <B>productora boutique</B> el resultado fue pasar
-                  de ciclos de concepto a entrega de más de 2 semanas a 3–4 días. Exploro herramientas y workflows para
+                  prototipar ideas y acelerar la producción de contenido. En las producciones piloto de esa{" "}
+                  <B>productora boutique</B>, los ciclos de concepto a entrega pasaron de más de 2 semanas a 3–4 días. Exploro herramientas y workflows para
                   marcas y equipos, con foco en acelerar, iterar, reducir fricción y mejorar la calidad. Trabajo con IA en:{" "}
                   <span className="font-cyber text-neon-cyan">IMAGEN</span>: Nano Banana 3, GPT Image 2, Seedream, Flux, Midjourney.{" "}
                   <span className="font-cyber text-neon-cyan">VIDEO</span>: Seedance, HappyWan, Omni Flash / Veo, Kling, Runway,
@@ -2706,8 +2706,8 @@ export default function AIExperimentsPage() {
                   <B>Morfeo Academy</B>. From <B>2024</B> to early <B>2026</B> I was AI & Content Consultant & Producer
                   at a <B>boutique production company</B>, where I worked on its transition toward an AI-driven audiovisual production
                   company. I work as a creative technologist: I use an AI stack every day to prototype ideas and speed
-                  up content production. At that <B>boutique production company</B> the result was going from concept-to-delivery cycles of
-                  2+ weeks to 3–4 days. I explore tools and workflows for brands and teams, focused on accelerating,
+                  up content production. On pilot productions at that <B>boutique production company</B>, concept-to-delivery cycles went
+                  from 2+ weeks to 3–4 days. I explore tools and workflows for brands and teams, focused on accelerating,
                   iterating, reducing friction and improving quality. I work with AI across{" "}
                   <span className="font-cyber text-neon-cyan">IMAGE</span>: Nano Banana 3, GPT Image 2, Seedream, Flux, Midjourney.{" "}
                   <span className="font-cyber text-neon-cyan">VIDEO</span>: Seedance, HappyWan, Omni Flash / Veo, Kling, Runway,
@@ -2809,7 +2809,7 @@ export default function AIExperimentsPage() {
               <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
                 <div className="h-full rounded-md border border-neon-green/30 bg-black/30 p-4">
                   <div className="mb-2 font-cyber text-lg text-neon-cyan">
-                    {currentLanguage === "es" ? "Pitch Jugos México - Animatic" : "Mexico Juice Pitch - Animatic"}
+                    {currentLanguage === "es" ? "Pitch Jumex México - Animatic" : "Jumex Mexico Pitch - Animatic"}
                   </div>
                   <div className="whitespace-pre-line text-base leading-relaxed text-neon-green/90">
                     {currentLanguage === "es"
@@ -2820,7 +2820,7 @@ export default function AIExperimentsPage() {
                     <div className="aspect-video w-full overflow-hidden rounded-md border border-neon-green/30 bg-black">
                       <img
                         src="https://img.youtube.com/vi/U6_3OB7ljvY/hqdefault.jpg"
-                        alt={currentLanguage === "es" ? "Miniatura del animatic del pitch de jugos" : "Juice pitch animatic thumbnail"}
+                        alt={currentLanguage === "es" ? "Miniatura del animatic del pitch de Jumex" : "Jumex pitch animatic thumbnail"}
                         className="h-full w-full object-cover"
                         loading="lazy"
                       />
@@ -2849,7 +2849,7 @@ export default function AIExperimentsPage() {
 
                 <div className="h-full rounded-md border border-neon-green/30 bg-black/30 p-4">
                   <div className="mb-2 font-cyber text-lg text-neon-cyan">
-                    {currentLanguage === "es" ? "Pitch Sandwiches México - Animatic" : "Mexico Sandwich Pitch - Animatic"}
+                    {currentLanguage === "es" ? "Pitch Subway México - Animatic" : "Subway Mexico Pitch - Animatic"}
                   </div>
                   <div className="whitespace-pre-line text-base leading-relaxed text-neon-green/90">
                     {currentLanguage === "es"
@@ -2860,7 +2860,7 @@ export default function AIExperimentsPage() {
                     <div className="aspect-video w-full overflow-hidden rounded-md border border-neon-green/30 bg-black">
                       <img
                         src="https://img.youtube.com/vi/zW8DP4fr7xA/hqdefault.jpg"
-                        alt={currentLanguage === "es" ? "Miniatura del animatic del pitch de sandwiches" : "Sandwich pitch animatic thumbnail"}
+                        alt={currentLanguage === "es" ? "Miniatura del animatic del pitch de Subway" : "Subway pitch animatic thumbnail"}
                         className="h-full w-full object-cover"
                         loading="lazy"
                       />
@@ -3067,8 +3067,8 @@ export default function AIExperimentsPage() {
                 </a>
                 <p className="mt-3 text-base leading-relaxed text-neon-green/90">
                   {currentLanguage === "es"
-                    ? "Comparador lado a lado de 2 versiones de un video. Feature no disponible en Dropbox Replay ni en Frame.io, herramientas pagas de productora."
-                    : "Side-by-side comparison of 2 video versions. Not available in Dropbox Replay or Frame.io (paid production-company tools)."}
+                    ? "Comparador lado a lado de 2 versiones de un video, gratis y en el navegador."
+                    : "Side-by-side comparison of 2 video versions, free and in the browser."}
                 </p>
               </div>
 

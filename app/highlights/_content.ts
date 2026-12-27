@@ -41,8 +41,8 @@ export const v2Cases: V2Case[] = [
       {
         value: same("3x"),
         label: {
-          es: "visitantes desde Argentina en 2 años (+225% el primer año)",
-          en: "visitors from Argentina in 2 years (+225% in the first year)",
+          es: "visitantes desde Argentina en 2 años (+225%)",
+          en: "visitors from Argentina in 2 years (+225%)",
         },
       },
       {
@@ -155,7 +155,7 @@ export const v2Cases: V2Case[] = [
     duration: { es: "en curso", en: "ongoing" },
     role: same("Creative technologist"),
     results: [
-      { value: same("4"), label: { es: "trabajos con IA en 2026", en: "AI works in 2026" } },
+      { value: same("3"), label: { es: "trabajos y experimentos con IA en 2026", en: "AI works and experiments in 2026" } },
       { value: same("10"), label: { es: "temas de música generada con IA", en: "AI-generated music tracks" } },
     ],
     context: {
@@ -172,8 +172,8 @@ export const v2Cases: V2Case[] = [
     duration: { es: "proyecto paralelo", en: "side project" },
     role: same("Community, Comms & AI Content"),
     results: [
-      { value: { es: "1,9M", en: "1.9M" }, label: { es: "horas de visualización de RADIO MAGAIBA", en: "watch hours on RADIO MAGAIBA" } },
-      { value: same("500+"), label: { es: "suscriptores del canal", en: "channel subscribers" } },
+      { value: { es: "2.000+", en: "2,000+" }, label: { es: "horas de visualización de RADIO MAGAIBA", en: "watch hours on RADIO MAGAIBA" } },
+      { value: same("450+"), label: { es: "suscriptores del canal", en: "channel subscribers" } },
     ],
     context: {
       es: "Comunicación de comunidad de la primera memecoin argentina en volverse viral a nivel global, y RADIO MAGAIBA: un canal de YouTube 24/7 con canciones generadas con IA.",

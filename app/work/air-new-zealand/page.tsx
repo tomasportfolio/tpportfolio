@@ -72,8 +72,8 @@ const groups: { header: string; items: L[] }[] = [
     header: "AGENCIES_AND_EXECUTION",
     items: [
       {
-        es: "Lideré cinco agencias al mismo tiempo bajo una sola voz de marca: creatividad (Don), PR (Muchnik), medios (FG) y activaciones (Ideapolis y Human).",
-        en: "Led five agencies at the same time under one brand voice: creative (Don), PR (Muchnik), media (FG) and activations (Ideapolis and Human).",
+        es: "Estuve a cargo del día a día de cinco agencias a la vez: pedidos, revisiones y aprobaciones, para que todas hablaran con una sola voz de marca. Creatividad (Don), PR (Muchnik), medios (FG) y activaciones (Ideapolis y Human).",
+        en: "I ran the day-to-day of five agencies at once: briefs, reviews and approvals, so they all spoke with one brand voice. Creative (Don), PR (Muchnik), media (FG) and activations (Ideapolis and Human).",
       },
       {
         es: "Gestioné un presupuesto anual de marketing regional de más de USD 500K, incluyendo el seguimiento financiero de campañas y alianzas y la alineación del P&L.",

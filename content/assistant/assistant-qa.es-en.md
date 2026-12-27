@@ -186,7 +186,7 @@ Source: Professional Overview \- Air New Zealand
 
 ##### Respuesta
 
-Tomás gestionó un presupuesto de marketing regional sustancial y supervisó de manera simultánea a cinco agencias especializadas en áreas de creatividad, relaciones públicas, medios y activaciones (incluyendo agencias como Don, Muchnik, FG e Ideapolis).
+Tomás gestionó un presupuesto de marketing regional sustancial y estuvo a cargo del día a día de cinco agencias a la vez, con pedidos, revisiones y aprobaciones, en áreas de creatividad, relaciones públicas, medios y activaciones (Don, Muchnik, FG, Ideapolis y Human).
 
 ##### Tags
 
@@ -234,7 +234,7 @@ Source: consulting.es.md \- Consultor independiente
 
 ##### Respuesta
 
-Coordinó la estrategia multicanal y el lanzamiento regional de "Backstage", una plataforma para artistas escénicos. Logró elevar la visibilidad de la marca a través de campañas en redes sociales y gestiones de prensa en medios de alto perfil.
+Coordinó la estrategia multicanal y el lanzamiento regional de "Backstage", una plataforma para artistas escénicos. El lanzamiento tuvo una nota en La Nación.
 
 ##### Tags
 
@@ -458,7 +458,7 @@ Source: ai-lab.es.md \- AI Stack Section
 
 ##### Respuesta
 
-Es una herramienta diseñada para automatizar flujos de trabajo de creación y gestión publicitaria de forma autónoma.
+Fue un sistema de agentes que recibía un brief y lo trabajaba con inputs humanos. Hoy está discontinuado (deprecated).
 
 ##### Tags
 
@@ -1164,7 +1164,7 @@ What was the scope of his budget and agency management at Air New Zealand?
 
 ##### Answer
 
-Tomás managed a substantial regional marketing budget and simultaneously supervised five specialized agencies in the areas of creativity, PR, media, and activations (including agencies such as Don, Muchnik, FG, and Ideapolis).
+Tomás managed a substantial regional marketing budget and ran the day-to-day of five agencies at once, with briefs, reviews and approvals, in the areas of creativity, PR, media, and activations (Don, Muchnik, FG, Ideapolis, and Human).
 
 ##### Tags
 
@@ -1212,7 +1212,7 @@ What was his contribution to the Go Broadway\! project?
 
 ##### Answer
 
-He coordinated the multichannel strategy and regional launch of "Backstage," a platform for performing artists. He achieved high brand visibility through social media campaigns and press management in high-profile media outlets.
+He coordinated the multichannel strategy and regional launch of "Backstage," a platform for performing artists. The launch was covered by La Nación.
 
 ##### Tags
 
@@ -1436,7 +1436,7 @@ What is the "Autonomous Ad Agency" within the8bureau?
 
 ##### Answer
 
-It is a tool designed to automate advertising creation and management workflows autonomously.
+It was an agent system that took a brief and worked on it with human input. It is now deprecated.
 
 ##### Tags
 

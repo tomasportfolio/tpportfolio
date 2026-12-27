@@ -302,12 +302,12 @@ const aiVideos: Video[] = [
   reel,
   {
     videoId: "pAdrOyzmmZs",
-    title: { es: "Ad Messi Burger King (en proceso)", en: "Messi ad for Burger King (in progress)" },
-    note: { es: "Trabajo 2026, todavía en proceso.", en: "2026 work, still in progress." },
+    title: { es: "Ad Messi Burger King (Experimento)", en: "Messi ad for Burger King (Experiment)" },
+    note: { es: "Experimento 2026.", en: "2026 experiment." },
   },
   {
     videoId: "zW8DP4fr7xA",
-    title: { es: "Pitch Sandwiches México: animatic", en: "Mexico sandwich pitch: animatic" },
+    title: { es: "Pitch Subway México: animatic", en: "Subway Mexico pitch: animatic" },
     note: {
       es: "Animatic de técnica mixta: footage y contenido generado con IA. Pipeline de punta a punta: imágenes y video.",
       en: "Mixed-technique animatic: footage and AI-generated content. End-to-end pipeline: images and video.",
@@ -315,7 +315,7 @@ const aiVideos: Video[] = [
   },
   {
     videoId: "U6_3OB7ljvY",
-    title: { es: "Pitch Jugos México: animatic", en: "Juice brand pitch (Mexico): animatic" },
+    title: { es: "Pitch Jumex México: animatic", en: "Jumex Mexico pitch: animatic" },
     note: {
       es: "Animatic de técnica mixta: footage y contenido generado con IA. Pipeline de punta a punta: imágenes, video y voz.",
       en: "Mixed-technique animatic: footage and AI-generated content. End-to-end pipeline: images, video and voice.",
@@ -353,8 +353,8 @@ export const projects: Project[] = [
       {
         heading: { es: "Trabajos 2026", en: "2026 works" },
         items: [
-          { es: "Ad Messi Burger King (en proceso).", en: "Messi ad for Burger King (in progress)." },
-          { es: "Campaña de moda AY NOT DEAD.", en: "AY NOT DEAD fashion campaign." },
+          { es: "Ad Messi Burger King (Experimento).", en: "Messi ad for Burger King (Experiment)." },
+          { es: "Campaña de moda AY NOT DEAD (Experimento).", en: "AY NOT DEAD fashion campaign (Experiment)." },
           { es: "Contenido UGC.", en: "UGC content." },
         ],
       },
@@ -626,8 +626,8 @@ export const projects: Project[] = [
         heading: { es: "Agencias y ejecución", en: "Agencies and execution" },
         items: [
           {
-            es: "Cinco agencias al mismo tiempo: creatividad (Don), PR (Muchnik), medios (FG) y activaciones (Ideapolis y Human).",
-            en: "Five agencies at the same time: creative (Don), PR (Muchnik), media (FG) and activations (Ideapolis and Human).",
+            es: "Día a día de cinco agencias a la vez, con pedidos, revisiones y aprobaciones: creatividad (Don), PR (Muchnik), medios (FG) y activaciones (Ideapolis y Human).",
+            en: "Day-to-day of five agencies at once, with briefs, reviews and approvals: creative (Don), PR (Muchnik), media (FG) and activations (Ideapolis and Human).",
           },
           {
             es: "Presupuesto anual de marketing regional de más de USD 500K, con seguimiento financiero de campañas y alianzas.",

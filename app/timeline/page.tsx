@@ -194,8 +194,8 @@ export default function Timeline() {
         en: "Marketing Specialist & Market Development",
       },
       description: {
-        es: "Fui parte del equipo de marketing para Sudamérica (Argentina, Brasil, Chile y Uruguay). Lancé la marca en la región junto a Natalia Gonzalez Amato, gerenta de Marketing, y el resto del equipo. Co-desarrollé el plan de negocios a 5 años y manejé un presupuesto anual de más de USD 500K. Conduje cinco agencias de creatividad, PR, medios y activaciones bajo una sola voz de marca, y gestioné alianzas con Tourism New Zealand, All Blacks y UAR, entre otras.",
-        en: "I was part of the marketing team for South America (Argentina, Brazil, Chile and Uruguay). I launched the brand in the region together with Natalia Gonzalez Amato, Marketing Manager, and the rest of the team. I co-developed the 5-year business plan and managed an annual budget of over USD 500K. I ran five creative, PR, media and activation agencies under a single brand voice, and managed partnerships with Tourism New Zealand, the All Blacks and UAR, among others.",
+        es: "Fui parte del equipo de marketing para Sudamérica (Argentina, Brasil, Chile y Uruguay). Lancé la marca en la región junto a Natalia Gonzalez Amato, gerenta de Marketing, y el resto del equipo. Co-desarrollé el plan de negocios a 5 años y manejé un presupuesto anual de más de USD 500K. Estuve a cargo del día a día de cinco agencias de creatividad, PR, medios y activaciones (pedidos, revisiones y aprobaciones), con una sola voz de marca, y gestioné alianzas con Tourism New Zealand, All Blacks y UAR, entre otras.",
+        en: "I was part of the marketing team for South America (Argentina, Brazil, Chile and Uruguay). I launched the brand in the region together with Natalia Gonzalez Amato, Marketing Manager, and the rest of the team. I co-developed the 5-year business plan and managed an annual budget of over USD 500K. I ran the day-to-day of five creative, PR, media and activation agencies (briefs, reviews and approvals) under a single brand voice, and managed partnerships with Tourism New Zealand, the All Blacks and UAR, among others.",
       },
       side: "left",
       videos: airNewZealandVideos,
@@ -364,7 +364,7 @@ export default function Timeline() {
             </li>
           ))}
         </ul>
-        <Link href={href} className={`${styles.cta} font-cyber`} aria-label={`${lang === "es" ? "Ver" : "View"} ${entry.title}`}>
+        <Link href={href} className={`${styles.cta} font-cyber`} aria-label={`${lang === "es" ? "Ver" : "View"} ${typeof entry.title === "string" ? entry.title : entry.title[lang]}`}>
           <span>{lang === "es" ? "VER" : "VIEW"}</span>
           <span aria-hidden="true" className={styles.arrow}>&rarr;</span>
         </Link>

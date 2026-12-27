@@ -1,10 +1,20 @@
 # Changelog
 
-## r58 (in progress, not released) — Copy accuracy
-Branch `release/r58-copy-accuracy`. Builds on r57. Every change is in Spanish and English.
+## r58 (2026-12-27) — Copy accuracy
+Branch `release/r58-copy-accuracy`. Builds on r57. Every change is in Spanish and English, in the pages, `/acento`, `/highlights`, `agents.md` / `agents.txt` / `llms.txt` and Clippy's knowledge base.
 
-- One list of AI tools, confirmed by Tomás, in `/work/ai-experiments`, `/acento`, `agents.md` / `agents.txt` / `llms.txt` and Clippy's knowledge base, with a new Code group (Claude Code, ChatGPT Codex, v0, Lovable). The tools named inside each past work stay as they were.
-- Stone Movistar on the timeline and in `agents.md`: founders grouped by company, Cinco Yardas (Natalí Doreski and Corina Bespresvany), with Corina Bespresvany's surname corrected.
+- One list of AI tools, confirmed by Tomás, with a new Code group (Claude Code, ChatGPT Codex, v0, Lovable). The tools named inside each past work stay as they were.
+- RADIO MAGAIBA: 2,000+ watch hours, 14,500+ views and 450+ subscribers (YouTube Studio and the public channel) instead of 1.9 million hours; told as an early use of Suno v3, with a main stream of 23 days straight. The yen comparison is now "roughly three times".
+- Air New Zealand: +225% is the figure for the two years, not for the first one. The agencies line says what Tomás did: the day-to-day of five agencies, with briefs, reviews and approvals.
+- The Burger King ad and the AY NOT DEAD campaign are labelled as experiments, without "WIP". The two pitches name their brands: Jumex and Subway.
+- "On pilot productions" added to the production time figure where it was missing (AI experiments page and FAQ). The video comparator no longer says that Frame.io and Dropbox Replay lack the feature.
+- Stone Movistar founders grouped by company: Cinco Yardas (Natalí Doreski and Corina Bespresvany) and Ideasports (Gustavo Weledniger).
+- Home: closing question with a link to `/contact`.
+- Clippy: Autonomous Ad Agency is described as deprecated, and the Go Broadway! answer no longer claims results without a source.
+- `/magaiba`: two broken press links and one about another topic removed; the RT headline is the real one.
+- `/timeline`: the link of the production company block has a proper accessible name.
+- `/canva_productora`: neutral reference image.
+- `/drafts/*` and `/tool-suite/*` are no longer served; their files are in `archive/`.
 
 ## r57 (2026-12-23) — BECOME and Cada Una
 Branch `release/r57-consulting-updates`. Builds on r56. Every change is in Spanish and English, in the pages, `/acento`, `/highlights`, `agents.md` / `agents.txt` / `llms.txt` and Clippy's knowledge base.
@@ -123,11 +133,11 @@ Branch `release/r43-webapps-v2-fixes`. Builds on r42 (QA tooling in `qa/`).
 - No sideways scroll: `/timeline` (an orbiting video label passed the right edge at 1024px) and Canva Productora (its 1080px preview scaled to 50% kept its full layout width).
 - QA on r43 (`qa/run.mjs`, 408 loads): 0 console errors, 0 failed requests, 22/22 interactions, no overlaps, no sideways scroll; remaining axe items are the existing design ones (contrast, small labels).
 
-## r41 (2026-10-22) — Paradise.la pitch animatics back on the consultant page
-Branch `release/r41-paradise-animatics`. Builds on r40.
+## r41 (2026-10-22) — boutique production company pitch animatics back on the consultant page
+Tag `r41`. Builds on r40.
 
-- `/work/independent-consultant#paradise-la`: the Paradise.la block shows again "Pitch Jugos México - Animatic" (U6_3OB7ljvY) and "Pitch Sandwiches México - Animatic" (zW8DP4fr7xA), in a PARADISE_PITCHES video window with thumbnails.
-- `agents.md` / `llms.txt`: the Paradise.la entry mentions both animatics with their links (ES/EN).
+- `/work/independent-consultant#productora-boutique`: the boutique production company block shows again "Pitch Jugos México - Animatic" (U6_3OB7ljvY) and "Pitch Sandwiches México - Animatic" (zW8DP4fr7xA), in a PARADISE_PITCHES video window with thumbnails.
+- `agents.md` / `llms.txt`: the boutique production company entry mentions both animatics with their links (ES/EN).
 
 ## r40 (2026-10-22) — Text uses the full width of each window
 Branch `release/r40-full-width-text`. Builds on r39.
@@ -206,7 +216,7 @@ Branch `release/r30-ai-visibility`. Builds on r29. No visible change for visitor
 ## r29 (2026-10-15) — Work-first version at /v2
 Branch `release/r29-v2-work-first`. Builds on r28. The current home (`/`) and every other page are unchanged.
 
-- New route `/v2`: an alternative home where the work comes first. Eight cases (Air New Zealand, Paradise.la, The Walt Disney Company, Stone Movistar, Airtm, AI experiments, $MAGAIBA, agencies), each opening with its result, then a video and the text as context, and a link to the full case.
+- New route `/v2`: an alternative home where the work comes first. Eight cases (Air New Zealand, boutique production company, The Walt Disney Company, Stone Movistar, Airtm, AI experiments, $MAGAIBA, agencies), each opening with its result, then a video and the text as context, and a link to the full case.
 - Air New Zealand opens with 3x visitors from Argentina in 2 years (+225% in the first year) and "distance is a barrier" dropping from 50% to 24%.
 - Every case shows its dates and duration in the title bar; AI experiments reads "late 2022 – ongoing".
 - The career story stays at the end as a short thread, with links to the timeline, About and Contact.
@@ -298,7 +308,7 @@ Branch `release/r22-light-mode`. Builds on r21. Only LIGHT mode changes; termina
 ## r21 (2026-10-13) — Copy tweaks
 Branch `release/r21-copy-tweaks`. Builds on r20.
 
-- AI experiments: new intro paragraph, in Spanish and English, with the years and the names Morfeo Academy and Paradise.la in bold. The LLM list now starts with Claude.
+- AI experiments: new intro paragraph, in Spanish and English, with the years and the names Morfeo Academy and boutique production company in bold. The LLM list now starts with Claude.
 - About: the Spanish title is "ACERCA DE MI" (no accent), also in the navigation label used by `/agents.md`.
 - Home: the intro line says "Brand Strategist y líder de marketing" / "Brand Strategist and Marketing Leader" and "más de 18 años" / "18+ years" (it used to compute the number of years).
 - The assistant's knowledge base keeps the same facts, so it is unchanged.
@@ -422,7 +432,7 @@ How it is built
 - To remove it, delete the folder `app/drafts/design-lab`.
 
 Timeline, navigation and visit counter (commits `73f5738`, `c38dd0b`)
-- Timeline: every planet (year, company, role) links to its section or subsection, and each block ends with a VER / VIEW action to the same place. New anchors in the consultant page (`paradise-la`, `drgea`, `sinerlogic`, `airtm`, `stone-movistar`, `go-broadway`) and the agency page (`jwt`, `altheim`).
+- Timeline: every planet (year, company, role) links to its section or subsection, and each block ends with a VER / VIEW action to the same place. New anchors in the consultant page (`productora-boutique`, `drgea`, `sinerlogic`, `airtm`, `stone-movistar`, `go-broadway`) and the agency page (`jwt`, `altheim`).
 - Timeline: brand names in bold under each description, grouped by relationship (sponsorships, partners, media, franchises, platforms, agency clients...). Data in `lib/timeline-extras.ts`, also used by `/agents.md`.
 - Timeline: the three Disney roles each stay on one line.
 - Links with a hash now land on their target; before, every navigation jumped to the top of the page.

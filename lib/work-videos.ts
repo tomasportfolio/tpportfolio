@@ -8,8 +8,8 @@ export const productoraVideos: VideoItem[] = [
     type: "youtube",
     videoId: "U6_3OB7ljvY",
     title: {
-      es: "2025 - Pitch Jugos México: Animatic",
-      en: "2025 - Juice brand pitch (Mexico): Animatic",
+      es: "2025 - Pitch Jumex México: Animatic",
+      en: "2025 - Jumex Mexico pitch: Animatic",
     },
     description: {
       es: "Animatic de técnica mixta: footage + contenido generado con IA (a mi cargo). Pipeline end-to-end: imágenes, video y voz.",
@@ -21,8 +21,8 @@ export const productoraVideos: VideoItem[] = [
     type: "youtube",
     videoId: "zW8DP4fr7xA",
     title: {
-      es: "Pitch Sandwiches México - Animatic",
-      en: "Mexico Sandwich Pitch - Animatic",
+      es: "Pitch Subway México - Animatic",
+      en: "Subway Mexico Pitch - Animatic",
     },
     description: {
       es: "Animatic de técnica mixta: footage + contenido generado con IA (a mi cargo). Pipeline end-to-end: imágenes y video.",
@@ -38,8 +38,8 @@ export const productoraPitchVideos: VideoItem[] = [
     type: "youtube",
     videoId: "U6_3OB7ljvY",
     title: {
-      es: "Pitch Jugos México - Animatic",
-      en: "Mexico Juice Pitch - Animatic",
+      es: "Pitch Jumex México - Animatic",
+      en: "Jumex Mexico Pitch - Animatic",
     },
     description: {
       es: "Animatic de técnica mixta: footage + contenido generado con IA (a mi cargo). Pipeline end-to-end: imágenes, video y voz.",
@@ -51,8 +51,8 @@ export const productoraPitchVideos: VideoItem[] = [
     type: "youtube",
     videoId: "zW8DP4fr7xA",
     title: {
-      es: "Pitch Sandwiches México - Animatic",
-      en: "Mexico Sandwich Pitch - Animatic",
+      es: "Pitch Subway México - Animatic",
+      en: "Subway Mexico Pitch - Animatic",
     },
     description: {
       es: "Animatic de técnica mixta: footage + contenido generado con IA (a mi cargo). Pipeline end-to-end: imágenes y video.",

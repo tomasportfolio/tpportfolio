@@ -2,14 +2,14 @@
 
 Deploy: `tomaspero.vercel.app` (Vercel, from the `main` branch of this repository).
 
-## Current version: r57 (2026-12-23) — BECOME and Cada Una
+## Current version: r58 (2026-12-27) — Copy accuracy
 
-- **Consulting and timeline.** BECOME (partner, since November 2026) and Cada Una (Marketing & AI Automation Consultant, since October 2026) come first.
-- **Case pages.** The results band at the top is gone from the four case pages.
-- **Air New Zealand.** The brand launch is told as teamwork, with Natalia Gonzalez Amato as Marketing Manager.
-- **AI experiments.** The sandwich pitch video appears once, under 2025.
+- **Figures.** RADIO MAGAIBA, Air New Zealand and the 2026 AI experiments show checked numbers and labels.
+- **AI tools.** One list everywhere: page, `/acento`, `agents.md` and Clippy.
+- **Home.** A closing question with a link to the contact page.
+- **Clean-up.** The old drafts and tool copies move to `archive/` and are no longer served.
 
-Previous version: r56 (2026-12-23) — Security updates and lighter images.
+Previous version: r57 (2026-12-23) — BECOME and Cada Una.
 
 Full detail in [`CHANGELOG.md`](CHANGELOG.md).
 
@@ -20,7 +20,8 @@ Each version is published as its own branch and tag; earlier versions are never 
 | Branch / tag | What it is |
 |---|---|
 | `main` | What Vercel deploys to production |
-| `release/r57-consulting-updates`, tag `r57` | This version |
+| `release/r58-copy-accuracy`, tag `r58` | This version |
+| `release/r57-consulting-updates`, tag `r57` | BECOME and Cada Una |
 | `release/r56-security-images`, tag `r56` | Next.js 15.5.31, lighter images |
 | `release/r54-repo-owner`, tag `r54` | New GitHub account name |
 | `release/r53-docs`, tag `r53` | Project documentation |
@@ -35,7 +36,7 @@ Each version is published as its own branch and tag; earlier versions are never 
 | `release/r44-home-calma`, tag `r44` | A calmer home |
 | `release/r43-webapps-v2-fixes`, tag `r43` | the8bureau webapps on v2, QA fixes |
 | `release/r42-qa`, tag `r42` | QA tooling (`qa/`) |
-| `release/r41-paradise-animatics`, tag `r41` | Paradise.la pitch animatics |
+| tag `r41` | Production company pitch animatics |
 | `release/r40-full-width-text`, tag `r40` | Text uses the full width of each window |
 | `release/r39-webapps-contact`, tag `r39` | PDF Toolkit, Image Compare, Maps code link, contact block |
 | `release/r38-cases-ai-tweaks`, tag `r38` | Results first on cases, AI experiments tweaks |
@@ -90,7 +91,6 @@ The assistant needs `GROQ_API_KEY` in `.env.local`. Without it the site works an
 - Magaiba: `/magaiba` (not in the sidebar)
 - Agent mode: `/agents.md`, `/agents.txt`
 - Assistant API: `POST /api/chat`
-- Design lab (draft, not indexed): `/drafts/design-lab`
 - Alternative home "Acento" (not in the sidebar, not indexed): `/acento` (`/acento/es`, `/acento/en`); its agent mode: `/acento/agents.md`, `/acento/agents.txt`
 
 ## Where the content lives

@@ -54,7 +54,7 @@ export default function Magaiba() {
             {language === "es" ? (
               <>
                 <p className="mb-6 text-lg font-bold">
-                  $MAGAIBA fue la primera memecoin argentina que alcanzó niveles de viralidad globales. Fue creada por Juan Ruocco y Pablo Wasserman, hosts del podcast Círculo Vicioso, y dos devs anónimos. Esta "memecoin" alcanzó un market cap de U$S 16.000.000, una liquidez de U$S 350.000, y un ATH (precio) de U$S 0,02132; por ese entonces, el doble de valor que un yen japonés.
+                  $MAGAIBA fue la primera memecoin argentina que alcanzó niveles de viralidad globales. Fue creada por Juan Ruocco y Pablo Wasserman, hosts del podcast Círculo Vicioso, y dos devs anónimos. Esta "memecoin" alcanzó un market cap de U$S 16.000.000, una liquidez de U$S 350.000, y un ATH (precio) de U$S 0,02132; por ese entonces, más o menos el triple que un yen japonés.
                 </p>
 
                 <p className="mb-6 text-lg">
@@ -62,7 +62,7 @@ export default function Magaiba() {
                 </p>
 
                 <p className="mb-6 text-lg">
-                  Participé en el proceso de comunicación de $MAGAIBA y creé el canal de YouTube "RADIO MAGAIBA", que funcionaba 24x7 con canciones generadas con IA (Suno), curando también contenido creado por la comunidad. Desde su creación, el canal cuenta con más de 1,9 millones de horas de visualización y más de 500 suscriptores.
+                  Participé en el proceso de comunicación de $MAGAIBA. En marzo de 2024, a semanas de la salida de Suno v3, armé "RADIO MAGAIBA": una radio online en YouTube que funcionaba 24x7 con canciones generadas con IA, curando también contenido creado por la comunidad. La transmisión principal estuvo 23 días seguidos al aire. Desde su creación, el canal suma más de 2.000 horas de visualización, más de 14.500 vistas y más de 450 suscriptores.
                 </p>
 
                 <p className="mb-6 text-lg">
@@ -72,7 +72,7 @@ export default function Magaiba() {
             ) : (
               <>
                 <p className="mb-6 text-lg font-bold">
-                  $MAGAIBA was the first Argentine memecoin to reach truly global virality. It was created by Juan Ruocco and Pablo Wasserman, hosts of the podcast Círculo Vicioso, along with two anonymous devs. This memecoin reached a $16,000,000 market cap, around $350,000 in liquidity, and an ATH price of $0.02132—at the time, roughly twice the value of a Japanese yen.
+                  $MAGAIBA was the first Argentine memecoin to reach truly global virality. It was created by Juan Ruocco and Pablo Wasserman, hosts of the podcast Círculo Vicioso, along with two anonymous devs. This memecoin reached a $16,000,000 market cap, around $350,000 in liquidity, and an ATH price of $0.02132—at the time, roughly three times the value of a Japanese yen.
                 </p>
 
                 <p className="mb-6 text-lg">
@@ -80,7 +80,7 @@ export default function Magaiba() {
                 </p>
 
                 <p className="mb-6 text-lg">
-                  I contributed to $MAGAIBA’s communication efforts and created the YouTube channel “RADIO MAGAIBA”, which ran 24/7 with AI-generated songs (Suno), also curating content created by the community. Since launch, the channel has accumulated over 1.9 million watch hours and more than 500 subscribers.
+                  I contributed to $MAGAIBA’s communication efforts. In March 2024, weeks after Suno v3 came out, I built “RADIO MAGAIBA”: an online radio on YouTube that ran 24/7 with AI-generated songs, also curating content created by the community. Its main stream ran for 23 days straight. Since launch, the channel has accumulated over 2,000 watch hours, more than 14,500 views and more than 450 subscribers.
                 </p>
 
                 <p className="mb-6 text-lg">
@@ -118,26 +118,6 @@ export default function Magaiba() {
               </li>
               <li>
                 <a
-                  href="https://www.ambito.com/criptomonedas-aprobaron-la-reforma-la-ley-prevencion-lavado-activos-n5965481"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-neon-green hover:text-neon-cyan"
-                >
-                  Ámbito: Criptomonedas - Aprobaron la reforma a la ley de prevención de lavado de activos
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://es-us.finanzas.yahoo.com/noticias/magaiba-memecoin-argentina-surgió-podcast-183000944.html"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-neon-green hover:text-neon-cyan"
-                >
-                  Yahoo Finanzas: Magaiba, la memecoin argentina que surgió de un podcast
-                </a>
-              </li>
-              <li>
-                <a
                   href="https://corta.com/economia/que-magaiba-memecoin-argentina-n22698"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -163,7 +143,7 @@ export default function Magaiba() {
                   rel="noopener noreferrer"
                   className="text-neon-green hover:text-neon-cyan"
                 >
-                  RT: Criptomoneda argentina Magaiba surgir como meme y valor subir 350 por ciento
+                  RT: Criptomoneda argentina surgida como meme sube más de 350 % en un día
                 </a>
               </li>
               <li>
@@ -234,16 +214,6 @@ export default function Magaiba() {
                   className="text-neon-green hover:text-neon-cyan"
                 >
                   Criptotendencias: Magaiba, la nueva sensación de las memecoins ya disponible en Ripio
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://adnpositivo.com/magaiba-la-broma-que-se-volvio-viral-y-revoluciona-el-mundo-de-las-criptomonedas/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-neon-green hover:text-neon-cyan"
-                >
-                  ADN Positivo: Magaiba, la broma que se volvió viral y revoluciona el mundo de las criptomonedas
                 </a>
               </li>
               <li>

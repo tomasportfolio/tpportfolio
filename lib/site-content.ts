@@ -194,8 +194,8 @@ export const timelineEntries: TimelineEntry[] = [
     title: '$MAGAIBA',
     role: { es: 'Community, Comms & AI Content (side project)', en: 'Community, Comms & AI Content (side project)' },
     description: {
-      es: 'Proyecto paralelo en web3 + IA: comunicación de comunidad de la primera memecoin argentina en volverse viral a nivel global y creación del canal de YouTube RADIO MAGAIBA, 24/7 con canciones generadas con IA (Suno).',
-      en: 'Web3 + AI side project: community communications for the first Argentine memecoin to go globally viral, and creation of the RADIO MAGAIBA YouTube channel, running 24/7 with AI-generated songs (Suno).',
+      es: 'Proyecto paralelo en web3 + IA: comunicación de comunidad de la primera memecoin argentina en volverse viral a nivel global y creación del canal de YouTube RADIO MAGAIBA, que funcionó 24/7 con canciones generadas con IA (Suno).',
+      en: 'Web3 + AI side project: community communications for the first Argentine memecoin to go globally viral, and creation of the RADIO MAGAIBA YouTube channel, which ran 24/7 with AI-generated songs (Suno).',
     },
   },
   {
@@ -313,7 +313,7 @@ export const aiExperimentsAgentSummary = {
   ] satisfies LocalizedText[],
   workExamples2025: [
     {
-      title: 'Pitch Jugos México - Animatic',
+      title: 'Pitch Jumex México - Animatic',
       summary: {
         es: 'Animatic de t\u00e9cnica mixta con footage y contenido IA desarrollado por Tom\u00e1s.',
         en: 'Mixed-technique animatic combining footage and AI content developed by Tom\u00e1s.',
@@ -325,7 +325,7 @@ export const aiExperimentsAgentSummary = {
       tools: ['Google Nano Banana', 'Higgsfield', 'Kling', 'Veo', 'ElevenLabs'],
     },
     {
-      title: 'Pitch Sandwiches México - Animatic',
+      title: 'Pitch Subway México - Animatic',
       summary: {
         es: 'Animatic de t\u00e9cnica mixta con footage y contenido IA desarrollado por Tom\u00e1s.',
         en: 'Mixed-technique animatic combining footage and AI content developed by Tom\u00e1s.',

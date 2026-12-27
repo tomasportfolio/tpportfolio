@@ -6,7 +6,7 @@ $MAGAIBA llegó a un market cap de U$S 16.000.000, una liquidez de U$S 350.000 y
 
 ## El rol de Tomás en MAGAIBA
 
-MAGAIBA fue un proyecto paralelo (side project) de Tomás en 2024, que mezcló web3, comunicación e inteligencia artificial. Tomás era oyente del podcast Círculo Vicioso y se sumó a la comunidad: participó en la comunicación de $MAGAIBA y creó el canal de YouTube RADIO MAGAIBA, que funcionaba 24x7 con canciones generadas con IA (Suno) y contenido curado de la comunidad. El canal RADIO MAGAIBA acumuló más de 1,9 millones de horas de visualización y más de 500 suscriptores.
+MAGAIBA fue un proyecto paralelo (side project) de Tomás en 2024, que mezcló web3, comunicación e inteligencia artificial. Tomás era oyente del podcast Círculo Vicioso y se sumó a la comunidad: participó en la comunicación de $MAGAIBA y en marzo de 2024, a semanas de la salida de Suno v3, armó RADIO MAGAIBA, una radio online en YouTube que funcionaba 24x7 con canciones generadas con IA y contenido curado de la comunidad. La transmisión principal estuvo 23 días seguidos al aire. El canal RADIO MAGAIBA acumuló más de 2.000 horas de visualización, más de 14.500 vistas y más de 450 suscriptores.
 
 ## Dónde ver MAGAIBA en el portfolio
 

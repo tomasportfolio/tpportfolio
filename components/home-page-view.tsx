@@ -1,6 +1,7 @@
 "use client"
 
 import { CAREER_YEARS } from "@/lib/career"
+import Link from "next/link"
 import { useEffect, useState } from "react"
 import { useVisualMode } from "@/components/visual-mode-context"
 import { useLanguage } from "@/components/language-context"
@@ -117,6 +118,20 @@ export function HomePageView({ className, variantMode = "default" }: HomePageVie
 
       {/* After the work, not before it: the cases come first, the summary stays visible for search and AI engines. */}
       <HomeSummary />
+
+      <section className="mt-8 flex flex-col items-center gap-4 text-center">
+        <p className="max-w-3xl text-lg text-neon-green" style={accentStyle}>
+          {language === "es"
+            ? "¿Tenés una marca para lanzar o reposicionar, o buscás a alguien para tu equipo?"
+            : "Launching or repositioning a brand, or looking for someone for your team?"}
+        </p>
+        <Link
+          href="/contact"
+          className="rounded-sm border border-neon-cyan/60 px-4 py-3 font-cyber text-sm tracking-[0.14em] text-neon-cyan hover:bg-neon-cyan/10"
+        >
+          {language === "es" ? "ESCRIBIME" : "WRITE TO ME"}
+        </Link>
+      </section>
 
       <section className="mt-12 text-center">
         <div className="mb-6 h-px bg-gradient-to-r from-transparent via-neon-green to-transparent opacity-90"></div>

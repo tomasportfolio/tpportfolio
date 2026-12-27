@@ -6,7 +6,7 @@ $MAGAIBA reached a market cap of USD 16,000,000, around USD 350,000 in liquidity
 
 ## Tomás's role in MAGAIBA
 
-MAGAIBA was a side project for Tomás in 2024, mixing web3, communication and artificial intelligence. Tomás was a listener of the podcast Círculo Vicioso and joined the community: he took part in $MAGAIBA's communications and created the YouTube channel RADIO MAGAIBA, which ran 24/7 with AI-generated songs (Suno) and curated community content. The RADIO MAGAIBA channel accumulated over 1.9 million watch hours and more than 500 subscribers.
+MAGAIBA was a side project for Tomás in 2024, mixing web3, communication and artificial intelligence. Tomás was a listener of the podcast Círculo Vicioso and joined the community: he took part in $MAGAIBA's communications and in March 2024, weeks after Suno v3 came out, he built RADIO MAGAIBA, an online radio on YouTube that ran 24/7 with AI-generated songs and curated community content. Its main stream ran for 23 days straight. The RADIO MAGAIBA channel accumulated over 2,000 watch hours, more than 14,500 views and more than 450 subscribers.
 
 ## Where to see MAGAIBA in the portfolio
 
