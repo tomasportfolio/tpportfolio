@@ -362,17 +362,17 @@ export const projects: Project[] = [
         heading: { es: "Stack", en: "Stack" },
         items: [
           {
-            es: "Imagen: Nanobanana, Seedream, Leonardo, Flux, Ideogram, GoogleFX y Midjourney.",
-            en: "Image: Nanobanana, Seedream, Leonardo, Flux, Ideogram, GoogleFX and Midjourney.",
+            es: "Imagen: Nano Banana 3, GPT Image 2, Seedream, Flux y Midjourney.",
+            en: "Image: Nano Banana 3, GPT Image 2, Seedream, Flux and Midjourney.",
           },
           {
-            es: "Video: Sora2, Veo3, Higgsfield, Kling, Hailuo y Runway.",
-            en: "Video: Sora2, Veo3, Higgsfield, Kling, Hailuo and Runway.",
+            es: "Video: Seedance, HappyWan, Omni Flash / Veo, Kling, Runway y Higgsfield / Freepik.",
+            en: "Video: Seedance, HappyWan, Omni Flash / Veo, Kling, Runway and Higgsfield / Freepik.",
           },
-          { es: "Audio: ElevenLabs, fish.audio, Suno y Udio.", en: "Audio: ElevenLabs, fish.audio, Suno and Udio." },
+          { es: "Audio: ElevenLabs, fish.audio, Seed Audio y Suno.", en: "Audio: ElevenLabs, fish.audio, Seed Audio and Suno." },
           {
-            es: "LLMs: Claude, ChatGPT, Kimi, Gemini y Perplexity.",
-            en: "LLMs: Claude, ChatGPT, Kimi, Gemini and Perplexity.",
+            es: "LLMs: Claude, ChatGPT, Gemini, Perplexity y Kimi.",
+            en: "LLMs: Claude, ChatGPT, Gemini, Perplexity and Kimi.",
           },
         ],
       },

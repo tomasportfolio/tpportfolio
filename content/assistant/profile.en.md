@@ -40,7 +40,7 @@ Since July 2020 he has worked as an independent Brand, Marketing & AI Consultant
 
 ## Creative technology
 
-Tomás has explored artificial intelligence as a self-taught practitioner since late 2022. In 2023 he generated a LoRA of himself. Since June 2024 he has been part of Morfeo Academy's course and community. He runs a daily AI stack (ChatGPT, Claude, Perplexity, NotebookLM, Flux, Midjourney, Kling, Veo, ElevenLabs and v0, among others) to prototype campaigns, accelerate content production and expand what a small brand team can deliver. He also builds his own tools: local audio transcription, video subtitling, image resizing and lead extraction, under his personal AI brand the8bureau.
+Tomás has explored artificial intelligence as a self-taught practitioner since late 2022. In 2023 he generated a LoRA of himself. Since June 2024 he has been part of Morfeo Academy's course and community. He runs a daily AI stack (ChatGPT, Claude, Perplexity, Flux, Midjourney, Kling, Veo, ElevenLabs and v0, among others) to prototype campaigns, accelerate content production and expand what a small brand team can deliver. He also builds his own tools: local audio transcription, video subtitling, image resizing and lead extraction, under his personal AI brand the8bureau.
 
 His professional experience directly related to AI is his work as AI & Content Consultant & Producer at a boutique production company, from July 2024 to January 2026, where concept-to-delivery cycles dropped from 2+ weeks to 3–4 days on pilot productions.
 

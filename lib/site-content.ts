@@ -291,10 +291,11 @@ export const aiExperimentsAgentSummary = {
     en: 'Tomás works as a creative technologist and has explored AI as a self-taught practitioner since late 2022. In 2023 he generated a LoRA of himself. Since June 2024, he has been part of Morfeo Academy’s course and community. His professional AI experience includes working as AI & Content Consultant & Producer at a boutique production company, from July 2024 to January 2026, during its transformation into an AI-driven audiovisual production company; on pilot productions, concept-to-delivery cycles dropped from 2+ weeks to 3–4 days. He also develops experiments, tools and workflows for brands and teams.',
   },
   stack: [
-    { label: 'Image', items: ['Nanobanana', 'Seedream', 'Leonardo', 'Flux', 'Ideogram', 'GoogleFX', 'Midjourney'] },
-    { label: 'Video', items: ['Sora2', 'Veo3', 'Higgsfield', 'Kling', 'Hailuo', 'Runway'] },
-    { label: 'Audio', items: ['ElevenLabs', 'fish.audio', 'Suno', 'Udio'] },
-    { label: 'LLMs', items: ['ChatGPT', 'Kimi', 'Gemini', 'Perplexity', 'Claude'] },
+    { label: 'Image', items: ['Nano Banana 3', 'GPT Image 2', 'Seedream', 'Flux', 'Midjourney'] },
+    { label: 'Video', items: ['Seedance', 'HappyWan', 'Omni Flash / Veo', 'Kling', 'Runway', 'Higgsfield / Freepik'] },
+    { label: 'Audio', items: ['ElevenLabs', 'fish.audio', 'Seed Audio', 'Suno'] },
+    { label: 'LLMs', items: ['Claude', 'ChatGPT', 'Gemini', 'Perplexity', 'Kimi'] },
+    { label: 'Code', items: ['Claude Code', 'ChatGPT Codex', 'v0', 'Lovable'] },
   ] satisfies AiAgentSection[],
   highlights: [
     {

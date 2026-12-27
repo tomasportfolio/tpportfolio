@@ -394,7 +394,7 @@ Source: ai-lab.es.md \- AI experiments y the8bureau
 
 ##### Respuesta
 
-Utiliza un conjunto diverso que incluye Flux, Midjourney, ComfyUI, Nanobanana, Seedream, Leonardo, Ideogram y GoogleFX.
+Utiliza un conjunto diverso que incluye Nano Banana 3, GPT Image 2, Seedream, Flux y Midjourney.
 
 ##### Tags
 
@@ -410,7 +410,7 @@ Source: AI & Marketing Workflows Section
 
 ##### Respuesta
 
-Su stack de LLMs incluye Claude, ChatGPT, Kimi, Gemini, Perplexity y Codex.
+Su stack de LLMs incluye Claude, ChatGPT, Gemini, Perplexity y Kimi.
 
 ##### Tags
 
@@ -426,7 +426,7 @@ Source: AI & Marketing Workflows Section
 
 ##### Respuesta
 
-Para video, utiliza plataformas de vanguardia como Sora, Veo, Higgsfield, Kling, Hailuo y Runway.
+Para video, utiliza plataformas de vanguardia como Seedance, HappyWan, Omni Flash / Veo, Kling, Runway y Higgsfield / Freepik.
 
 ##### Tags
 
@@ -442,7 +442,7 @@ Source: ai-lab.es.md \- AI Stack Section
 
 ##### Respuesta
 
-Su stack de audio está compuesto por ElevenLabs, fish.audio, Suno y Udio.
+Su stack de audio está compuesto por ElevenLabs, fish.audio, Seed Audio y Suno.
 
 ##### Tags
 
@@ -554,7 +554,7 @@ Source: consulting.es.md \- Consultor independiente
 
 ##### Respuesta
 
-Se refiere al uso de herramientas de desarrollo asistido por IA, como v0 y Lovable, que permiten crear componentes de software y prototipos de aplicaciones de manera ágil basándose en lenguaje natural y conceptos visuales.
+Se refiere al uso de herramientas de desarrollo asistido por IA, como Claude Code, ChatGPT Codex, v0 y Lovable, que permiten crear componentes de software y prototipos de aplicaciones de manera ágil basándose en lenguaje natural y conceptos visuales.
 
 ##### Tags
 
@@ -1372,7 +1372,7 @@ What tools make up his AI stack for image generation?
 
 ##### Answer
 
-He uses a diverse set including Flux, Midjourney, ComfyUI, Nanobanana, Seedream, Leonardo, Ideogram, and GoogleFX.
+He uses a diverse set including Nano Banana 3, GPT Image 2, Seedream, Flux, and Midjourney.
 
 ##### Tags
 
@@ -1388,7 +1388,7 @@ What Large Language Models (LLMs) does he use in his workflows?
 
 ##### Answer
 
-His LLM stack includes Claude, ChatGPT, Kimi, Gemini, Perplexity, and Codex.
+His LLM stack includes Claude, ChatGPT, Gemini, Perplexity, and Kimi.
 
 ##### Tags
 
@@ -1404,7 +1404,7 @@ What AI tools does he use for video production?
 
 ##### Answer
 
-For video, he uses cutting-edge platforms such as Sora, Veo, Higgsfield, Kling, Hailuo, and Runway.
+For video, he uses cutting-edge platforms such as Seedance, HappyWan, Omni Flash / Veo, Kling, Runway, and Higgsfield / Freepik.
 
 ##### Tags
 
@@ -1420,7 +1420,7 @@ What AI applications does he use for audio processing and creation?
 
 ##### Answer
 
-His audio stack consists of ElevenLabs, fish.audio, Suno, and Udio.
+His audio stack consists of ElevenLabs, fish.audio, Seed Audio, and Suno.
 
 ##### Tags
 
@@ -1532,7 +1532,7 @@ What does the term "Vibe Coding" refer to in the context of Tomás's portfolio?
 
 ##### Answer
 
-It refers to the use of AI-assisted development tools, such as v0 and Lovable, which allow for the agile creation of software components and app prototypes based on natural language and visual concepts.
+It refers to the use of AI-assisted development tools, such as Claude Code, ChatGPT Codex, v0, and Lovable, which allow for the agile creation of software components and app prototypes based on natural language and visual concepts.
 
 ##### Tags
 

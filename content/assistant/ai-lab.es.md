@@ -7,10 +7,11 @@ Su experiencia profesional directamente vinculada a IA es su trabajo como AI & C
 El foco de AI Experiments es usar herramientas, sistemas y workflows que agreguen valor directo a marcas y empresas.
 
 Stack actual del sitio:
-- Imagen: Nanobanana, Seedream, Leonardo, Flux, Ideogram, GoogleFX, Midjourney
-- Video: Sora2, Veo3, Higgsfield, Kling, Hailuo, Runway
-- Audio: ElevenLabs, fish.audio, Suno, Udio
-- LLMs: ChatGPT, Kimi, Gemini, Perplexity, Claude
+- Imagen: Nano Banana 3, GPT Image 2, Seedream, Flux, Midjourney
+- Video: Seedance, HappyWan, Omni Flash / Veo, Kling, Runway, Higgsfield / Freepik
+- Audio: ElevenLabs, fish.audio, Seed Audio, Suno
+- LLMs: Claude, ChatGPT, Gemini, Perplexity, Kimi
+- Código: Claude Code, ChatGPT Codex, v0, Lovable
 
 the8bureau es la marca personal de IA de Tomás y su sandbox para testear herramientas, skills y workflows. Comparte un set de herramientas que corre de manera local en su computadora, de manera privada y offline.
 

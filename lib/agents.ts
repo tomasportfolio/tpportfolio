@@ -21,6 +21,7 @@ function localizeStackLabel(label: string, lang: Lang) {
 
   if (label === "Image") return "Imagen"
   if (label === "LLMs") return "LLMs"
+  if (label === "Code") return "Código"
   return label
 }
 

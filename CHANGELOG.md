@@ -1,5 +1,11 @@
 # Changelog
 
+## r58 (in progress, not released) — Copy accuracy
+Branch `release/r58-copy-accuracy`. Builds on r57. Every change is in Spanish and English.
+
+- One list of AI tools, confirmed by Tomás, in `/work/ai-experiments`, `/acento`, `agents.md` / `agents.txt` / `llms.txt` and Clippy's knowledge base, with a new Code group (Claude Code, ChatGPT Codex, v0, Lovable). The tools named inside each past work stay as they were.
+- Stone Movistar on the timeline and in `agents.md`: founders grouped by company, Cinco Yardas (Natalí Doreski and Corina Bespresvany), with Corina Bespresvany's surname corrected.
+
 ## r57 (2026-12-23) — BECOME and Cada Una
 Branch `release/r57-consulting-updates`. Builds on r56. Every change is in Spanish and English, in the pages, `/acento`, `/highlights`, `agents.md` / `agents.txt` / `llms.txt` and Clippy's knowledge base.
 

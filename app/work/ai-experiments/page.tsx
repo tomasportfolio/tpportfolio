@@ -2693,11 +2693,11 @@ export default function AIExperimentsPage() {
                   prototipar ideas y acelerar la producción de contenido. En esa <B>productora boutique</B> el resultado fue pasar
                   de ciclos de concepto a entrega de más de 2 semanas a 3–4 días. Exploro herramientas y workflows para
                   marcas y equipos, con foco en acelerar, iterar, reducir fricción y mejorar la calidad. Trabajo con IA en:{" "}
-                  <span className="font-cyber text-neon-cyan">IMAGEN</span>: Nanobanana, GPT2, Flux, Midjourney.{" "}
-                  <span className="font-cyber text-neon-cyan">VIDEO</span>: Flow / Veo, Kling, Runway,
-                  Higgsfield/Freepik. <span className="font-cyber text-neon-cyan">AUDIO</span>: ElevenLabs,
-                  fish.audio, Suno, Udio. <span className="font-cyber text-neon-cyan">LLMS</span>: Claude,
-                  ChatGPT, Gemini, Perplexity, Kimi.
+                  <span className="font-cyber text-neon-cyan">IMAGEN</span>: Nano Banana 3, GPT Image 2, Seedream, Flux, Midjourney.{" "}
+                  <span className="font-cyber text-neon-cyan">VIDEO</span>: Seedance, HappyWan, Omni Flash / Veo, Kling, Runway,
+                  Higgsfield / Freepik. <span className="font-cyber text-neon-cyan">AUDIO</span>: ElevenLabs,
+                  fish.audio, Seed Audio, Suno. <span className="font-cyber text-neon-cyan">LLMS</span>: Claude,
+                  ChatGPT, Gemini, Perplexity, Kimi. <span className="font-cyber text-neon-cyan">CÓDIGO</span>: Claude Code, ChatGPT Codex, v0, Lovable.
                 </>
               ) : (
                 <>
@@ -2709,11 +2709,11 @@ export default function AIExperimentsPage() {
                   up content production. At that <B>boutique production company</B> the result was going from concept-to-delivery cycles of
                   2+ weeks to 3–4 days. I explore tools and workflows for brands and teams, focused on accelerating,
                   iterating, reducing friction and improving quality. I work with AI across{" "}
-                  <span className="font-cyber text-neon-cyan">IMAGE</span>: Nanobanana, GPT2, Flux, Midjourney.{" "}
-                  <span className="font-cyber text-neon-cyan">VIDEO</span>: Flow / Veo, Kling, Runway,
-                  Higgsfield/Freepik. <span className="font-cyber text-neon-cyan">AUDIO</span>: ElevenLabs,
-                  fish.audio, Suno, Udio. <span className="font-cyber text-neon-cyan">LLMS</span>: Claude,
-                  ChatGPT, Gemini, Perplexity, Kimi.
+                  <span className="font-cyber text-neon-cyan">IMAGE</span>: Nano Banana 3, GPT Image 2, Seedream, Flux, Midjourney.{" "}
+                  <span className="font-cyber text-neon-cyan">VIDEO</span>: Seedance, HappyWan, Omni Flash / Veo, Kling, Runway,
+                  Higgsfield / Freepik. <span className="font-cyber text-neon-cyan">AUDIO</span>: ElevenLabs,
+                  fish.audio, Seed Audio, Suno. <span className="font-cyber text-neon-cyan">LLMS</span>: Claude,
+                  ChatGPT, Gemini, Perplexity, Kimi. <span className="font-cyber text-neon-cyan">CODE</span>: Claude Code, ChatGPT Codex, v0, Lovable.
                 </>
               )}
             </p>

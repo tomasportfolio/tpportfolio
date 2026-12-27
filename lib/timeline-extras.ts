@@ -63,14 +63,22 @@ export const timelineExtras: Record<string, TimelineExtra> = {
       { label: { es: "SPONSOR", en: "SPONSOR" }, brands: same(["Movistar"]) },
       {
         label: { es: "FUNDADORES", en: "FOUNDERS" },
-        brands: same([
-          'Diego "Peque" Schwartzman',
-          "Torneos",
-          "Natalí Doreski",
-          "Andrés Schwartzman",
-          "Gustavo Weledniger",
-          "Corina Bresprevany",
-        ]),
+        brands: {
+          es: [
+            'Diego "Peque" Schwartzman',
+            "Andrés Schwartzman",
+            "Torneos",
+            "Cinco Yardas (Natalí Doreski y Corina Bespresvany)",
+            "Gustavo Weledniger",
+          ],
+          en: [
+            'Diego "Peque" Schwartzman',
+            "Andrés Schwartzman",
+            "Torneos",
+            "Cinco Yardas (Natalí Doreski and Corina Bespresvany)",
+            "Gustavo Weledniger",
+          ],
+        },
       },
       { label: { es: "CREADORES", en: "CREATORS" }, brands: same(["Delfi Pignatiello", "Luquitas Rodríguez", "Lit Killah"]) },
     ],
